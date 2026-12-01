@@ -1,6 +1,217 @@
 {
   "entries": [
     {
+      "release": "2026/12/01",
+      "noNewData": false,
+      "moiNote": "資料內容：登記日期 115年11月11日至 115年11月20日之買賣案件，及訂約日期 115年10月11日至 115年10月20日之租賃案件，及交易日期115年10月11日至 115年10月20日之預售屋案件",
+      "saleRegPeriod": "115/11/11–115/11/20",
+      "presalePeriod": "115/10/11–115/10/20",
+      "totalCases": 600,
+      "addedCases": [
+        {
+          "caseName": "傳承3",
+          "town": "宜蘭市",
+          "builder": "彥韋建設開發股份有限公司",
+          "household": 0
+        },
+        {
+          "caseName": "松之墅No.8",
+          "town": "宜蘭市",
+          "builder": "仲和建築經理股份有限公司",
+          "household": 0
+        },
+        {
+          "caseName": "巨呈美沂",
+          "town": "壯圍鄉",
+          "builder": "巨呈國際有限公司",
+          "household": 0
+        },
+        {
+          "caseName": "藍圖2",
+          "town": "冬山鄉",
+          "builder": "喬億開發建設有限公司",
+          "household": 0
+        },
+        {
+          "caseName": "晴朗",
+          "town": "宜蘭市",
+          "builder": "宸明建設股份有限公司",
+          "household": 0
+        },
+        {
+          "caseName": "田邊先生",
+          "town": "頭城鎮",
+          "builder": "鼎正開發建設有限公司",
+          "household": 0
+        },
+        {
+          "caseName": "匯隱巨擘",
+          "town": "冬山鄉",
+          "builder": "世維建設有限公司",
+          "household": 0
+        },
+        {
+          "caseName": "品家建築1期",
+          "town": "羅東鎮",
+          "builder": "以寬建設有限公司",
+          "household": 0
+        }
+      ],
+      "removedCases": [],
+      "presaleTx": {
+        "total": 28,
+        "caseCount": 19,
+        "tradeDateFrom": "115/10/11",
+        "tradeDateTo": "115/10/20",
+        "byTown": {
+          "宜蘭市": 11,
+          "三星鄉": 5,
+          "壯圍鄉": 4,
+          "五結鄉": 2,
+          "冬山鄉": 2,
+          "員山鄉": 1,
+          "礁溪鄉": 2,
+          "蘇澳鎮": 1
+        },
+        "byCase": [
+          {
+            "caseName": "京采天下",
+            "town": "宜蘭市",
+            "count": 6,
+            "minPricePerPing": 28.9,
+            "maxPricePerPing": 30.3
+          },
+          {
+            "caseName": "青豐",
+            "town": "三星鄉",
+            "count": 2,
+            "minPricePerPing": 26.1,
+            "maxPricePerPing": 26.1
+          },
+          {
+            "caseName": "晴川境",
+            "town": "三星鄉",
+            "count": 2,
+            "minPricePerPing": 23.5,
+            "maxPricePerPing": 25.6
+          },
+          {
+            "caseName": "宗硯大砌系列18-透天",
+            "town": "壯圍鄉",
+            "count": 2,
+            "minPricePerPing": 21.4,
+            "maxPricePerPing": 21.4
+          },
+          {
+            "caseName": "協通光韻",
+            "town": "宜蘭市",
+            "count": 2,
+            "minPricePerPing": 28.1,
+            "maxPricePerPing": 28.5
+          },
+          {
+            "caseName": "享家Ⅲ-鎏金歲月",
+            "town": "三星鄉",
+            "count": 1,
+            "minPricePerPing": 27.8,
+            "maxPricePerPing": 27.8
+          },
+          {
+            "caseName": "嵩禾拾穗",
+            "town": "五結鄉",
+            "count": 1,
+            "minPricePerPing": 36.8,
+            "maxPricePerPing": 36.8
+          },
+          {
+            "caseName": "臻品公園",
+            "town": "五結鄉",
+            "count": 1,
+            "minPricePerPing": 29.3,
+            "maxPricePerPing": 29.3
+          },
+          {
+            "caseName": "幸福苑",
+            "town": "冬山鄉",
+            "count": 1,
+            "minPricePerPing": 29.3,
+            "maxPricePerPing": 29.3
+          },
+          {
+            "caseName": "鳳凰愛買21期",
+            "town": "冬山鄉",
+            "count": 1,
+            "minPricePerPing": 17.6,
+            "maxPricePerPing": 17.6
+          },
+          {
+            "caseName": "光匯田境",
+            "town": "壯圍鄉",
+            "count": 1,
+            "minPricePerPing": 24,
+            "maxPricePerPing": 24
+          },
+          {
+            "caseName": "村聲",
+            "town": "壯圍鄉",
+            "count": 1,
+            "minPricePerPing": 30.5,
+            "maxPricePerPing": 30.5
+          },
+          {
+            "caseName": "川禾富居NO.20",
+            "town": "宜蘭市",
+            "count": 1,
+            "minPricePerPing": 34.7,
+            "maxPricePerPing": 34.7
+          },
+          {
+            "caseName": "御松園",
+            "town": "宜蘭市",
+            "count": 1,
+            "minPricePerPing": 40.7,
+            "maxPricePerPing": 40.7
+          },
+          {
+            "caseName": "青庭La Vie",
+            "town": "宜蘭市",
+            "count": 1,
+            "minPricePerPing": 31.9,
+            "maxPricePerPing": 31.9
+          },
+          {
+            "caseName": "頤和知序",
+            "town": "員山鄉",
+            "count": 1,
+            "minPricePerPing": 29,
+            "maxPricePerPing": 29
+          },
+          {
+            "caseName": "青井澤17",
+            "town": "礁溪鄉",
+            "count": 1,
+            "minPricePerPing": 28.2,
+            "maxPricePerPing": 28.2
+          },
+          {
+            "caseName": "踏踏鹿",
+            "town": "礁溪鄉",
+            "count": 1,
+            "minPricePerPing": 27.3,
+            "maxPricePerPing": 27.3
+          },
+          {
+            "caseName": "卓閱",
+            "town": "蘇澳鎮",
+            "count": 1,
+            "minPricePerPing": 24.7,
+            "maxPricePerPing": 24.7
+          }
+        ]
+      },
+      "generatedAt": "2026-12-01T14:23:38.593Z"
+    },
+    {
       "release": "2026/11/21",
       "noNewData": false,
       "moiNote": "資料內容：登記日期 115年11月1日至 115年11月10日之買賣案件，及訂約日期 115年10月1日至 115年10月10日之租賃案件，及交易日期115年10月1日至 115年10月10日之預售屋案件",
@@ -1491,5 +1702,5 @@
       "remark": "由網站歷史版本比對（9/21 版 → 10/1 版）得出；成交交易日期跨 115/05/11–08/19，含當期新資料及補登／重新勾稽的成交。內政部當期公告期間未保存於歷史紀錄。"
     }
   ],
-  "updatedAt": "2026-11-21T10:01:18.311Z"
+  "updatedAt": "2026-12-01T14:23:38.593Z"
 }
