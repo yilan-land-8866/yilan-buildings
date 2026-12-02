@@ -7,7 +7,7 @@ const buildersDbPath = path.join(rootDir, 'builders_database.json');
 const htmlPath = path.join(rootDir, '宜蘭建案檢索系統.html');
 const indexPath = path.join(rootDir, 'index.html');
 
-function buildHTML() {
+function buildHTML(updateDate) {
     console.log('📄 [Step 3/4] 編譯產生 index.html 與 宜蘭建案檢索系統.html...');
     const jsonData = fs.readFileSync(jsonPath, 'utf-8');
     const buildersData = fs.readFileSync(buildersDbPath, 'utf-8');
@@ -152,15 +152,25 @@ function buildHTML() {
         };
     });
 
-    // 動態取得當前台灣時間日期 (YYYY/MM/DD)
-    const now = new Date();
-    const taipeiFormatter = new Intl.DateTimeFormat('zh-TW', {
-        timeZone: 'Asia/Taipei',
-        year: 'numeric',
-        month: '2-digit',
-        day: '2-digit'
-    });
-    const updateDateStr = taipeiFormatter.format(now).replace(/-/g, '/');
+    // 「更新：日期」用內政部該期公布日（每月 1、11、21 日），不用程式執行當日，避免排程跨日補跑改到日期。
+    let updateDateStr = (typeof updateDate === 'string' && /^\d{4}\/\d{2}\/\d{2}$/.test(updateDate)) ? updateDate : '';
+    if (!updateDateStr) {
+        try {
+            const log = JSON.parse(fs.readFileSync(path.join(rootDir, 'changelog.json'), 'utf-8'));
+            if (log.entries && log.entries[0] && log.entries[0].release) updateDateStr = log.entries[0].release;
+        } catch (e) {}
+    }
+    if (!updateDateStr) {
+        const now = new Date();
+        const taipeiFormatter = new Intl.DateTimeFormat('zh-TW', {
+            timeZone: 'Asia/Taipei',
+            year: 'numeric',
+            month: '2-digit',
+            day: '2-digit'
+        });
+        updateDateStr = taipeiFormatter.format(now).replace(/-/g, '/');
+    }
+    console.log(`📅 頁面更新日期：${updateDateStr}`);
 
 
 

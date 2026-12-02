@@ -30,7 +30,6 @@ async function main() {
     const hashDataJsonBefore = getFileHash(dataJsonPath);
     const isDryRun = process.argv.includes('--dry-run');
     const changelog = require('./changelog');
-    const releaseDate = changelog.taipeiDate();
     const releaseNotePath = path.join(rootDir, 'data', 'release_note.txt');
     let oldProjectsSnapshot = [];
     try { oldProjectsSnapshot = JSON.parse(fs.readFileSync(dataJsonPath, 'utf-8')); } catch (e) {}
@@ -57,10 +56,15 @@ async function main() {
                             (hashRawABefore !== hashRawAAfter) ||
                             (hashBuildcaseBefore !== hashBuildcaseAfter);
 
+    const releaseNote = readReleaseNote();
+    const releaseInfo = changelog.resolveRelease({ releaseNote });
+    const labelDate = changelog.releaseLabel({ releaseNote });
+    console.log(`📅 內政部資料期別：買賣登記 ${releaseInfo.saleRegPeriod || '（無）'}／預售屋交易 ${releaseInfo.presalePeriod || '（無）'} → 標示日期 ${labelDate}（依據：${releaseInfo.derivedFrom}）`);
+
     if (!isSourceChanged && !isForce) {
         console.log('ℹ️ [Step 3/5] 經比對內政部官方伺服器本次無新資料（預售交易、移轉登記與備查清冊皆維持原樣）。');
         console.log('ℹ️ 本次跳過資料庫重新勾稽與網頁編譯，保持現有發布狀態。若為排程執行，將待下午 15:30 或下一旬再次檢查。');
-        changelog.upsertEntry({ release: releaseDate, diff: null, releaseNote: readReleaseNote(), dryRun: isDryRun });
+        changelog.upsertEntry({ diff: null, releaseNote, dryRun: isDryRun });
         console.log('=====================================================');
         return;
     }
@@ -74,7 +78,7 @@ async function main() {
 
     // Step 4: Generate HTML files
     const { buildHTML } = require('./generate_html');
-    buildHTML();
+    buildHTML(labelDate);
 
     console.log('\n-----------------------------------------------------');
 
@@ -105,7 +109,7 @@ async function main() {
     // Step 6: 每期更新日誌
     try {
         const diff = changelog.computeDiff(oldProjectsSnapshot, dataJson);
-        changelog.upsertEntry({ release: releaseDate, diff, releaseNote: readReleaseNote(), dryRun: isDryRun });
+        changelog.upsertEntry({ diff, releaseNote, dryRun: isDryRun });
     } catch (e) {
         console.error('⚠️ 更新日誌產生失敗（不影響資料發布）：', e.message);
     }
