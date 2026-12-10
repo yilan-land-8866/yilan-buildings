@@ -25,7 +25,7 @@ function buildGapReport() {
             add(old ? '無實價登錄銷售（備查超過半年）' : '無實價登錄銷售（新案）', p, '實登成交', '', old ? '備查已逾半年仍無預售實登，可能尚未成交、未申報，或名稱／地號無法勾稽' : '備查未滿半年，尚無實登屬正常');
         }
         if (!(p.landStats && p.landStats.hasLandData)) add('無基地購地價', p, '基地購地成本', '', '實價登錄查無與基地地號吻合的土地買賣（可能為祖傳地、合建或地號不一致）');
-        if (p.household && s.rawTxCount > p.household && s.residentialCount > p.household * 1.25) add('實登筆數高於備查戶數（建案名稱完全相同，待確認）', p, '實登筆數 vs 戶數', `${s.residentialCount} 筆 / ${p.household} 戶`, '歸戶已改為名稱完全相同或道路相符才計入；仍高於戶數，多半是備查戶數只列部分棟數或有解約重售，無法由資料判斷；顯示已售戶數已封頂在備查戶數');
+        if (p.household && s.residentialCount > p.household) add('實登筆數高於備查戶數（建案名稱完全相同，待確認）', p, '實登筆數 vs 戶數', `${s.residentialCount} 筆 / ${p.household} 戶`, '歸戶已改為名稱完全相同或道路相符才計入、整筆解約已排除；仍高於戶數，可能是備查戶數只列部分建照或同戶多次成交，建照戶數多與備查相同，無法由資料判斷；顯示已售戶數已封頂在備查戶數');
     }
     for (const b of builders) {
         const st = b.status || '';

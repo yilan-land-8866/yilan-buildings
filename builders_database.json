@@ -1543,13 +1543,13 @@
     "towns": [
       "壯圍鄉"
     ],
-    "totalHouseholds": 2,
+    "totalHouseholds": 16,
     "cases": [
       {
         "id": 33,
         "caseName": "長堤NO.11",
         "town": "壯圍鄉",
-        "household": 2,
+        "household": 16,
         "permitDate": "110/10/21",
         "location": "紅葉路"
       }

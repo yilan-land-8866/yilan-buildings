@@ -142,6 +142,10 @@ function runMatching() {
     // 本次下載的原始資料中所有成交的鍵值：已在原始資料裡的紀錄，一律重新依最新規則判斷歸戶；
     // 不在原始資料裡的（內政部旬報中途批次，之後不再提供）才從舊資料保留。
     const rawKeys = new Set();
+    // 內政部「解約情形」欄寫法為「1120703全部解約」（不是「已解約」）：整筆解約的不計入成交，
+    // 並記下日期＋總價，讓舊資料／歷史種子裡同一筆也一併排除
+    const cancelledDp = new Set();
+    const isFullCancel = c => !!c && (c.includes('全部解約') || c.includes('已解約'));
     const txByTownB = {};
     const txByTownA_Building = {};
     const txByTownA_Land = {};
@@ -149,7 +153,7 @@ function runMatching() {
     // 1. Process PRE-SALE (g_lvr_land_b)
     rawTxB.forEach(row => {
         const cancel = getVal(row, ['解約情形']);
-        if (cancel && cancel.includes('已解約')) return;
+        const cancelled = isFullCancel(cancel);
 
         const town = getVal(row, ['鄉鎮市區']).trim();
         const address = getVal(row, ['土地區段位置建物區門牌', '土地位置建物門牌', '建物門牌', '門牌']).trim();
@@ -196,6 +200,7 @@ function runMatching() {
         const t = town || '宜蘭縣';
         if (!txByTownB[t]) txByTownB[t] = [];
         rawKeys.add(makeTxKey({ dateRoc, floor, totalPriceWan, areaPing }));
+        if (cancelled) { cancelledDp.add(dateRoc + '|' + Math.round(totalPriceWan)); return; }
         txByTownB[t].push({
             source: isParking ? '預售車位' : '預售屋實登',
             isParking,
@@ -221,7 +226,7 @@ function runMatching() {
     // 2. Process COMPLETED TRANSFERS (g_lvr_land_a)
     rawTxA.forEach(row => {
         const cancel = getVal(row, ['解約情形']);
-        if (cancel && cancel.includes('已解約')) return;
+        const cancelled = isFullCancel(cancel);
 
         const target = getVal(row, ['交易標的']).trim();
         const town = getVal(row, ['鄉鎮市區']).trim();
@@ -296,6 +301,7 @@ function runMatching() {
 
         if (!txByTownA_Building[t]) txByTownA_Building[t] = [];
         rawKeys.add(makeTxKey({ dateRoc, floor, totalPriceWan, areaPing }));
+        if (cancelled) { cancelledDp.add(dateRoc + '|' + Math.round(totalPriceWan)); return; }
         txByTownA_Building[t].push({
             source: '成屋/買賣實登',
             town,
@@ -520,7 +526,7 @@ function runMatching() {
             return keptDp[k] <= allowed;
         });
         priorPool.length = 0;
-        priorPool.push(...dedupedPrior);
+        priorPool.push(...dedupedPrior.filter(t => !cancelledDp.has(dpKey(t))));
 
         // Multiset merge: take all newly matched, and if prior pool had more instances for any key, preserve the extras
         const newCounts = {};
