@@ -39,7 +39,6 @@ function buildGapReport() {
     }
     for (const p of projects) if (p.caseName === '鳳凰愛買19期') add('已不在內政部清冊', p, '備查清冊', '', '內政部最新備查清冊已無此案，保留原資料');
     // 人工待決定項目
-    add('未歸戶實登候選（依使用者決定先不套用）', null, '宜蘭市宜興路三段', '', '114/02–114/12 共 10 筆預售實登未歸任何建案：內政部原始資料的建案名稱為「上喬雙福城」，與本站「上喬雙褔城」(編號427)只差一個異體字，推定屬該案；依決定未套用');
     const header = ['類別', '編號', '鄉鎮', '建案', '欄位', '目前值', '說明'];
     const out = '\ufeff' + [header, ...rows].map(r => r.map(csvCell).join(',')).join('\r\n') + '\r\n';
     fs.mkdirSync(path.join(rootDir, 'reports'), { recursive: true });

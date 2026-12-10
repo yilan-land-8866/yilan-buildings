@@ -162779,24 +162779,145 @@
     ],
     "searchTokens": "宜蘭市 上喬雙褔城 宜興路三段 上喬建設有限公司 住宅區 集合住宅 鋼筋混凝土 建管建字第00327號 雙福段742-1地號 自售:1140201~1200201;代銷:1150501~1151031; sppnmlklkijgfdg38dg 113/12/20 2024-12-20 113/11/07 2024-11-07 雙福段742-1地號 雙福段742-2地號 建管建字第00327號 113/11/07 2024-11-07",
     "salesStats": {
-      "hasSalesData": false,
-      "soldUnits": 0,
-      "rawTxCount": 0,
-      "residentialCount": 0,
+      "hasSalesData": true,
+      "soldUnits": 10,
+      "rawTxCount": 10,
+      "residentialCount": 10,
       "parkingCount": 0,
-      "presaleCount": 0,
+      "presaleCount": 10,
       "completedCount": 0,
       "totalHouseholds": 24,
-      "salesRate": 0,
+      "salesRate": 41.7,
       "isSoldOut": false,
-      "avgPricePerPing": 0,
-      "minPricePerPing": 0,
-      "maxPricePerPing": 0,
-      "avgTotalPrice": 0,
-      "minTotalPrice": 0,
-      "maxTotalPrice": 0,
-      "latestTransactionDate": "",
-      "transactions": []
+      "avgPricePerPing": 31.7,
+      "minPricePerPing": 29.8,
+      "maxPricePerPing": 34.4,
+      "avgTotalPrice": 829.9,
+      "minTotalPrice": 714,
+      "maxTotalPrice": 940,
+      "latestTransactionDate": "114/12/28",
+      "transactions": [
+        {
+          "source": "預售屋實登",
+          "isParking": false,
+          "dateRoc": "114/12/28",
+          "unit": "宜蘭縣宜蘭市宜興路三段",
+          "floor": "二層",
+          "areaPing": 23.9,
+          "pricePerPing": 29.9,
+          "totalPrice": 714,
+          "layout": "2房2廳1衛",
+          "parking": "土地2建物1車位0"
+        },
+        {
+          "source": "預售屋實登",
+          "isParking": false,
+          "dateRoc": "114/06/14",
+          "unit": "宜蘭縣宜蘭市宜興路三段",
+          "floor": "四層",
+          "areaPing": 30.5,
+          "pricePerPing": 31.8,
+          "totalPrice": 917,
+          "layout": "2房2廳1衛",
+          "parking": "一樓平面"
+        },
+        {
+          "source": "預售屋實登",
+          "isParking": false,
+          "dateRoc": "114/05/04",
+          "unit": "宜蘭縣宜蘭市宜興路三段",
+          "floor": "五層",
+          "areaPing": 30.5,
+          "pricePerPing": 32.7,
+          "totalPrice": 940,
+          "layout": "2房2廳1衛",
+          "parking": "一樓平面"
+        },
+        {
+          "source": "預售屋實登",
+          "isParking": false,
+          "dateRoc": "114/04/26",
+          "unit": "宜蘭縣宜蘭市宜興路三段",
+          "floor": "三層",
+          "areaPing": 23.7,
+          "pricePerPing": 34.4,
+          "totalPrice": 815,
+          "layout": "2房2廳1衛",
+          "parking": "土地2建物1車位0"
+        },
+        {
+          "source": "預售屋實登",
+          "isParking": false,
+          "dateRoc": "114/04/05",
+          "unit": "宜蘭縣宜蘭市宜興路三段",
+          "floor": "三層",
+          "areaPing": 25.1,
+          "pricePerPing": 34,
+          "totalPrice": 852,
+          "layout": "2房2廳1衛",
+          "parking": "土地2建物1車位0"
+        },
+        {
+          "source": "預售屋實登",
+          "isParking": false,
+          "dateRoc": "114/03/16",
+          "unit": "宜蘭縣宜蘭市宜興路三段",
+          "floor": "三層",
+          "areaPing": 23.7,
+          "pricePerPing": 34.2,
+          "totalPrice": 809,
+          "layout": "2房2廳1衛",
+          "parking": "土地2建物1車位0"
+        },
+        {
+          "source": "預售屋實登",
+          "isParking": false,
+          "dateRoc": "114/02/15",
+          "unit": "宜蘭縣宜蘭市宜興路三段",
+          "floor": "二層",
+          "areaPing": 29.1,
+          "pricePerPing": 29.8,
+          "totalPrice": 825,
+          "layout": "2房2廳1衛",
+          "parking": "一樓平面"
+        },
+        {
+          "source": "預售屋實登",
+          "isParking": false,
+          "dateRoc": "114/02/15",
+          "unit": "宜蘭縣宜蘭市宜興路三段",
+          "floor": "二層",
+          "areaPing": 30.5,
+          "pricePerPing": 29.8,
+          "totalPrice": 867,
+          "layout": "2房2廳1衛",
+          "parking": "一樓平面"
+        },
+        {
+          "source": "預售屋實登",
+          "isParking": false,
+          "dateRoc": "114/02/12",
+          "unit": "宜蘭縣宜蘭市宜興路三段",
+          "floor": "二層",
+          "areaPing": 27.7,
+          "pricePerPing": 29.8,
+          "totalPrice": 770,
+          "layout": "2房2廳1衛",
+          "parking": "一樓平面"
+        },
+        {
+          "source": "預售屋實登",
+          "isParking": false,
+          "dateRoc": "114/02/12",
+          "unit": "宜蘭縣宜蘭市宜興路三段",
+          "floor": "三層",
+          "areaPing": 27.7,
+          "pricePerPing": 30.9,
+          "totalPrice": 790,
+          "layout": "2房2廳1衛",
+          "parking": "一樓平面"
+        }
+      ]
     },
     "landStats": {
       "hasLandData": false,
@@ -162809,9 +162930,9 @@
       "totalLandAreaPing": 0,
       "transactions": []
     },
-    "_caseNameNorm": "上喬雙褔城",
+    "_caseNameNorm": "上喬雙福城",
     "_allNorms": [
-      "上喬雙褔城"
+      "上喬雙福城"
     ]
   },
   {

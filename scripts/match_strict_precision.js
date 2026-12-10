@@ -21,6 +21,7 @@ function normalizeText(str) {
         .replace(/[\s\-_－—–―·・．\.]/g, '')
         .replace(/[【】]/g, '')
         .replace(/臺/g, '台')
+        .replace(/褔/g, '福') // 異體字：內政部「上喬雙福城」＝本站「上喬雙褔城」
         .replace(/（/g, '(')
         .replace(/）/g, ')')
         .replace(/，/g, ',')
