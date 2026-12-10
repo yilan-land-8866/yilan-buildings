@@ -265,12 +265,107 @@
         @media (prefers-reduced-motion: reduce) { #xmasSnow { display: none !important; } }
         @media print { #xmasSnow, .xmas-ornaments, .xmas-greet, .xmas-hat { display: none !important; } }
     </style>
+    <style id="xmasThemeCss2">
+        .xg-sky { position: relative; height: 58px; margin: 2px 0 2px; overflow: hidden; pointer-events: none; }
+        .xg-fly { position: absolute; left: 0; top: 0; width: 190px; opacity: .95; transform: translateX(-280px); animation: xgFly 26s linear 3s infinite; will-change: transform; }
+        .xg-fly svg, .xg-parked svg { display: block; width: 100%; height: auto; }
+        @keyframes xgFly {
+            0% { transform: translate(-260px, 9px); }
+            9% { transform: translate(calc(25vw - 120px), 2px); }
+            18% { transform: translate(calc(55vw - 120px), 6px); }
+            34% { transform: translate(calc(100vw + 40px), 0px); }
+            100% { transform: translate(calc(100vw + 40px), 0px); }
+        }
+        .xg-bob { animation: xgBob 0.9s ease-in-out infinite alternate; }
+        .xg-bob2 { animation-delay: -0.45s; }
+        @keyframes xgBob { from { transform: translateY(-1.5px); } to { transform: translateY(1.5px); } }
+        .xg-trail { animation: xgTrail 1.2s ease-in-out infinite alternate; }
+        @keyframes xgTrail { from { opacity: .35; } to { opacity: 1; } }
+        .xg-tree { display: block; overflow: visible; }
+        .xg-lights circle { animation: xgTw 1.4s ease-in-out infinite alternate; }
+        .xg-lights circle:nth-child(3n+1) { animation-delay: -0.5s; }
+        .xg-lights circle:nth-child(3n+2) { animation-delay: -1s; animation-duration: 1.8s; }
+        .xg-lights circle:nth-child(4n) { animation-duration: 1.1s; }
+        @keyframes xgTw { from { opacity: .3; } to { opacity: 1; } }
+        .xg-star { transform-origin: 30px 9px; animation: xgStar 2.4s ease-in-out infinite alternate; }
+        @keyframes xgStar { from { transform: scale(.92); filter: brightness(1); } to { transform: scale(1.08); filter: brightness(1.15); } }
+        .xg-header-tree { display: inline-block; width: 38px; height: 54px; margin: -10px 0 -10px 2px; flex-shrink: 0; pointer-events: none; }
+        .xg-header-tree .xg-tree { width: 100%; height: 100%; }
+        .xg-peek { position: absolute; pointer-events: none; z-index: 2; width: 52px; top: -31px; filter: drop-shadow(0 2px 2px rgba(0,0,0,.08)); }
+        .xg-peek svg { display: block; width: 100%; height: auto; }
+        .xg-peek-deer { left: 44%; }
+        .xg-peek-santa { left: 40%; width: 54px; top: -33px; }
+        body.xmas #kpiMetricsSection > div { position: relative; }
+        .xg-footer-scene { display: flex; justify-content: center; align-items: flex-end; gap: 14px; margin: -4px auto 10px; pointer-events: none; }
+        .xg-footer-scene .xg-tree { width: 40px; height: 56px; }
+        .xg-parked { display: block; width: 230px; }
+        @media (max-width: 640px) {
+            .xg-sky { height: 44px; margin: -6px 0 0; }
+            .xg-fly { width: 140px; animation-duration: 22s; }
+            .xg-header-tree { width: 22px; height: 31px; margin: -6px 0 -6px 0; }
+            .xg-peek { display: none; }
+            .xg-footer-scene .xg-tree:last-child { display: none; }
+            .xg-footer-scene .xg-tree { width: 30px; height: 42px; }
+            .xg-parked { width: 170px; }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            .xg-sky { display: none !important; }
+            .xg-bob, .xg-trail, .xg-lights circle, .xg-star { animation: none !important; }
+            .xg-lights circle { opacity: 1; }
+        }
+        @media print { .xg-sky, .xg-peek, .xg-footer-scene, .xg-header-tree { display: none !important; } }
+    </style>
 </head>
 <body class="antialiased min-h-screen flex flex-col selection:bg-[#DCD3C3] selection:text-[#1C1B18] xmas">
 
     <!-- Top Navigation / Header -->
     <header class="bg-[#FFFFFF]/95 backdrop-blur-md border-b border-[#DCD4C5] sticky top-0 z-30 shadow-xs">
-        <div class="xmas-ornaments" aria-hidden="true"><span style="left:6%;height:10px;--c:#B3202C"></span><span style="left:14%;height:16px;--c:#C9A13B"></span><span style="left:23%;height:8px;--c:#1E6B3A"></span><span style="left:37%;height:14px;--c:#B3202C"></span><span style="left:52%;height:9px;--c:#C9A13B"></span><span style="left:66%;height:15px;--c:#1E6B3A"></span><span style="left:79%;height:8px;--c:#B3202C"></span><span style="left:91%;height:13px;--c:#C9A13B"></span></div>
+        <svg width="0" height="0" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true" focusable="false"><defs>
+<linearGradient id="xg-fur" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C58852"/><stop offset="1" stop-color="#94582F"/></linearGradient>
+<linearGradient id="xg-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E5434D"/><stop offset="1" stop-color="#A51C26"/></linearGradient>
+<linearGradient id="xg-tree" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#43A86B"/><stop offset="1" stop-color="#17573A"/></linearGradient>
+<symbol id="xg-deer" viewBox="0 -8 76 54">
+ <g stroke="#6B3E1F" stroke-width="3.2" stroke-linecap="round" fill="none"><path d="M50 30 Q56 35 63 37"/><path d="M46 31 Q48 38 52 44"/><path d="M24 30 Q18 35 10 36"/><path d="M28 31 Q26 38 22 44"/></g>
+ <path d="M19 22 q-6 -2 -4 -7 q5 1 6 5z" fill="#F5E6D0"/>
+ <ellipse cx="36" cy="25" rx="19" ry="9.5" fill="url(#xg-fur)"/>
+ <ellipse cx="37" cy="29.5" rx="12" ry="4" fill="#EED6B4"/>
+ <path d="M47 21 Q52 13 55 8 L63 12 Q57 19 54 28 Z" fill="#A86A3D"/>
+ <g stroke="#7A4A24" stroke-width="2" stroke-linecap="round" fill="none"><path d="M56 5 Q53 -1 48 -3 M53 0 L49 1.5 M50.5 -2 L49.5 -6"/><path d="M60 4 Q61 -2 66 -5 M62 -1 L66 0 M64 -3.5 L64.5 -7.5"/></g>
+ <ellipse cx="54.5" cy="6.5" rx="3.6" ry="1.8" transform="rotate(-25 54.5 6.5)" fill="#8E5530"/>
+ <ellipse cx="60" cy="10" rx="7.5" ry="6" fill="#B07443"/>
+ <ellipse cx="66.5" cy="12.3" rx="4.6" ry="3.6" fill="#D9A97B"/>
+ <circle cx="70.6" cy="11.4" r="2.7" style="fill:var(--nose,#3B2416)"/>
+ <circle cx="59.5" cy="8.4" r="1.35" fill="#2B1A10"/><circle cx="59.9" cy="8" r=".45" fill="#fff"/>
+ <circle cx="62.3" cy="12.2" r="1.6" fill="#F2A1A1" opacity=".75"/>
+ <path d="M48.5 20.5 Q52 24.5 56.5 23" stroke="#C8202F" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+ <circle cx="52.5" cy="24.8" r="2.1" fill="#F2C94C" stroke="#B8860B" stroke-width=".6"/>
+</symbol>
+<symbol id="xg-sleigh" viewBox="-6 -14 112 80">
+ <path d="M14 30 Q8 14 20 8 Q24 4 28 8 Q38 14 34 30 Z" fill="#9C6B43"/>
+ <rect x="16" y="1" width="9" height="8" rx="1.2" fill="#2F8F5B"/><rect x="19.8" y="1" width="1.6" height="8" fill="#F2C94C"/>
+ <rect x="25" y="3" width="7" height="7" rx="1.2" fill="#3D7FD1"/><rect x="27.7" y="3" width="1.4" height="7" fill="#fff"/>
+ <path d="M20 9 Q25 12 30 9" stroke="#6E4A2C" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+ <ellipse cx="54" cy="26" rx="15" ry="13" fill="#D62B35"/><path d="M57 14 L57 38" stroke="#fff" stroke-width="3"/>
+ <path d="M64 22 Q72 16 74 7" stroke="#D62B35" stroke-width="5.5" stroke-linecap="round" fill="none"/>
+ <circle cx="73.8" cy="8.6" r="2.9" fill="#fff"/><circle cx="74.4" cy="4.6" r="3.4" fill="#1E6B3A"/>
+ <circle cx="55" cy="6" r="8" fill="#F6CFB0"/>
+ <path d="M46.5 6 Q45 20 55 22 Q65 20 63.5 6 Q60 11 55 10 Q50 11 46.5 6 Z" fill="#fff"/>
+ <path d="M51 10.6 Q55 8 59 10.6 Q55 12.6 51 10.6Z" fill="#F3F3F3" stroke="#DADADA" stroke-width=".4"/>
+ <circle cx="55" cy="8.3" r="1.6" fill="#EE9E84"/>
+ <path d="M51.2 5.2 q1.2 -1.2 2.4 0 M56.4 5.2 q1.2 -1.2 2.4 0" stroke="#3B2416" stroke-width="1.1" fill="none" stroke-linecap="round"/>
+ <circle cx="50.3" cy="8" r="1.5" fill="#F29C9C" opacity=".8"/><circle cx="59.7" cy="8" r="1.5" fill="#F29C9C" opacity=".8"/>
+ <path d="M46.5 1.5 Q49 -10 60 -8 Q63.5 -4 64 1.5 Z" fill="#D62B35"/>
+ <path d="M50 -6.5 Q42 -10 38.5 -4" stroke="#D62B35" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+ <circle cx="37.8" cy="-3.2" r="3" fill="#fff"/>
+ <rect x="45" y="-0.5" width="20.5" height="4.6" rx="2.3" fill="#fff"/>
+ <path d="M8 30 Q4 50 24 52 L82 52 Q94 52 98 38 L100 27 Q90 34 74 33 L20 31 Q16 19 9 20 Z" fill="url(#xg-red)" stroke="#8E1620" stroke-width=".8"/>
+ <path d="M13 42 Q50 47 95 39" stroke="#F2C94C" stroke-width="1.6" fill="none"/>
+ <path d="M56 43.5 l1.2 2.4 2.6 .3 -1.9 1.8 .5 2.6 -2.4 -1.3 -2.4 1.3 .5 -2.6 -1.9 -1.8 2.6 -.3z" fill="#F2C94C"/>
+ <path d="M9 20 Q2 18 3 12 Q4 7 9 8" stroke="#B3202C" stroke-width="4" fill="none" stroke-linecap="round"/>
+ <path d="M2 60 L90 60 Q104 60 102 48 Q101 43 96 44" stroke="#D4A437" stroke-width="3" fill="none" stroke-linecap="round"/>
+ <path d="M28 52 L26 60 M74 52 L76 60" stroke="#D4A437" stroke-width="2.4" stroke-linecap="round"/>
+</symbol>
+</defs></svg><div class="xmas-ornaments" aria-hidden="true"><span style="left:6%;height:10px;--c:#B3202C"></span><span style="left:14%;height:16px;--c:#C9A13B"></span><span style="left:23%;height:8px;--c:#1E6B3A"></span><span style="left:37%;height:14px;--c:#B3202C"></span><span style="left:52%;height:9px;--c:#C9A13B"></span><span style="left:66%;height:15px;--c:#1E6B3A"></span><span style="left:79%;height:8px;--c:#B3202C"></span><span style="left:91%;height:13px;--c:#C9A13B"></span></div>
         <div class="fluid-container">
             <!-- Mobile: 2 rows (Row 1: Title/Badge/Export, Row 2: 4 Tabs) | Desktop: 1 row -->
             <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between py-2 sm:py-2.5 gap-2 sm:gap-4 sm:min-h-[4.5rem]">
@@ -282,7 +377,16 @@
                             <h1 class="text-base sm:text-2xl md:text-3xl font-serif-tc font-black tracking-tight sm:tracking-wide text-[#1C1B18] leading-tight truncate pl-2 sm:pl-3 pt-1">
                                 <span class="xmas-title-wrap"><svg class="xmas-hat" viewBox="0 0 64 64" aria-hidden="true"><path d="M10 46 C18 22 34 8 52 12 C46 18 44 30 46 44 Z" fill="#C8202F"/><path d="M52 12 C58 14 60 22 56 26" fill="none" stroke="#C8202F" stroke-width="6" stroke-linecap="round"/><circle cx="56" cy="28" r="6" fill="#FFFFFF"/><rect x="6" y="42" width="44" height="12" rx="6" fill="#FFFFFF" stroke="#E7E1D6" stroke-width="1.5"/></svg>宜蘭縣建案備查與實價登錄檢索</span>
                             </h1>
-                            <span class="xmas-greet hidden sm:inline-flex" title="祝您聖誕快樂、新年如意">🎄 聖誕快樂</span>
+                            <span class="xmas-greet hidden sm:inline-flex" title="祝您聖誕快樂、新年如意">🎄 聖誕快樂</span><span class="xg-header-tree" aria-hidden="true"><svg class="xg-tree" viewBox="0 0 60 84" aria-hidden="true" focusable="false">
+ <ellipse cx="30" cy="80" rx="24" ry="3" fill="#000" opacity=".08"/>
+ <rect x="26" y="64" width="8" height="12" rx="1.5" fill="#8B5A2B"/>
+ <g stroke-linejoin="round" stroke-width="2.4" stroke="#1E6B3A"><path d="M30 34 L54 63 Q30 69 6 63 Z" fill="url(#xg-tree)"/><path d="M30 22 L48 47 Q30 52 12 47 Z" fill="url(#xg-tree)"/><path d="M30 10 L42 31 Q30 35 18 31 Z" fill="url(#xg-tree)"/></g>
+ <g stroke="#F2C94C" stroke-width="1.3" fill="none" stroke-linecap="round"><path d="M18 30 Q30 36 41 28"/><path d="M13 45 Q31 52 46 42"/><path d="M8 61 Q30 68 52 58"/></g>
+ <g class="xg-lights"><circle cx="24" cy="25" r="2" fill="#FF4D5E"/><circle cx="35" cy="27" r="2" fill="#5BC0FF"/><circle cx="20" cy="41" r="2.1" fill="#FFD34D"/><circle cx="30" cy="44" r="2.1" fill="#FF8AD8"/><circle cx="40" cy="40" r="2.1" fill="#FF4D5E"/><circle cx="15" cy="57" r="2.2" fill="#5BC0FF"/><circle cx="26" cy="60" r="2.2" fill="#FF4D5E"/><circle cx="37" cy="59" r="2.2" fill="#FFD34D"/><circle cx="46" cy="55" r="2.2" fill="#FF8AD8"/><circle cx="30" cy="18" r="1.8" fill="#FFD34D"/></g>
+ <path class="xg-star" d="M30 1 L32.6 6.6 L38.6 7.2 L34 11 L35.4 17 L30 13.9 L24.6 17 L26 11 L21.4 7.2 L27.4 6.6 Z" fill="#FFD34D" stroke="#E0A800" stroke-width=".8" stroke-linejoin="round"/>
+ <rect x="7" y="69" width="13" height="10" rx="1.5" fill="#D62B35"/><rect x="12.6" y="69" width="2" height="10" fill="#F2C94C"/><path d="M13.6 69 q-4 -4 -5 0 M13.6 69 q4 -4 5 0" stroke="#F2C94C" stroke-width="1.3" fill="none"/>
+ <rect x="40" y="71" width="12" height="8" rx="1.5" fill="#2F7FD0"/><rect x="45.1" y="71" width="1.8" height="8" fill="#fff"/><path d="M46 71 q-3.5 -3.5 -4.5 0 M46 71 q3.5 -3.5 4.5 0" stroke="#fff" stroke-width="1.2" fill="none"/>
+</svg></span>
                             <button type="button" onclick="openChangelog()" title="查看每期更新日誌" class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[10.5px] sm:text-xs font-mono font-semibold bg-[#EEF4EC] text-[#2C4A24] border border-[#C5D9C0] hover:bg-[#DDEBD8] shrink-0">
                                 <span class="w-1.5 h-1.5 rounded-full bg-[#4A5D44] animate-pulse"></span>
                                 更新：2026/12/01
@@ -356,10 +460,28 @@
     <main class="fluid-container py-6 flex-1 w-full">
 
         <!-- KPI Metrics Banner (簡潔流體卡片 - 隨篩選條件動態連動) -->
+        <div class="xg-sky" aria-hidden="true"><div class="xg-fly"><svg viewBox="-40 -16 330 82" aria-hidden="true" focusable="false">
+ <g class="xg-trail"><circle cx="-6" cy="44" r="2.2" fill="#F2C94C" opacity=".9"/><circle cx="-16" cy="38" r="1.6" fill="#fff" opacity=".9"/><circle cx="-24" cy="46" r="1.4" fill="#F2C94C" opacity=".6"/><circle cx="-33" cy="40" r="1.1" fill="#fff" opacity=".5"/><path d="M-12 50 l1 2.2 2.3 .3 -1.7 1.5 .4 2.3 -2 -1.1 -2 1.1 .4 -2.3 -1.7 -1.5 2.3 -.3z" fill="#F2C94C" opacity=".8"/></g>
+ <path d="M98 31 Q132 35 164 29 M170 27 Q204 26 238 23" stroke="#C9A13B" stroke-width="1.3" fill="none"/>
+ <use href="#xg-sleigh" x="-6" y="-14" width="112" height="80"/>
+ <g class="xg-bob xg-bob2"><use href="#xg-deer" x="112" y="-4" width="76" height="54"/></g>
+ <g class="xg-bob"><use href="#xg-deer" x="186" y="-10" width="76" height="54" style="--nose:#E0313A"/><circle cx="256.6" cy="-0.6" r="4.5" fill="#FF5A63" opacity=".25"/></g>
+</svg></div></div>
         <section id="kpiMetricsSection" class="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4.5 mb-6">
             
             <!-- 1. 建案備查總數 -->
             <div class="bg-[#FFFFFF] p-4 sm:p-5 rounded-2xl border border-[#DCD4C5] shadow-xs flex items-center justify-between transition-all duration-200">
+                <span class="xg-peek xg-peek-deer" aria-hidden="true"><svg viewBox="0 0 56 44" focusable="false">
+ <g stroke="#7A4A24" stroke-width="2.4" stroke-linecap="round" fill="none"><path d="M21 15 Q15 7 13 1 M16.8 8.6 L10.5 7.5 M14.2 4 L17.8 1.5"/><path d="M35 15 Q41 7 43 1 M39.2 8.6 L45.5 7.5 M41.8 4 L38.2 1.5"/></g>
+ <ellipse cx="15.5" cy="20.5" rx="5.2" ry="2.7" transform="rotate(-22 15.5 20.5)" fill="#A86A3D"/><ellipse cx="40.5" cy="20.5" rx="5.2" ry="2.7" transform="rotate(22 40.5 20.5)" fill="#A86A3D"/>
+ <ellipse cx="28" cy="25" rx="11" ry="10.5" fill="url(#xg-fur)"/>
+ <ellipse cx="28" cy="31" rx="7.2" ry="5" fill="#E2BC90"/>
+ <circle cx="28" cy="28.4" r="3.3" fill="#E0313A"/><circle cx="26.9" cy="27.4" r="1" fill="#fff" opacity=".75"/>
+ <circle cx="23.4" cy="22.4" r="1.75" fill="#2B1A10"/><circle cx="32.6" cy="22.4" r="1.75" fill="#2B1A10"/><circle cx="23.9" cy="21.8" r=".55" fill="#fff"/><circle cx="33.1" cy="21.8" r=".55" fill="#fff"/>
+ <circle cx="20.5" cy="27.5" r="1.8" fill="#F2A1A1" opacity=".7"/><circle cx="35.5" cy="27.5" r="1.8" fill="#F2A1A1" opacity=".7"/>
+ <path d="M25.5 33.2 q2.5 2 5 0" stroke="#7A4A24" stroke-width="1" fill="none" stroke-linecap="round"/>
+ <ellipse cx="14" cy="39" rx="4.6" ry="3.1" fill="#6B3E1F"/><ellipse cx="42" cy="39" rx="4.6" ry="3.1" fill="#6B3E1F"/>
+</svg></span>
                 <div>
                     <p id="kpiLabelTotalCases" class="text-xs font-semibold text-[#6E675B] uppercase tracking-wider truncate max-w-[140px] sm:max-w-none">建案備查總數</p>
                     <h3 id="kpiTotalCases" class="text-2xl sm:text-3xl font-serif-tc font-bold text-[#1C1B18] mt-0.5">--</h3>
@@ -396,6 +518,18 @@
 
             <!-- 4. 申報總戶數 -->
             <div class="bg-[#FFFFFF] p-4 sm:p-5 rounded-2xl border border-[#DCD4C5] shadow-xs flex items-center justify-between transition-all duration-200">
+                <span class="xg-peek xg-peek-santa" aria-hidden="true"><svg viewBox="0 0 56 46" focusable="false">
+ <path d="M15 17 Q20 2 34 3 Q44 5 44 17 Z" fill="#D62B35"/>
+ <path d="M38 5 Q48 4 50 12" stroke="#D62B35" stroke-width="5" fill="none" stroke-linecap="round"/><circle cx="50.5" cy="13.8" r="3.4" fill="#fff"/>
+ <circle cx="29" cy="24" r="10" fill="#F6CFB0"/>
+ <rect x="13" y="14.5" width="32" height="6" rx="3" fill="#fff"/>
+ <path d="M18.5 24 Q17 40 29 42 Q41 40 39.5 24 Q35 30 29 29 Q23 30 18.5 24 Z" fill="#fff"/>
+ <path d="M23.5 29.2 Q29 25.6 34.5 29.2 Q29 31.6 23.5 29.2Z" fill="#F4F4F4" stroke="#DCDCDC" stroke-width=".5"/>
+ <circle cx="29" cy="26.3" r="2" fill="#EE9E84"/>
+ <path d="M23.5 23.2 q1.6 -1.6 3.2 0 M31.3 23.2 q1.6 -1.6 3.2 0" stroke="#3B2416" stroke-width="1.3" fill="none" stroke-linecap="round"/>
+ <circle cx="21.8" cy="26.5" r="1.8" fill="#F29C9C" opacity=".8"/><circle cx="36.2" cy="26.5" r="1.8" fill="#F29C9C" opacity=".8"/>
+ <ellipse cx="11" cy="40" rx="5.2" ry="4.2" fill="#1E6B3A"/><ellipse cx="47" cy="40" rx="5.2" ry="4.2" fill="#1E6B3A"/>
+</svg></span>
                 <div>
                     <p id="kpiLabelTotalHouseholds" class="text-xs font-semibold text-[#6E675B] uppercase tracking-wider truncate max-w-[140px] sm:max-w-none">申報總戶數</p>
                     <h3 id="kpiTotalHouseholds" class="text-2xl sm:text-3xl font-serif-tc font-bold text-[#1C1B18] mt-0.5">--</h3>
@@ -1263,6 +1397,31 @@
 
     <!-- Footer -->
     <footer class="bg-[#FFFFFF] border-t border-[#DCD4C5] py-6 mt-12 text-center text-xs text-[#6E675B] no-print space-y-1">
+        <div class="xg-footer-scene" aria-hidden="true"><svg class="xg-tree" viewBox="0 0 60 84" aria-hidden="true" focusable="false">
+ <ellipse cx="30" cy="80" rx="24" ry="3" fill="#000" opacity=".08"/>
+ <rect x="26" y="64" width="8" height="12" rx="1.5" fill="#8B5A2B"/>
+ <g stroke-linejoin="round" stroke-width="2.4" stroke="#1E6B3A"><path d="M30 34 L54 63 Q30 69 6 63 Z" fill="url(#xg-tree)"/><path d="M30 22 L48 47 Q30 52 12 47 Z" fill="url(#xg-tree)"/><path d="M30 10 L42 31 Q30 35 18 31 Z" fill="url(#xg-tree)"/></g>
+ <g stroke="#F2C94C" stroke-width="1.3" fill="none" stroke-linecap="round"><path d="M18 30 Q30 36 41 28"/><path d="M13 45 Q31 52 46 42"/><path d="M8 61 Q30 68 52 58"/></g>
+ <g class="xg-lights"><circle cx="24" cy="25" r="2" fill="#FF4D5E"/><circle cx="35" cy="27" r="2" fill="#5BC0FF"/><circle cx="20" cy="41" r="2.1" fill="#FFD34D"/><circle cx="30" cy="44" r="2.1" fill="#FF8AD8"/><circle cx="40" cy="40" r="2.1" fill="#FF4D5E"/><circle cx="15" cy="57" r="2.2" fill="#5BC0FF"/><circle cx="26" cy="60" r="2.2" fill="#FF4D5E"/><circle cx="37" cy="59" r="2.2" fill="#FFD34D"/><circle cx="46" cy="55" r="2.2" fill="#FF8AD8"/><circle cx="30" cy="18" r="1.8" fill="#FFD34D"/></g>
+ <path class="xg-star" d="M30 1 L32.6 6.6 L38.6 7.2 L34 11 L35.4 17 L30 13.9 L24.6 17 L26 11 L21.4 7.2 L27.4 6.6 Z" fill="#FFD34D" stroke="#E0A800" stroke-width=".8" stroke-linejoin="round"/>
+ <rect x="7" y="69" width="13" height="10" rx="1.5" fill="#D62B35"/><rect x="12.6" y="69" width="2" height="10" fill="#F2C94C"/><path d="M13.6 69 q-4 -4 -5 0 M13.6 69 q4 -4 5 0" stroke="#F2C94C" stroke-width="1.3" fill="none"/>
+ <rect x="40" y="71" width="12" height="8" rx="1.5" fill="#2F7FD0"/><rect x="45.1" y="71" width="1.8" height="8" fill="#fff"/><path d="M46 71 q-3.5 -3.5 -4.5 0 M46 71 q3.5 -3.5 4.5 0" stroke="#fff" stroke-width="1.2" fill="none"/>
+</svg><span class="xg-parked"><svg viewBox="-40 -16 330 82" aria-hidden="true" focusable="false">
+ <g class="xg-trail"><circle cx="-6" cy="44" r="2.2" fill="#F2C94C" opacity=".9"/><circle cx="-16" cy="38" r="1.6" fill="#fff" opacity=".9"/><circle cx="-24" cy="46" r="1.4" fill="#F2C94C" opacity=".6"/><circle cx="-33" cy="40" r="1.1" fill="#fff" opacity=".5"/><path d="M-12 50 l1 2.2 2.3 .3 -1.7 1.5 .4 2.3 -2 -1.1 -2 1.1 .4 -2.3 -1.7 -1.5 2.3 -.3z" fill="#F2C94C" opacity=".8"/></g>
+ <path d="M98 31 Q132 35 164 29 M170 27 Q204 26 238 23" stroke="#C9A13B" stroke-width="1.3" fill="none"/>
+ <use href="#xg-sleigh" x="-6" y="-14" width="112" height="80"/>
+ <g class="xg-bob xg-bob2"><use href="#xg-deer" x="112" y="-4" width="76" height="54"/></g>
+ <g class="xg-bob"><use href="#xg-deer" x="186" y="-10" width="76" height="54" style="--nose:#E0313A"/><circle cx="256.6" cy="-0.6" r="4.5" fill="#FF5A63" opacity=".25"/></g>
+</svg></span><svg class="xg-tree" viewBox="0 0 60 84" aria-hidden="true" focusable="false">
+ <ellipse cx="30" cy="80" rx="24" ry="3" fill="#000" opacity=".08"/>
+ <rect x="26" y="64" width="8" height="12" rx="1.5" fill="#8B5A2B"/>
+ <g stroke-linejoin="round" stroke-width="2.4" stroke="#1E6B3A"><path d="M30 34 L54 63 Q30 69 6 63 Z" fill="url(#xg-tree)"/><path d="M30 22 L48 47 Q30 52 12 47 Z" fill="url(#xg-tree)"/><path d="M30 10 L42 31 Q30 35 18 31 Z" fill="url(#xg-tree)"/></g>
+ <g stroke="#F2C94C" stroke-width="1.3" fill="none" stroke-linecap="round"><path d="M18 30 Q30 36 41 28"/><path d="M13 45 Q31 52 46 42"/><path d="M8 61 Q30 68 52 58"/></g>
+ <g class="xg-lights"><circle cx="24" cy="25" r="2" fill="#FF4D5E"/><circle cx="35" cy="27" r="2" fill="#5BC0FF"/><circle cx="20" cy="41" r="2.1" fill="#FFD34D"/><circle cx="30" cy="44" r="2.1" fill="#FF8AD8"/><circle cx="40" cy="40" r="2.1" fill="#FF4D5E"/><circle cx="15" cy="57" r="2.2" fill="#5BC0FF"/><circle cx="26" cy="60" r="2.2" fill="#FF4D5E"/><circle cx="37" cy="59" r="2.2" fill="#FFD34D"/><circle cx="46" cy="55" r="2.2" fill="#FF8AD8"/><circle cx="30" cy="18" r="1.8" fill="#FFD34D"/></g>
+ <path class="xg-star" d="M30 1 L32.6 6.6 L38.6 7.2 L34 11 L35.4 17 L30 13.9 L24.6 17 L26 11 L21.4 7.2 L27.4 6.6 Z" fill="#FFD34D" stroke="#E0A800" stroke-width=".8" stroke-linejoin="round"/>
+ <rect x="7" y="69" width="13" height="10" rx="1.5" fill="#D62B35"/><rect x="12.6" y="69" width="2" height="10" fill="#F2C94C"/><path d="M13.6 69 q-4 -4 -5 0 M13.6 69 q4 -4 5 0" stroke="#F2C94C" stroke-width="1.3" fill="none"/>
+ <rect x="40" y="71" width="12" height="8" rx="1.5" fill="#2F7FD0"/><rect x="45.1" y="71" width="1.8" height="8" fill="#fff"/><path d="M46 71 q-3.5 -3.5 -4.5 0 M46 71 q3.5 -3.5 4.5 0" stroke="#fff" stroke-width="1.2" fill="none"/>
+</svg></div>
         <p class="font-serif-tc font-bold text-[#38342D] tracking-wide">宜蘭縣建案備查與實價登錄銷售檢索系統</p>
         <p class="text-xs text-[#7A7366]">資料來源：內政部不動產交易實價查詢服務網 ＆ 經濟部商工登記資料庫 · 最新更新日期：<b class="text-[#2C4A24] font-mono font-bold">2026/12/01</b></p>
     </footer>
