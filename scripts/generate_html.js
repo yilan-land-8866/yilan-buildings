@@ -7,6 +7,114 @@ const buildersDbPath = path.join(rootDir, 'builders_database.json');
 const htmlPath = path.join(rootDir, '宜蘭建案檢索系統.html');
 const indexPath = path.join(rootDir, 'index.html');
 
+
+// ============================================================
+// 🎄 聖誕節主題開關：true＝開啟（紅綠金配色、飄雪、標題裝飾、聖誕快樂）
+//    節日過後改成 false 再重新產生頁面即可完全關閉（不會留下任何聖誕元素）
+// ============================================================
+const CHRISTMAS_THEME = true;
+
+const XMAS_CSS = `
+    <style id="xmasThemeCss">
+        body.xmas {
+            --wabi-bg: #FBF7F0;
+            --x-red: #B3202C;
+            --x-red-dark: #8E1620;
+            --x-green: #1E6B3A;
+            --x-green-dark: #134A28;
+            --x-gold: #C9A13B;
+            background-color: #FBF7F0;
+            background-image:
+                radial-gradient(circle at 12% 18%, rgba(179, 32, 44, 0.05) 0, transparent 40%),
+                radial-gradient(circle at 88% 8%, rgba(30, 107, 58, 0.06) 0, transparent 38%),
+                radial-gradient(circle at 70% 90%, rgba(201, 161, 59, 0.06) 0, transparent 40%);
+            background-attachment: fixed;
+        }
+        /* 頁首：上方紅色細邊＋下方糖果條紋 */
+        body.xmas > header { border-top: 3px solid var(--x-red); position: sticky; }
+        body.xmas > header::after {
+            content: ""; position: absolute; left: 0; right: 0; bottom: -4px; height: 4px; pointer-events: none;
+            background: repeating-linear-gradient(135deg, var(--x-red) 0 10px, #FFFFFF 10px 20px, var(--x-green) 20px 30px, #FFFFFF 30px 40px);
+            opacity: 0.85;
+        }
+        body.xmas h1 { color: var(--x-red-dark) !important; }
+        /* 深色主按鈕／分頁／彈窗標頭 → 聖誕綠 */
+        body.xmas [class~="bg-[#1C1B18]"] { background-color: var(--x-green) !important; }
+        body.xmas [class~="hover:bg-[#38342D]"]:hover { background-color: var(--x-green-dark) !important; }
+        body.xmas [class~="text-[#E5C392]"] { color: #F3D27A !important; }
+        body.xmas #detailModal [class~="bg-[#1C1B18]"] { background: linear-gradient(120deg, var(--x-green-dark), var(--x-green)) !important; border-bottom: 3px solid var(--x-gold); }
+        /* 咖啡色重點字 → 聖誕紅；綠色字 → 聖誕綠；金色字 → 金 */
+        body.xmas [class~="text-[#7A5338]"] { color: var(--x-red) !important; }
+        body.xmas [class~="text-[#4A2F1C]"] { color: var(--x-red-dark) !important; }
+        body.xmas [class~="text-[#4A5D44]"], body.xmas [class~="text-[#2C4A24]"] { color: var(--x-green) !important; }
+        body.xmas [class~="text-[#8C6D2B]"] { color: #A57E1B !important; }
+        body.xmas [class~="bg-[#4A5D44]"] { background-color: var(--x-green) !important; }
+        body.xmas [class~="bg-[#7A5338]"] { background-color: var(--x-red) !important; }
+        body.xmas [class~="bg-[#F7EFE8]"] { background-color: #FCEDEE !important; }
+        body.xmas [class~="border-[#DECDBE]"] { border-color: #EFC4C8 !important; }
+        body.xmas [class~="bg-[#F2ECE1]"] { background-color: #F3EEE2 !important; }
+        /* 排序鈕、鄉鎮鈕、表頭排序中 */
+        body.xmas .sort-toggle-btn.active, body.xmas .town-btn.active { background-color: var(--x-red) !important; border-color: var(--x-red) !important; box-shadow: 0 3px 10px rgba(179, 32, 44, 0.25) !important; }
+        body.xmas .sort-toggle-btn.active .sort-arrow, body.xmas .sort-toggle-btn.active .sort-icon { color: #FFE9A8 !important; }
+        body.xmas .sortable-th.active-sort { background-color: #F6E3C8 !important; }
+        /* KPI 卡片上緣：紅／綠／金交錯 */
+        body.xmas #kpiMetricsSection > div { border-top: 3px solid var(--x-gold) !important; }
+        body.xmas #kpiMetricsSection > div:nth-child(1) { border-top-color: var(--x-red) !important; }
+        body.xmas #kpiMetricsSection > div:nth-child(2) { border-top-color: var(--x-green) !important; }
+        /* 標題聖誕帽、聖誕快樂徽章、彩球吊飾 */
+        .xmas-title-wrap { position: relative; display: inline-flex; align-items: center; min-width: 0; }
+        .xmas-hat { position: absolute; left: -0.55em; top: -0.62em; width: 1.05em; height: 1.05em; transform: rotate(-22deg); pointer-events: none; }
+        .xmas-greet { display: inline-flex; align-items: center; gap: 0.25rem; padding: 0.05rem 0.5rem; border-radius: 9999px; font-size: 0.72rem; font-weight: 700; color: #FFFFFF;
+            background: linear-gradient(90deg, var(--x-red), var(--x-green)); border: 1px solid var(--x-gold); white-space: nowrap; letter-spacing: 0.05em; }
+        .xmas-ornaments { position: absolute; left: 0; right: 0; top: 100%; height: 22px; pointer-events: none; overflow: hidden; z-index: 1; }
+        .xmas-ornaments span { position: absolute; top: 3px; width: 2px; background: rgba(201, 161, 59, 0.7); }
+        .xmas-ornaments span::after { content: ""; position: absolute; left: -4px; bottom: -9px; width: 10px; height: 10px; border-radius: 50%; box-shadow: inset -2px -2px 0 rgba(0,0,0,0.15); background: var(--c, #B3202C); }
+        #xmasSnow { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 45; }
+        @media (max-width: 640px) { .xmas-ornaments { display: none; } .xmas-hat { left: -0.45em; top: -0.55em; } }
+        @media (prefers-reduced-motion: reduce) { #xmasSnow { display: none !important; } }
+        @media print { #xmasSnow, .xmas-ornaments, .xmas-greet, .xmas-hat { display: none !important; } }
+    </style>`;
+
+const XMAS_HAT_SVG = '<svg class="xmas-hat" viewBox="0 0 64 64" aria-hidden="true"><path d="M10 46 C18 22 34 8 52 12 C46 18 44 30 46 44 Z" fill="#C8202F"/><path d="M52 12 C58 14 60 22 56 26" fill="none" stroke="#C8202F" stroke-width="6" stroke-linecap="round"/><circle cx="56" cy="28" r="6" fill="#FFFFFF"/><rect x="6" y="42" width="44" height="12" rx="6" fill="#FFFFFF" stroke="#E7E1D6" stroke-width="1.5"/></svg>';
+
+const XMAS_ORNAMENTS = '<div class="xmas-ornaments" aria-hidden="true">'
+    + [[6, 10, '#B3202C'], [14, 16, '#C9A13B'], [23, 8, '#1E6B3A'], [37, 14, '#B3202C'], [52, 9, '#C9A13B'], [66, 15, '#1E6B3A'], [79, 8, '#B3202C'], [91, 13, '#C9A13B']]
+        .map(o => '<span style="left:' + o[0] + '%;height:' + o[1] + 'px;--c:' + o[2] + '"></span>').join('')
+    + '</div>';
+
+// 輕量飄雪：canvas、不攔截點擊、尊重「減少動態效果」、分頁隱藏時暫停
+const XMAS_JS = `
+    <canvas id="xmasSnow" aria-hidden="true"></canvas>
+    <script>
+    (function () {
+        try {
+            if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+            var c = document.getElementById('xmasSnow'); if (!c || !c.getContext) return;
+            var ctx = c.getContext('2d'), W = 0, H = 0, dpr = Math.min(window.devicePixelRatio || 1, 2), flakes = [], running = true;
+            function size() { W = window.innerWidth; H = window.innerHeight; c.width = W * dpr; c.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0); }
+            function make(top) { return { x: Math.random() * W, y: top ? -10 : Math.random() * H, r: 1 + Math.random() * 2.2, s: 0.3 + Math.random() * 0.8, d: Math.random() * Math.PI * 2, o: 0.35 + Math.random() * 0.45 }; }
+            size();
+            var n = W < 640 ? 22 : 45;
+            for (var i = 0; i < n; i++) flakes.push(make(false));
+            window.addEventListener('resize', size);
+            document.addEventListener('visibilitychange', function () { running = !document.hidden; if (running) requestAnimationFrame(tick); });
+            function tick() {
+                if (!running) return;
+                ctx.clearRect(0, 0, W, H);
+                for (var i = 0; i < flakes.length; i++) {
+                    var f = flakes[i];
+                    f.y += f.s; f.d += 0.01; f.x += Math.sin(f.d) * 0.35;
+                    if (f.y > H + 5) flakes[i] = f = make(true);
+                    ctx.beginPath(); ctx.arc(f.x, f.y, f.r, 0, 6.2832);
+                    ctx.fillStyle = 'rgba(255,255,255,' + f.o + ')'; ctx.shadowColor = 'rgba(150,170,190,0.6)'; ctx.shadowBlur = 2; ctx.fill();
+                }
+                requestAnimationFrame(tick);
+            }
+            requestAnimationFrame(tick);
+        } catch (e) { /* 裝飾效果，失敗不影響頁面 */ }
+    })();
+    </script>`;
+
 function buildHTML(updateDate) {
     console.log('📄 [Step 3/4] 編譯產生 index.html 與 宜蘭建案檢索系統.html...');
     const jsonData = fs.readFileSync(jsonPath, 'utf-8');
@@ -382,11 +490,13 @@ const htmlTemplate = `<!DOCTYPE html>
             body { background: white; }
         }
     </style>
+    ${CHRISTMAS_THEME ? XMAS_CSS : ''}
 </head>
-<body class="antialiased min-h-screen flex flex-col selection:bg-[#DCD3C3] selection:text-[#1C1B18]">
+<body class="antialiased min-h-screen flex flex-col selection:bg-[#DCD3C3] selection:text-[#1C1B18]${CHRISTMAS_THEME ? ' xmas' : ''}">
 
     <!-- Top Navigation / Header -->
     <header class="bg-[#FFFFFF]/95 backdrop-blur-md border-b border-[#DCD4C5] sticky top-0 z-30 shadow-xs">
+        ${CHRISTMAS_THEME ? XMAS_ORNAMENTS : ''}
         <div class="fluid-container">
             <!-- Mobile: 2 rows (Row 1: Title/Badge/Export, Row 2: 4 Tabs) | Desktop: 1 row -->
             <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between py-2 sm:py-2.5 gap-2 sm:gap-4 sm:min-h-[4.5rem]">
@@ -395,9 +505,10 @@ const htmlTemplate = `<!DOCTYPE html>
                 <div class="flex items-center justify-between min-w-0 flex-1">
                     <div class="min-w-0">
                         <div class="flex items-center gap-2 flex-wrap">
-                            <h1 class="text-base sm:text-2xl md:text-3xl font-serif-tc font-black tracking-tight sm:tracking-wide text-[#1C1B18] leading-tight truncate">
-                                宜蘭縣建案備查與實價登錄檢索
+                            <h1 class="text-base sm:text-2xl md:text-3xl font-serif-tc font-black tracking-tight sm:tracking-wide text-[#1C1B18] leading-tight truncate${CHRISTMAS_THEME ? ' pl-2 sm:pl-3 pt-1' : ''}">
+                                ${CHRISTMAS_THEME ? '<span class="xmas-title-wrap">' + XMAS_HAT_SVG + '宜蘭縣建案備查與實價登錄檢索</span>' : '宜蘭縣建案備查與實價登錄檢索'}
                             </h1>
+                            ${CHRISTMAS_THEME ? '<span class="xmas-greet hidden sm:inline-flex" title="祝您聖誕快樂、新年如意">🎄 聖誕快樂</span>' : ''}
                             <button type="button" onclick="openChangelog()" title="查看每期更新日誌" class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[10.5px] sm:text-xs font-mono font-semibold bg-[#EEF4EC] text-[#2C4A24] border border-[#C5D9C0] hover:bg-[#DDEBD8] shrink-0">
                                 <span class="w-1.5 h-1.5 rounded-full bg-[#4A5D44] animate-pulse"></span>
                                 更新：${updateDateStr}
@@ -4097,6 +4208,7 @@ const htmlTemplate = `<!DOCTYPE html>
         } catch (e) { /* 不影響頁面 */ }
     })();
     </script>
+    ${CHRISTMAS_THEME ? XMAS_JS : ''}
 </body>
 </html>`;
 
