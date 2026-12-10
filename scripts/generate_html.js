@@ -515,6 +515,7 @@ const htmlTemplate = `<!DOCTYPE html>
                     <p id="kpiLabelTotalHouseholds" class="text-xs font-semibold text-[#6E675B] uppercase tracking-wider truncate max-w-[140px] sm:max-w-none">申報總戶數</p>
                     <h3 id="kpiTotalHouseholds" class="text-2xl sm:text-3xl font-serif-tc font-bold text-[#1C1B18] mt-0.5">--</h3>
                     <p id="kpiTotalHouseholdsSub" class="text-[11px] text-[#4A5D44] font-semibold">已銷售 -- 戶</p>
+                    <p id="kpiCancelSub" class="text-[11px] text-[#9B3B2F] font-semibold">解約 -- 戶</p>
                 </div>
                 <div class="w-10 h-10 rounded-xl bg-[#EEF3F7] text-[#3D5266] flex items-center justify-center border border-[#C5D5E2] shrink-0">
                     <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8.25 21v-4.875c0-.621.504-1.125 1.125-1.125h5.25c.621 0 1.125.504 1.125 1.125V21m0 0h4.5V3.545M12.75 21h7.5V10.75M2.25 21h1.5m18 0h-18M2.25 9l4.5-1.636M18.75 3l-1.5.545m0 6.205l3 1m1.5.5l-1.5-.5M6.75 7.364V3h-3v6M12 3v18"/></svg>
@@ -694,6 +695,11 @@ const htmlTemplate = `<!DOCTYPE html>
                         <span id="arrowSort_avgPrice" class="sort-arrow font-mono">▼</span>
                     </button>
 
+                    <button onclick="toggleSortButton('cancel')" id="btnSort_cancel" class="sort-toggle-btn" title="點擊切換解約戶數排序">
+                        <span>解約數</span>
+                        <span id="arrowSort_cancel" class="sort-arrow font-mono">▼</span>
+                    </button>
+
                     <button onclick="toggleSortButton('caseName')" id="btnSort_caseName" class="sort-toggle-btn" title="點擊切換案名期數排序">
                         <span>建案名稱</span>
                         <span id="arrowSort_caseName" class="sort-arrow font-mono">▲</span>
@@ -763,6 +769,12 @@ const htmlTemplate = `<!DOCTYPE html>
                                     <div class="flex items-center justify-center gap-1">
                                         <span>實登均價</span>
                                         <span class="text-[11px] text-[#7A7366] font-mono" id="sortIcon_avgPrice">↕</span>
+                                    </div>
+                                </th>
+                                <th class="py-3 px-2 text-center min-w-[5.5rem] sortable-th" onclick="toggleSortButton('cancel')" id="th_cancel">
+                                    <div class="flex items-center justify-center gap-1">
+                                        <span>解約數</span>
+                                        <span class="text-[11px] text-[#7A7366] font-mono" id="sortIcon_cancel">↕</span>
                                     </div>
                                 </th>
                                 <th class="py-3 px-3 min-w-[10rem]">坐落街道 / 基地</th>
@@ -1465,6 +1477,35 @@ const htmlTemplate = `<!DOCTYPE html>
                     </div>
                 </div>
 
+                <!-- 2.2 解約明細 -->
+                <div id="modalCancelSection" class="bg-[#FFFFFF] p-4 sm:p-5 rounded-2xl border border-[#E8CFCB] shadow-xs">
+                    <div class="flex items-center justify-between mb-2.5 flex-wrap gap-2">
+                        <span class="text-sm font-serif-tc font-bold text-[#1C1B18] tracking-wide flex items-center gap-1.5">
+                            <span>解約明細</span>
+                            <span id="modalCancelBadge" class="bg-[#FBEDEA] text-[#9B3B2F] px-2 py-0.2 rounded-full text-xs font-mono font-bold">0 戶</span>
+                        </span>
+                        <span id="modalCancelSummary" class="text-[11px] font-semibold text-[#9B3B2F]"></span>
+                    </div>
+                    <div id="modalCancelEmpty" class="text-xs text-[#7A7366] py-2">內政部實價登錄資料中，此案沒有解約紀錄。</div>
+                    <div id="modalCancelTableWrap" class="overflow-x-auto max-h-64 overflow-y-auto rounded-xl border border-[#EBE5DA] hidden">
+                        <table class="w-full text-left text-xs text-[#24211D]">
+                            <thead class="bg-[#FAF8F5] text-[#38342D] font-serif-tc font-bold sticky top-0 border-b border-[#DCD4C5]">
+                                <tr>
+                                    <th class="py-2 px-2.5">解約日期</th>
+                                    <th class="py-2 px-2 text-center">解約類型</th>
+                                    <th class="py-2 px-2.5">原成交日期</th>
+                                    <th class="py-2 px-2.5">棟別 / 戶別</th>
+                                    <th class="py-2 px-2 text-center">樓層</th>
+                                    <th class="py-2 px-2 text-right font-bold text-[#1C1B18]">總價(萬元)</th>
+                                </tr>
+                            </thead>
+                            <tbody id="modalCancelTableBody" class="divide-y divide-[#EBE5DA]">
+                            </tbody>
+                        </table>
+                    </div>
+                    <p class="text-[10.5px] text-[#7A7366] mt-2">資料來源：內政部預售屋實價登錄「解約情形」欄。全部解約的交易不計入已售戶數；部分解約的交易仍計入已售。</p>
+                </div>
+
                 <!-- 2.5 基地原始購地實價紀錄 (建商購地成本參考 - 獨立呈現) -->
                 <div class="bg-[#FFFFFF] p-4 sm:p-5 rounded-2xl border border-[#DCD4C5] shadow-xs">
                     <div class="flex items-center justify-between mb-2.5 flex-wrap gap-2">
@@ -1639,6 +1680,8 @@ const htmlTemplate = `<!DOCTYPE html>
             'avgPrice_asc': '實登單價 ▲',
             'caseName_asc': '建案名稱 ▲',
             'caseName_desc': '建案名稱 ▼',
+            'cancel_desc': '解約戶數 ▼',
+            'cancel_asc': '解約戶數 ▲',
             'household_desc': '總戶數 ▼',
             'household_asc': '總戶數 ▲',
             'town_asc': '鄉鎮市區 ▲',
@@ -1879,6 +1922,10 @@ const htmlTemplate = `<!DOCTYPE html>
 
             document.getElementById('kpiTotalHouseholds').innerText = totalPlannedUnits.toLocaleString() + ' 戶';
             document.getElementById('kpiTotalHouseholdsSub').innerText = \`已銷售 \${totalSold.toLocaleString()} 戶 (佔 \${rateVal}%)\`;
+            const cFull = list.reduce((a, p) => a + ((p.cancelStats && p.cancelStats.full) || 0), 0);
+            const cPart = list.reduce((a, p) => a + ((p.cancelStats && p.cancelStats.partial) || 0), 0);
+            const cancelSubEl = document.getElementById('kpiCancelSub');
+            if (cancelSubEl) cancelSubEl.innerText = '解約 ' + (cFull + cPart).toLocaleString() + ' 戶（全部 ' + cFull + '・部分 ' + cPart + '）';
         }
 
         function buildTownPills() {
@@ -2000,7 +2047,7 @@ const htmlTemplate = `<!DOCTYPE html>
                 currentSortDir = (currentSortDir === 'asc') ? 'desc' : 'asc';
             } else {
                 currentSortKey = key;
-                if (key === 'permitDate' || key === 'household' || key === 'salesRate' || key === 'avgPrice') {
+                if (key === 'permitDate' || key === 'household' || key === 'salesRate' || key === 'avgPrice' || key === 'cancel') {
                     currentSortDir = 'desc';
                 } else {
                     currentSortDir = 'asc';
@@ -2011,7 +2058,7 @@ const htmlTemplate = `<!DOCTYPE html>
         }
 
         function updateSortUI() {
-            const sortKeys = ['permitDate', 'salesRate', 'avgPrice', 'caseName', 'household', 'builder', 'town'];
+            const sortKeys = ['permitDate', 'salesRate', 'avgPrice', 'cancel', 'caseName', 'household', 'builder', 'town'];
             sortKeys.forEach(k => {
                 const btn = document.getElementById(\`btnSort_\${k}\`);
                 const arrow = document.getElementById(\`arrowSort_\${k}\`);
@@ -2022,12 +2069,12 @@ const htmlTemplate = `<!DOCTYPE html>
                     arrow.innerText = (currentSortDir === 'desc') ? '▼' : '▲';
                 } else {
                     btn.classList.remove('active');
-                    if (k === 'permitDate' || k === 'household' || k === 'salesRate' || k === 'avgPrice') arrow.innerText = '▼';
+                    if (k === 'permitDate' || k === 'household' || k === 'salesRate' || k === 'avgPrice' || k === 'cancel') arrow.innerText = '▼';
                     else arrow.innerText = '▲';
                 }
             });
 
-            ['town', 'caseName', 'builder', 'salesRate', 'avgPrice', 'household', 'permitDate'].forEach(col => {
+            ['town', 'caseName', 'builder', 'salesRate', 'avgPrice', 'cancel', 'household', 'permitDate'].forEach(col => {
                 const th = document.getElementById(\`th_\${col}\`);
                 const icon = document.getElementById(\`sortIcon_\${col}\`);
                 if (!th || !icon) return;
@@ -2053,6 +2100,8 @@ const htmlTemplate = `<!DOCTYPE html>
                     res = (a.salesStats?.salesRate || 0) - (b.salesStats?.salesRate || 0);
                 } else if (currentSortKey === 'avgPrice') {
                     res = (a.salesStats?.avgPricePerPing || 0) - (b.salesStats?.avgPricePerPing || 0);
+                } else if (currentSortKey === 'cancel') {
+                    res = ((a.cancelStats && a.cancelStats.total) || 0) - ((b.cancelStats && b.cancelStats.total) || 0);
                 } else if (currentSortKey === 'builder') {
                     res = smartNaturalCompare(a.builder || '', b.builder || '');
                 } else if (currentSortKey === 'town') {
@@ -2241,6 +2290,7 @@ const htmlTemplate = `<!DOCTYPE html>
                                 <div class="text-[11px] font-semibold \${isSoldOut ? 'text-[#2C4A24] font-bold' : (hasSales ? 'text-[#4A5D44]' : 'text-[#7A7366]')} mt-0.5 font-mono">
                                     \${isSoldOut ? \`已完銷 (\${s.soldUnits}戶)\` : (hasSales ? \`已售 \${s.soldUnits} 戶\` : '尚無實登')}
                                 </div>
+                                \${(p.cancelStats && p.cancelStats.total) ? \`<div class="text-[11px] font-semibold text-[#9B3B2F] mt-0.5 font-mono">解約 \${p.cancelStats.total} 戶</div>\` : ''}
                             </div>
                         </div>
 
@@ -2379,6 +2429,13 @@ const htmlTemplate = `<!DOCTYPE html>
                             <span class="font-mono font-bold text-xs text-[#7A5338]">\${s.avgPricePerPing}</span>
                             <span class="text-[10px] text-[#6E675B]">萬/坪</span>
                         </div>
+                        \` : \`<span class="text-xs text-[#7A7366]">--</span>\`}
+                    </td>
+                    <!-- 解約數 -->
+                    <td class="py-2.5 px-2 text-center whitespace-nowrap">
+                        \${(p.cancelStats && p.cancelStats.total) ? \`
+                        <div class="font-mono font-bold text-xs text-[#9B3B2F]">\${p.cancelStats.total} 戶</div>
+                        <div class="text-[10px] text-[#7A7366]">全部 \${p.cancelStats.full}・部分 \${p.cancelStats.partial}</div>
                         \` : \`<span class="text-xs text-[#7A7366]">--</span>\`}
                     </td>
                     <!-- 坐落街道 -->
@@ -3632,6 +3689,43 @@ const htmlTemplate = `<!DOCTYPE html>
                 }
             }
 
+            // Populate 解約明細
+            (function () {
+                const c = p.cancelStats || { full: 0, partial: 0, total: 0, list: [] };
+                const badge = document.getElementById('modalCancelBadge');
+                const sum = document.getElementById('modalCancelSummary');
+                const empty = document.getElementById('modalCancelEmpty');
+                const wrap = document.getElementById('modalCancelTableWrap');
+                const body = document.getElementById('modalCancelTableBody');
+                if (badge) badge.innerText = c.total + ' 戶';
+                if (sum) sum.innerText = c.total ? ('全部解約 ' + c.full + ' 戶・部分解約 ' + c.partial + ' 戶') : '';
+                if (body) body.innerHTML = '';
+                if (!c.total) {
+                    if (empty) empty.classList.remove('hidden');
+                    if (wrap) wrap.classList.add('hidden');
+                    return;
+                }
+                if (empty) empty.classList.add('hidden');
+                if (wrap) wrap.classList.remove('hidden');
+                const fmtAd = d => (d ? d.replace(/-/g, '/') : '--');
+                (c.list || []).forEach(it => {
+                    const tr = document.createElement('tr');
+                    tr.className = 'hover:bg-[#FAF8F5] transition text-xs';
+                    const fl = it.floor === '全' ? '透天全棟' : (it.floor ? (it.floor.includes('層') || it.floor.includes('樓') ? it.floor : it.floor + 'F') : '--');
+                    const kindBadge = it.kind === '部分'
+                        ? '<span class="px-1.5 py-0.5 rounded text-[10px] font-bold bg-[#FDF3E3] text-[#9A6A12] border border-[#EBD3A3]">部分解約</span>'
+                        : '<span class="px-1.5 py-0.5 rounded text-[10px] font-bold bg-[#FBEDEA] text-[#9B3B2F] border border-[#E8CFCB]">全部解約</span>';
+                    tr.innerHTML =
+                        '<td class="py-2 px-2.5 font-mono font-medium text-[#9B3B2F] whitespace-nowrap">' + fmtAd(it.cancelDate) + '</td>' +
+                        '<td class="py-2 px-2 text-center whitespace-nowrap">' + kindBadge + '</td>' +
+                        '<td class="py-2 px-2.5 font-mono text-[#1C1B18] whitespace-nowrap">' + fmtAd(it.dealDate) + '</td>' +
+                        '<td class="py-2 px-2.5 font-medium text-[#38342D]" title="' + escapeHtml(it.address || '') + '">' + escapeHtml(it.unitNo || it.address || '未揭示') + '</td>' +
+                        '<td class="py-2 px-2 text-center font-mono text-[#6E675B]">' + fl + '</td>' +
+                        '<td class="py-2 px-2 text-right font-mono font-bold text-[#1C1B18]">' + (it.totalPriceWan ? Number(it.totalPriceWan).toLocaleString() + ' 萬' : '--') + '</td>';
+                    body.appendChild(tr);
+                });
+            })();
+
             // Populate Land Acquisition Stats (基地原始購地實價紀錄)
             const l = p.landStats || {};
             const landBody = document.getElementById('modalLandTableBody');
@@ -3694,7 +3788,7 @@ const htmlTemplate = `<!DOCTYPE html>
             const mH = document.getElementById('modalHousehold');
             if (mH) mH.innerText = p.householdDetail || (p.household ? (p.household + ' 戶') : '未填寫');
             const mHSub = document.getElementById('modalHouseholdSoldSub');
-            if (mHSub) mHSub.innerText = hasSales ? ('已銷售 ' + s.soldUnits + ' 戶 (去化率 ' + s.salesRate + '%)') : '尚無實登交易';
+            if (mHSub) mHSub.innerText = (hasSales ? ('已銷售 ' + s.soldUnits + ' 戶 (去化率 ' + s.salesRate + '%)') : '尚無實登交易') + ((p.cancelStats && p.cancelStats.total) ? ('・解約 ' + p.cancelStats.total + ' 戶') : '');
             
             const mUse = document.getElementById('modalMainUse');
             if (mUse) mUse.innerText = p.normalizedUse || '住宅';

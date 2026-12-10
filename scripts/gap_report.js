@@ -25,8 +25,16 @@ function buildGapReport() {
             add(old ? '無實價登錄銷售（備查超過半年）' : '無實價登錄銷售（新案）', p, '實登成交', '', old ? '備查已逾半年仍無預售實登，可能尚未成交、未申報，或名稱／地號無法勾稽' : '備查未滿半年，尚無實登屬正常');
         }
         if (!(p.landStats && p.landStats.hasLandData)) add('無基地購地價', p, '基地購地成本', '', '實價登錄查無與基地地號吻合的土地買賣（可能為祖傳地、合建或地號不一致）');
-        if (p.household && s.residentialCount > p.household) add('實登筆數高於備查戶數（建案名稱完全相同，待確認）', p, '實登筆數 vs 戶數', `${s.residentialCount} 筆 / ${p.household} 戶`, '歸戶已改為名稱完全相同或道路相符才計入、整筆解約已排除；仍高於戶數，可能是備查戶數只列部分建照或同戶多次成交，建照戶數多與備查相同，無法由資料判斷；顯示已售戶數已封頂在備查戶數');
+        if (p.household && s.residentialCount > p.household) add('實登筆數高於備查戶數（建案名稱完全相同，待確認）', p, '實登筆數 vs 戶數', `${s.residentialCount} 筆 / ${p.household} 戶`, '歸戶已改為名稱完全相同或道路相符才計入、整筆解約已排除；仍高於戶數，同棟別／樓層／面積的重複成交（換約、轉售）已併為一戶；其餘多數案件未標示戶別，建照戶數也與備查相同，無法再由資料判斷；顯示已售戶數已封頂在總戶數');
     }
+    // 逐案比對建照開放資料後，仍與備查戶數不同、但未更動者（建照未定案或範圍不明）
+    try {
+        const rv = JSON.parse(fs.readFileSync(path.join(__dirname, 'permit_review.json'), 'utf-8')).items || [];
+        for (const it of rv) {
+            const p = projects.find(x => x.caseName === it.caseName && `${x.town}|${(x.permitNo || '').trim()}|${x.permitDate || ''}` === it.permitKey);
+            if (p && p.household === it.household) add('建照戶數與備查不同（未更動）', p, '戶數', `備查 ${it.household} 戶 / 建照 ${it.permitHH} 戶`, it.reason);
+        }
+    } catch (e) { /* 無清單則略過 */ }
     for (const b of builders) {
         const st = b.status || '';
         if (b.isCompany !== false && !/^\d{8}$/.test(String(b.unifiedNo || '').split('/')[0].trim()) && b.caseCount) add('建商缺統編', null, '建商', b.builderName, `商工登記查無對應公司（${st}），負責人僅沿用原記載「${b.representative || ''}」，未另查證`);

@@ -95,6 +95,15 @@ function getVal(row, keys) {
     return '';
 }
 
+// 「棟及號」是否能代表單一戶：只寫棟＋樓層（如「B2棟11樓號」「3F號」）或號碼為 0（如「A1棟0號」）者，
+// 同層可能有多戶同面積，不能據此判斷為同一戶
+function isReliableUnitLabel(label) {
+    if (!label) return false;
+    if (/(^|[^\d])0號?$/.test(label)) return false;
+    if (/^[A-Za-z]*\d*棟?\d+[樓Ff]號?$/.test(label)) return false;
+    return true;
+}
+
 function runMatching() {
     console.log('⚙️ [Step 2/4] 執行高精度防誤抓勾稽與基地購地地價分離運算...');
 
@@ -200,8 +209,15 @@ function runMatching() {
         const t = town || '宜蘭縣';
         if (!txByTownB[t]) txByTownB[t] = [];
         rawKeys.add(makeTxKey({ dateRoc, floor, totalPriceWan, areaPing }));
-        if (cancelled) { cancelledDp.add(dateRoc + '|' + Math.round(totalPriceWan)); return; }
+        if (cancelled) cancelledDp.add(dateRoc + '|' + Math.round(totalPriceWan));
+        const cm = (cancel || '').match(/^(\d{7})?\s*(全部|部分)?解約/);
         txByTownB[t].push({
+            cancelKind: cm ? (cm[2] || '全部') : '',
+            cancelDateRaw: cm && cm[1] ? cm[1] : '',
+            unitNo: getVal(row, ['棟及號']).trim(),
+            // 戶別識別：棟及號＋移轉層次＋建物面積＋土地面積（同一戶再度成交＝換約／轉售，不重複計戶）
+            unitKey: (isReliableUnitLabel(getVal(row, ['棟及號']).trim()) && areaM2 > 0)
+                ? [getVal(row, ['棟及號']).trim(), getVal(row, ['移轉層次']).trim(), areaM2, getVal(row, ['土地移轉總面積平方公尺']).trim()].join('|') : '',
             source: isParking ? '預售車位' : '預售屋實登',
             isParking,
             town,
@@ -359,7 +375,7 @@ function runMatching() {
 
         // A. Match Pre-sale
         const candidatesB = txByTownB[pTown] || [];
-        const matchedB = [];
+        let matchedB = [];
 
         for (const tx of candidatesB) {
             let isMatch = false;
@@ -415,6 +431,48 @@ function runMatching() {
                 matchedB.push(tx);
             }
         }
+
+        // 解約：整筆解約不計入成交，改列入解約統計；部分解約的交易仍計入成交，同時列入解約統計
+        const cancelRows = matchedB.filter(t => t.cancelKind && !t.isParking);
+        matchedB = matchedB.filter(t => t.cancelKind !== '全部');
+        // 換約／轉售：同一案內「同一戶」（棟及號＋層次＋面積皆同）出現多筆成交，只保留最後一筆，
+        // 較早的視為被取代（內政部未標示解約，但同一戶不可能同時賣兩次）；記錄於 supersededTx 供查核
+        // （只在兩筆相隔 90 天以上時才認定為換約／轉售；數日內的多筆無法判斷是否同一戶，一律保留）
+        const adMs = r => { const m = String(r || '').match(/^(\d{3})(\d{2})(\d{2})$/); return m ? new Date(parseInt(m[1], 10) + 1911, parseInt(m[2], 10) - 1, parseInt(m[3], 10)).getTime() : 0; };
+        const lastByUnit = {};
+        matchedB.forEach(t => {
+            if (!t.unitKey || t.isParking) return;
+            const cur = lastByUnit[t.unitKey];
+            if (!cur || (t.rawDate || '') >= (cur.rawDate || '')) lastByUnit[t.unitKey] = t;
+        });
+        const supersededTx = [];
+        matchedB = matchedB.filter(t => {
+            if (!t.unitKey || t.isParking) return true;
+            const last = lastByUnit[t.unitKey];
+            if (last === t || (adMs(last.rawDate) - adMs(t.rawDate)) < 90 * 86400000) return true;
+            supersededTx.push({ unitNo: t.unitNo, dateRoc: t.dateRoc, totalPriceWan: t.totalPriceWan, supersededBy: last.dateRoc });
+            return false;
+        });
+        p.supersededTx = supersededTx;
+        const rocToAd = r => { const m = String(r || '').match(/^(\d{3})(\d{2})(\d{2})$/); return m ? `${parseInt(m[1], 10) + 1911}-${m[2]}-${m[3]}` : ''; };
+        const cancelList = cancelRows.map(t => ({
+            kind: t.cancelKind,
+            cancelDate: rocToAd(t.cancelDateRaw),
+            dealDate: rocToAd(t.rawDate),
+            dealDateRoc: t.dateRoc,
+            unitNo: t.unitNo || '',
+            floor: t.floor || '',
+            address: t.address || '',
+            totalPriceWan: t.totalPriceWan,
+            areaPing: t.areaPing,
+            pricePerPing: t.pricePerPing
+        })).sort((a, b) => (b.cancelDate || '').localeCompare(a.cancelDate || '') || (b.dealDate || '').localeCompare(a.dealDate || ''));
+        p.cancelStats = {
+            full: cancelList.filter(c => c.kind === '全部').length,
+            partial: cancelList.filter(c => c.kind === '部分').length,
+            total: cancelList.length,
+            list: cancelList
+        };
 
         // B. Match Completed Housing
         const candidatesA_Bldg = txByTownA_Building[pTown] || [];

@@ -177,13 +177,13 @@
     "towns": [
       "宜蘭市"
     ],
-    "totalHouseholds": 59,
+    "totalHouseholds": 56,
     "cases": [
       {
         "id": 4,
         "caseName": "文風翠庭第十九期",
         "town": "宜蘭市",
-        "household": 59,
+        "household": 56,
         "permitDate": "110/08/02",
         "location": "環河路"
       }
@@ -575,7 +575,7 @@
       "五結鄉",
       "頭城鎮"
     ],
-    "totalHouseholds": 109,
+    "totalHouseholds": 110,
     "cases": [
       {
         "id": 11,
@@ -605,7 +605,7 @@
         "id": 140,
         "caseName": "京采員山8",
         "town": "員山鄉",
-        "household": 25,
+        "household": 26,
         "permitDate": "111/08/22",
         "location": "長堤路32巷"
       },
@@ -1108,7 +1108,7 @@
       "三星鄉",
       "羅東鎮"
     ],
-    "totalHouseholds": 222,
+    "totalHouseholds": 234,
     "cases": [
       {
         "id": 23,
@@ -1130,7 +1130,7 @@
         "id": 250,
         "caseName": "美澍家NO.5",
         "town": "冬山鄉",
-        "household": 55,
+        "household": 67,
         "permitDate": "112/07/05",
         "location": "鹿埔路755巷"
       },
@@ -1440,13 +1440,13 @@
       "五結鄉",
       "羅東鎮"
     ],
-    "totalHouseholds": 17,
+    "totalHouseholds": 18,
     "cases": [
       {
         "id": 29,
         "caseName": "原夢",
         "town": "五結鄉",
-        "household": 1,
+        "household": 2,
         "permitDate": "110/10/21",
         "location": "大吉二路"
       },
@@ -1573,7 +1573,7 @@
       "員山鄉",
       "宜蘭市"
     ],
-    "totalHouseholds": 21,
+    "totalHouseholds": 23,
     "cases": [
       {
         "id": 34,
@@ -1587,7 +1587,7 @@
         "id": 165,
         "caseName": "豫呈桐沁",
         "town": "宜蘭市",
-        "household": 6,
+        "household": 8,
         "permitDate": "112/01/05",
         "location": "同慶街"
       },
@@ -1756,13 +1756,13 @@
       "宜蘭市",
       "頭城鎮"
     ],
-    "totalHouseholds": 56,
+    "totalHouseholds": 55,
     "cases": [
       {
         "id": 39,
         "caseName": "園周綠第八期",
         "town": "宜蘭市",
-        "household": 45,
+        "household": 44,
         "permitDate": "110/11/01",
         "location": "自強新路60巷"
       },
@@ -2234,13 +2234,13 @@
       "五結鄉",
       "三星鄉"
     ],
-    "totalHouseholds": 104,
+    "totalHouseholds": 103,
     "cases": [
       {
         "id": 51,
         "caseName": "丰野．哲隱二期",
         "town": "五結鄉",
-        "household": 32,
+        "household": 31,
         "permitDate": "111/01/07",
         "location": "五結路二段"
       },
@@ -2781,13 +2781,13 @@
     "towns": [
       "冬山鄉"
     ],
-    "totalHouseholds": 14,
+    "totalHouseholds": 13,
     "cases": [
       {
         "id": 66,
         "caseName": "吉祥城堡",
         "town": "冬山鄉",
-        "household": 14,
+        "household": 13,
         "permitDate": "110/11/30",
         "location": "吉祥路770巷8號旁"
       }
@@ -4429,7 +4429,7 @@
       "羅東鎮",
       "五結鄉"
     ],
-    "totalHouseholds": 248,
+    "totalHouseholds": 245,
     "cases": [
       {
         "id": 117,
@@ -4443,7 +4443,7 @@
         "id": 135,
         "caseName": "築水漫步生活村",
         "town": "羅東鎮",
-        "household": 31,
+        "household": 30,
         "permitDate": "111/05/31",
         "location": "中山路一段"
       },
@@ -4467,7 +4467,7 @@
         "id": 338,
         "caseName": "築帆Villa生活村",
         "town": "宜蘭市",
-        "household": 22,
+        "household": 20,
         "permitDate": "112/06/02",
         "location": "建蘭南路"
       }
@@ -7952,13 +7952,13 @@
     "towns": [
       "員山鄉"
     ],
-    "totalHouseholds": 76,
+    "totalHouseholds": 73,
     "cases": [
       {
         "id": 275,
         "caseName": "青井澤15",
         "town": "員山鄉",
-        "household": 76,
+        "household": 73,
         "permitDate": "112/11/08",
         "location": "永金路"
       }

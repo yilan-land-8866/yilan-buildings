@@ -1,0 +1,473 @@
+{
+ "_說明": "2026/12/10 逐案比對宜蘭縣建築執照開放資料與內政部備查戶數：建照與備查不同、但因建照未定案或範圍不明而未更動者（僅供缺漏清單列示，不影響資料）",
+ "items": [
+  {
+   "town": "三星鄉",
+   "caseName": "達觀",
+   "permitKey": "三星鄉|三鄉建字第09216-01號|110/06/29",
+   "household": 18,
+   "permitHH": 0,
+   "usedHH": 18,
+   "reason": "使用執照未全部核發（18/18件），建照戶數可能還會變更設計"
+  },
+  {
+   "town": "宜蘭市",
+   "caseName": "遇上巴黎",
+   "permitKey": "宜蘭市|建管建字第00601號|110/09/24",
+   "household": 20,
+   "permitHH": 14,
+   "usedHH": 14,
+   "reason": "實登住宅筆數(17)高於建照戶數，建照範圍可能不含全案"
+  },
+  {
+   "town": "蘇澳鎮",
+   "caseName": "禾田居",
+   "permitKey": "蘇澳鎮|建管建字第00335號|110/06/09",
+   "household": 8,
+   "permitHH": 31,
+   "usedHH": 28,
+   "reason": "使用執照未全部核發（21/24件），建照戶數可能還會變更設計"
+  },
+  {
+   "town": "宜蘭市",
+   "caseName": "宜大 Life",
+   "permitKey": "宜蘭市|建管建字第00160號|111/03/18",
+   "household": 9,
+   "permitHH": 8,
+   "usedHH": 8,
+   "reason": "建照開放資料只查到8件、備查列9件，件數不齊"
+  },
+  {
+   "town": "宜蘭市",
+   "caseName": "水硯",
+   "permitKey": "宜蘭市|建管建字第00261號|111/04/27",
+   "household": 42,
+   "permitHH": 43,
+   "usedHH": 0,
+   "reason": "使用執照尚未核發，建照戶數可能還會變更設計"
+  },
+  {
+   "town": "冬山鄉",
+   "caseName": "天晴",
+   "permitKey": "冬山鄉|冬鄉建字第08211號|111/05/20",
+   "household": 12,
+   "permitHH": 14,
+   "usedHH": 1,
+   "reason": "使用執照未全部核發（1/12件），建照戶數可能還會變更設計"
+  },
+  {
+   "town": "冬山鄉",
+   "caseName": "南．青山2",
+   "permitKey": "冬山鄉|建管建字第00322號|111/05/23",
+   "household": 13,
+   "permitHH": 1,
+   "usedHH": 0,
+   "reason": "使用執照尚未核發，建照戶數可能還會變更設計"
+  },
+  {
+   "town": "五結鄉",
+   "caseName": "征泰大吉5",
+   "permitKey": "五結鄉|五鄉建字第10614號|110/07/13",
+   "household": 9,
+   "permitHH": 8,
+   "usedHH": 8,
+   "reason": "建照開放資料只查到7件、備查列8件，件數不齊"
+  },
+  {
+   "town": "冬山鄉",
+   "caseName": "松樹苑",
+   "permitKey": "冬山鄉|冬鄉建字第11120號|111/07/05",
+   "household": 14,
+   "permitHH": 30,
+   "usedHH": 3,
+   "reason": "使用執照未全部核發（1/10件），建照戶數可能還會變更設計"
+  },
+  {
+   "town": "三星鄉",
+   "caseName": "宗硯大砌系列15",
+   "permitKey": "三星鄉|三鄉建字第03599-01號|111/03/16",
+   "household": 22,
+   "permitHH": 25,
+   "usedHH": 19,
+   "reason": "使用執照未全部核發（19/25件），建照戶數可能還會變更設計"
+  },
+  {
+   "town": "宜蘭市",
+   "caseName": "力信擎美",
+   "permitKey": "宜蘭市|建管建字第00429號|111/07/18",
+   "household": 34,
+   "permitHH": 33,
+   "usedHH": 33,
+   "reason": "實登住宅筆數(34)高於建照戶數，建照範圍可能不含全案"
+  },
+  {
+   "town": "冬山鄉",
+   "caseName": "東瑞首綻",
+   "permitKey": "冬山鄉|建管建字第00085號|111/02/07",
+   "household": 16,
+   "permitHH": 8,
+   "usedHH": 8,
+   "reason": "建照開放資料只查到1件、備查列2件，件數不齊"
+  },
+  {
+   "town": "羅東鎮",
+   "caseName": "青青Park",
+   "permitKey": "羅東鎮|建管建字第00623號|111/11/24",
+   "household": 30,
+   "permitHH": 29,
+   "usedHH": 29,
+   "reason": "實登住宅筆數(30)高於建照戶數，建照範圍可能不含全案"
+  },
+  {
+   "town": "五結鄉",
+   "caseName": "蘭陽臻美8",
+   "permitKey": "五結鄉|五鄉建字第17986號|111/11/04",
+   "household": 15,
+   "permitHH": 14,
+   "usedHH": 15,
+   "reason": "使用執照未全部核發（15/14件），建照戶數可能還會變更設計"
+  },
+  {
+   "town": "三星鄉",
+   "caseName": "宗硯大砌系列17",
+   "permitKey": "三星鄉|三鄉建字第02791號|111/12/13",
+   "household": 14,
+   "permitHH": 15,
+   "usedHH": 14,
+   "reason": "使用執照未全部核發（14/15件），建照戶數可能還會變更設計"
+  },
+  {
+   "town": "冬山鄉",
+   "caseName": "依山境",
+   "permitKey": "冬山鄉|冬鄉建字第03238號|112/02/24",
+   "household": 16,
+   "permitHH": 15,
+   "usedHH": 15,
+   "reason": "建照開放資料只查到15件、備查列16件，件數不齊"
+  },
+  {
+   "town": "冬山鄉",
+   "caseName": "宏江畔溪",
+   "permitKey": "冬山鄉|建管建字第00350號|112/06/15",
+   "household": 54,
+   "permitHH": 46,
+   "usedHH": 46,
+   "reason": "實登住宅筆數(50)高於建照戶數，建照範圍可能不含全案"
+  },
+  {
+   "town": "壯圍鄉",
+   "caseName": "天晴Ⅱ",
+   "permitKey": "壯圍鄉|壯鄉工字第08203號|112/08/04",
+   "household": 11,
+   "permitHH": 13,
+   "usedHH": 11,
+   "reason": "使用執照未全部核發（11/11件），建照戶數可能還會變更設計"
+  },
+  {
+   "town": "三星鄉",
+   "caseName": "御東風",
+   "permitKey": "三星鄉|三鄉建字第04858號|111/04/11",
+   "household": 31,
+   "permitHH": 32,
+   "usedHH": 31,
+   "reason": "使用執照未全部核發（31/32件），建照戶數可能還會變更設計"
+  },
+  {
+   "town": "礁溪鄉",
+   "caseName": "玉屏鮮境2",
+   "permitKey": "礁溪鄉|礁鄉工字第13879-1號|112/09/27",
+   "household": 6,
+   "permitHH": 11,
+   "usedHH": 11,
+   "reason": "與其他建案共用同一建照，戶數無法分開"
+  },
+  {
+   "town": "礁溪鄉",
+   "caseName": "綠堤見晴2",
+   "permitKey": "礁溪鄉|礁鄉工字第02753號|112/02/20",
+   "household": 17,
+   "permitHH": 12,
+   "usedHH": 17,
+   "reason": "使用執照未全部核發（1/1件），建照戶數可能還會變更設計"
+  },
+  {
+   "town": "礁溪鄉",
+   "caseName": "早稻田",
+   "permitKey": "礁溪鄉|礁鄉工字第16634-01號|112/09/05",
+   "household": 14,
+   "permitHH": 13,
+   "usedHH": 0,
+   "reason": "使用執照尚未核發，建照戶數可能還會變更設計"
+  },
+  {
+   "town": "五結鄉",
+   "caseName": "日初想享",
+   "permitKey": "五結鄉|五鄉建字第04951號|112/03/30",
+   "household": 26,
+   "permitHH": 20,
+   "usedHH": 0,
+   "reason": "使用執照尚未核發，建照戶數可能還會變更設計"
+  },
+  {
+   "town": "五結鄉",
+   "caseName": "征泰大吉6",
+   "permitKey": "五結鄉|五鄉建字第16571號|112/10/02",
+   "household": 19,
+   "permitHH": 18,
+   "usedHH": 18,
+   "reason": "建照開放資料只查到14件、備查列15件，件數不齊"
+  },
+  {
+   "town": "宜蘭市",
+   "caseName": "築港霞光生活村",
+   "permitKey": "宜蘭市|建管建字第00220號|113/06/24",
+   "household": 19,
+   "permitHH": 17,
+   "usedHH": 0,
+   "reason": "使用執照尚未核發，建照戶數可能還會變更設計"
+  },
+  {
+   "town": "頭城鎮",
+   "caseName": "遇上荷蘭",
+   "permitKey": "頭城鎮|建管建字第00234號|113/07/08",
+   "household": 26,
+   "permitHH": 24,
+   "usedHH": 0,
+   "reason": "使用執照尚未核發，建照戶數可能還會變更設計"
+  },
+  {
+   "town": "冬山鄉",
+   "caseName": "驊邦家禾",
+   "permitKey": "冬山鄉|冬鄉建字第11302號|113/06/17",
+   "household": 16,
+   "permitHH": 15,
+   "usedHH": 0,
+   "reason": "使用執照尚未核發，建照戶數可能還會變更設計"
+  },
+  {
+   "town": "羅東鎮",
+   "caseName": "Park  House",
+   "permitKey": "羅東鎮|建管建字第00324號|112/06/02",
+   "household": 14,
+   "permitHH": 12,
+   "usedHH": 0,
+   "reason": "使用執照尚未核發，建照戶數可能還會變更設計"
+  },
+  {
+   "town": "蘇澳鎮",
+   "caseName": "青山水岸三期",
+   "permitKey": "蘇澳鎮|建管建字第00123號|111/03/10",
+   "household": 11,
+   "permitHH": 10,
+   "usedHH": 10,
+   "reason": "建照開放資料只查到10件、備查列11件，件數不齊"
+  },
+  {
+   "town": "礁溪鄉",
+   "caseName": "玉屏鮮境2-1",
+   "permitKey": "礁溪鄉|礁鄉工字第13879號|112/09/27",
+   "household": 4,
+   "permitHH": 11,
+   "usedHH": 11,
+   "reason": "與其他建案共用同一建照，戶數無法分開"
+  },
+  {
+   "town": "壯圍鄉",
+   "caseName": "宗硯大砌系列18-華廈",
+   "permitKey": "壯圍鄉|壯鄉工字第00474號|113/03/18",
+   "household": 16,
+   "permitHH": 34,
+   "usedHH": 0,
+   "reason": "與同建照的「宗硯大砌系列18-透天」合計戶數，兩案無法分開比對；使用執照尚未核發"
+  },
+  {
+   "town": "冬山鄉",
+   "caseName": "銘悅透天",
+   "permitKey": "冬山鄉|冬鄉建字第08119號|113/04/24",
+   "household": 7,
+   "permitHH": 16,
+   "usedHH": 7,
+   "reason": "使用執照未全部核發（7/7件），建照戶數可能還會變更設計"
+  },
+  {
+   "town": "冬山鄉",
+   "caseName": "鑫院I",
+   "permitKey": "冬山鄉|冬鄉建字第03712號|111/12/22",
+   "household": 12,
+   "permitHH": 8,
+   "usedHH": 0,
+   "reason": "使用執照尚未核發，建照戶數可能還會變更設計"
+  },
+  {
+   "town": "五結鄉",
+   "caseName": "定亨悠然",
+   "permitKey": "五結鄉|建管建字第00118號|113/03/25",
+   "household": 4,
+   "permitHH": 6,
+   "usedHH": 4,
+   "reason": "使用執照未全部核發（2/4件），建照戶數可能還會變更設計"
+  },
+  {
+   "town": "員山鄉",
+   "caseName": "泱泱悅",
+   "permitKey": "員山鄉|建管建師字第90153號|113/10/25",
+   "household": 30,
+   "permitHH": 2,
+   "usedHH": 0,
+   "reason": "使用執照尚未核發，建照戶數可能還會變更設計"
+  },
+  {
+   "town": "員山鄉",
+   "caseName": "遇上大院",
+   "permitKey": "員山鄉|員鄉工字第10209號|114/07/21",
+   "household": 19,
+   "permitHH": 26,
+   "usedHH": 0,
+   "reason": "使用執照尚未核發，建照戶數可能還會變更設計"
+  },
+  {
+   "town": "五結鄉",
+   "caseName": "小國民原夢",
+   "permitKey": "五結鄉|建管建師字第90222號|114/07/07",
+   "household": 36,
+   "permitHH": 35,
+   "usedHH": 0,
+   "reason": "使用執照尚未核發，建照戶數可能還會變更設計"
+  },
+  {
+   "town": "員山鄉",
+   "caseName": "文風翠庭第21期",
+   "permitKey": "員山鄉|員鄉工字第09187號|114/08/19",
+   "household": 17,
+   "permitHH": 34,
+   "usedHH": 0,
+   "reason": "使用執照尚未核發，建照戶數可能還會變更設計"
+  },
+  {
+   "town": "冬山鄉",
+   "caseName": "鳳凰愛買19期",
+   "permitKey": "冬山鄉|建管建師字第90333號|114/09/11",
+   "household": 42,
+   "permitHH": 32,
+   "usedHH": 0,
+   "reason": "使用執照尚未核發，建照戶數可能還會變更設計"
+  },
+  {
+   "town": "宜蘭市",
+   "caseName": "黎明大苑",
+   "permitKey": "宜蘭市|建管建師字第90292號|114/08/11",
+   "household": 16,
+   "permitHH": 18,
+   "usedHH": 0,
+   "reason": "使用執照尚未核發，建照戶數可能還會變更設計"
+  },
+  {
+   "town": "員山鄉",
+   "caseName": "文風翠庭第22期",
+   "permitKey": "員山鄉|員鄉工字第09187-17號|114/08/19",
+   "household": 17,
+   "permitHH": 34,
+   "usedHH": 0,
+   "reason": "使用執照尚未核發，建照戶數可能還會變更設計"
+  },
+  {
+   "town": "冬山鄉",
+   "caseName": "鼎勝傳家別墅II",
+   "permitKey": "冬山鄉|建管建師字第90386號|114/11/19",
+   "household": 22,
+   "permitHH": 21,
+   "usedHH": 0,
+   "reason": "使用執照尚未核發，建照戶數可能還會變更設計"
+  },
+  {
+   "town": "壯圍鄉",
+   "caseName": "中道森活3",
+   "permitKey": "壯圍鄉|壯鄉工字第17066號|115/01/26",
+   "household": 27,
+   "permitHH": 26,
+   "usedHH": 0,
+   "reason": "使用執照尚未核發，建照戶數可能還會變更設計"
+  },
+  {
+   "town": "三星鄉",
+   "caseName": "晴川境",
+   "permitKey": "三星鄉|建管建師字第90075號|115/03/23",
+   "household": 24,
+   "permitHH": 12,
+   "usedHH": 0,
+   "reason": "使用執照尚未核發，建照戶數可能還會變更設計"
+  },
+  {
+   "town": "五結鄉",
+   "caseName": "敘白勻川",
+   "permitKey": "五結鄉|建管建師字第90169號|115/07/03",
+   "household": 13,
+   "permitHH": 1,
+   "usedHH": 0,
+   "reason": "使用執照尚未核發，建照戶數可能還會變更設計"
+  },
+  {
+   "town": "五結鄉",
+   "caseName": "筑丰",
+   "permitKey": "五結鄉|五鄉建字第09259號|115/06/16",
+   "household": 8,
+   "permitHH": 56,
+   "usedHH": 0,
+   "reason": "使用執照尚未核發，建照戶數可能還會變更設計"
+  },
+  {
+   "town": "宜蘭市",
+   "caseName": "京采天下",
+   "permitKey": "宜蘭市|建管建師字第90187|115/07/30",
+   "household": 15,
+   "permitHH": 1,
+   "usedHH": 0,
+   "reason": "使用執照尚未核發，建照戶數可能還會變更設計"
+  },
+  {
+   "town": "員山鄉",
+   "caseName": "寬美5",
+   "permitKey": "員山鄉|建管建師字第90248號|114/07/25",
+   "household": 3,
+   "permitHH": 1,
+   "usedHH": 0,
+   "reason": "使用執照尚未核發，建照戶數可能還會變更設計"
+  },
+  {
+   "town": "宜蘭市",
+   "caseName": "青庭La Vie",
+   "permitKey": "宜蘭市|建管建師字第90212號|115/08/18",
+   "household": 12,
+   "permitHH": 1,
+   "usedHH": 0,
+   "reason": "使用執照尚未核發，建照戶數可能還會變更設計"
+  },
+  {
+   "town": "五結鄉",
+   "caseName": "夢想家第23期-容邑",
+   "permitKey": "五結鄉|建管建師字第90236號|115/09/03",
+   "household": 63,
+   "permitHH": 1,
+   "usedHH": 0,
+   "reason": "使用執照尚未核發，建照戶數可能還會變更設計"
+  },
+  {
+   "town": "宜蘭市",
+   "caseName": "松之墅No.8",
+   "permitKey": "宜蘭市|建管建師字第90228號|115/08/28",
+   "household": 8,
+   "permitHH": 2,
+   "usedHH": 0,
+   "reason": "使用執照尚未核發，建照戶數可能還會變更設計"
+  },
+  {
+   "town": "壯圍鄉",
+   "caseName": "巨呈美沂",
+   "permitKey": "壯圍鄉|建管建師字第90115號|113/09/24",
+   "household": 10,
+   "permitHH": 6,
+   "usedHH": 0,
+   "reason": "使用執照尚未核發，建照戶數可能還會變更設計"
+  }
+ ]
+}

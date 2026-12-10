@@ -114,10 +114,14 @@ function refreshExisting(projects, rows, ctx) {
 }
 
 function applyOverrides(projects) {
-    const by = loadOverrides().byNumberCode || {};
+    const ovAll = loadOverrides();
+    const by = ovAll.byNumberCode || {};
+    // 備查編號空白的舊案改用「鄉鎮|建照字號|建照核發日」為鍵（建照字號每年重編，須加日期）
+    const byPermit = ovAll.byPermit || {};
     let changed = 0;
     for (const p of projects) {
-        const o = (p.numberCode && by[p.numberCode]) || (p.prevNumberCodes || []).map(c => by[c]).find(Boolean);
+        const o = (p.numberCode && by[p.numberCode]) || (p.prevNumberCodes || []).map(c => by[c]).find(Boolean)
+            || byPermit[`${p.town}|${(p.permitNo || '').trim()}|${p.permitDate || ''}`];
         if (!o) continue;
         for (const [k, v] of Object.entries(o)) {
             if (k.startsWith('_') || v === undefined || p[k] === v) continue;
