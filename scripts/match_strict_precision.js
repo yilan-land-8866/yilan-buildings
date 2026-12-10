@@ -39,6 +39,37 @@ function caseNameMatches(rawNorm, projectNorm) {
     return false;
 }
 
+// ── 道路比對（用於「建案名稱只是部分相同」時的佐證）──────────────────────────
+// 內政部實登的「建案名稱」常是簡稱或前期名稱（例：「藏睿」「輕時尚」「朗朗居」），
+// 若只因名稱互相包含就歸戶，會把前期／鄰案的成交誤算到後期案（例：藏睿別墅被算入「藏睿」公寓 33 筆）。
+// 因此：名稱完全相同才直接歸戶；僅部分相同時，必須道路（路名＋段＋巷）與建案坐落相同，且只有唯一一個建案符合。
+const CN_NUM = { 一: 1, 二: 2, 三: 3, 四: 4, 五: 5, 六: 6, 七: 7, 八: 8, 九: 9, 十: 10 };
+function normRoadText(str) {
+    return String(str || '')
+        .replace(/[０-９]/g, d => String.fromCharCode(d.charCodeAt(0) - 0xFEE0))
+        .replace(/[\s　]/g, '')
+        .replace(/臺/g, '台').replace(/褔/g, '福').replace(/潞/g, '路')
+        .replace(/(\d+)段/g, (m, n) => (Object.keys(CN_NUM).find(k => CN_NUM[k] === parseInt(n, 10)) || n) + '段');
+}
+function parseRoads(str) {
+    let s = normRoadText(str).replace(/^宜蘭縣/, '').replace(/^[^\d路街]{1,3}?[鄉鎮市區](?=[^\d]*[路街])/, '');
+    const roads = [];
+    const re = /([^\d路街、與及,，;；()（）]{0,8}?(?:大道|路|街))(?:([一二三四五六七八九十]+)段)?(?:(\d+)巷)?/g;
+    let m;
+    while ((m = re.exec(s)) !== null) {
+        let road = m[1].replace(/^.*?[村里]\d*鄰?/, '');
+        if (road.length < 2) continue;
+        roads.push({ road, sec: m[2] || '', lane: m[3] || '' });
+    }
+    return roads;
+}
+function roadsCorroborate(txAddr, projLocation) {
+    const tr = parseRoads(txAddr);
+    const pr = parseRoads(projLocation);
+    if (!tr.length || !pr.length) return false;
+    return tr.some(a => pr.some(b => a.road === b.road && (!a.sec || !b.sec || a.sec === b.sec) && a.lane === b.lane));
+}
+
 function parseSectionAndNum(landStr) {
     if (!landStr) return [];
     const results = [];
@@ -107,6 +138,9 @@ function runMatching() {
         return `${d}_${tp}_${ap}`;
     }
 
+    // 本次下載的原始資料中所有成交的鍵值：已在原始資料裡的紀錄，一律重新依最新規則判斷歸戶；
+    // 不在原始資料裡的（內政部旬報中途批次，之後不再提供）才從舊資料保留。
+    const rawKeys = new Set();
     const txByTownB = {};
     const txByTownA_Building = {};
     const txByTownA_Land = {};
@@ -160,6 +194,7 @@ function runMatching() {
 
         const t = town || '宜蘭縣';
         if (!txByTownB[t]) txByTownB[t] = [];
+        rawKeys.add(makeTxKey({ dateRoc, floor, totalPriceWan, areaPing }));
         txByTownB[t].push({
             source: isParking ? '預售車位' : '預售屋實登',
             isParking,
@@ -259,6 +294,7 @@ function runMatching() {
         const areaPing = bldgAreaM2 > 0 ? parseFloat((bldgAreaM2 * 0.3025).toFixed(1)) : 0;
 
         if (!txByTownA_Building[t]) txByTownA_Building[t] = [];
+        rawKeys.add(makeTxKey({ dateRoc, floor, totalPriceWan, areaPing }));
         txByTownA_Building[t].push({
             source: '成屋/買賣實登',
             town,
@@ -291,6 +327,8 @@ function runMatching() {
         if (!townProjectsMap[t]) townProjectsMap[t] = [];
         townProjectsMap[t].push(p);
         p._caseNameNorm = normalizeText(p.caseName);
+        // 內政部實登可能仍用舊名／含亂碼字的原名：改名或人工校正名稱後，保留原名作為比對用別名
+        p._allNorms = Array.from(new Set([p.caseName, ...(p.altNames || []), ...(p.formerNames || [])].map(normalizeText).filter(n => n.length >= 2)));
     });
 
     projects.forEach(p => {
@@ -319,25 +357,30 @@ function runMatching() {
         for (const tx of candidatesB) {
             let isMatch = false;
 
-            if (pCaseNameNorm.length >= 2 && !isGenericCaseName) {
+            if (pCaseNameNorm.length >= 2) {
                 if (tx.normCase) {
-                    if (caseNameMatches(tx.normCase, pCaseNameNorm)) {
-                        isMatch = true;
-                    } else if (tx.normCase.includes(pCaseNameNorm) || pCaseNameNorm.includes(tx.normCase)) {
-                        const townList = townProjectsMap[pTown] || [];
-                        const hasBetter = townList.some(otherP => {
-                            if (otherP.id === p.id) return false;
-                            const otherNorm = otherP._caseNameNorm;
-                            if (!otherNorm || otherNorm.length < 2) return false;
-                            if (otherNorm === tx.normCase) return true;
-                            if ((tx.normCase.includes(otherNorm) || otherNorm.includes(tx.normCase)) && otherNorm.length > pCaseNameNorm.length) {
-                                return true;
+                    const exactName = p._allNorms.some(n => caseNameMatches(tx.normCase, n));
+                    if (exactName) {
+                        // 名稱像「東榮二段」「喜堂」這類泛稱時，須道路相同才歸戶
+                        if (!isGenericCaseName || roadsCorroborate(tx.address, p.location)) isMatch = true;
+                    } else if (!isGenericCaseName && p._allNorms.some(n => tx.normCase.includes(n) || n.includes(tx.normCase))) {
+                        // 名稱僅部分相同（簡稱／前期名稱）：需道路相同，且唯一建案符合才歸戶
+                        if (!tx._owners) {
+                            const townList = townProjectsMap[pTown] || [];
+                            const exactOwner = townList.some(o => (o._allNorms || []).some(n => caseNameMatches(tx.normCase, n)));
+                            let owners = exactOwner ? [] : townList.filter(o => (o._allNorms || []).some(n => tx.normCase.includes(n) || n.includes(tx.normCase))
+                                && roadsCorroborate(tx.address, o.location));
+                            if (owners.length > 1 && tx.rawDate.length === 7) {
+                                // 同路同名簡稱有多案時：成交日早於該案備查日者不可能屬於該案（預售屋須先備查才能銷售）
+                                const txAd = new Date(parseInt(tx.rawDate.slice(0, 3), 10) + 1911, parseInt(tx.rawDate.slice(3, 5), 10) - 1, parseInt(tx.rawDate.slice(5, 7), 10));
+                                const ok = owners.filter(o => !o.declareDateAd || txAd >= new Date(o.declareDateAd));
+                                if (ok.length >= 1) owners = ok;
                             }
-                            return false;
-                        });
-                        if (!hasBetter) isMatch = true;
+                            tx._owners = owners.map(o => o.id);
+                        }
+                        if (tx._owners.length === 1 && tx._owners[0] === p.id) isMatch = true;
                     }
-                } else if (tx.normAddr.includes(pCaseNameNorm) || tx.normNote.includes(pCaseNameNorm)) {
+                } else if (!isGenericCaseName && (tx.normAddr.includes(pCaseNameNorm) || tx.normNote.includes(pCaseNameNorm))) {
                     isMatch = true;
                 }
             }
@@ -450,6 +493,8 @@ function runMatching() {
         const priorPool = [];
         const priorKeys = new Set([...Object.keys(existCounts), ...Object.keys(seedCounts)]);
         priorKeys.forEach(k => {
+            // 已在本次原始資料中的紀錄由最新規則重新判斷；不在原始資料中的才保留舊的歸戶
+            if (rawKeys.has(k)) return;
             const eList = existByKey[k] || [];
             const sList = seedByKey[k] || [];
             if (eList.length >= sList.length) {
@@ -458,6 +503,23 @@ function runMatching() {
                 priorPool.push(...eList, ...sList.slice(eList.length));
             }
         });
+
+        // 舊資料（含歷史旬報種子）中、不在本次原始資料裡的紀錄，若與本次已歸戶的成交「同日期同總價」，
+        // 多半是同一筆（樓層寫法／面積不同造成鍵值不同）→ 視為重複，只保留超出的部分
+        const dpKey = t => (t.dateRoc || '').trim() + '|' + Math.round(t.totalPriceWan !== undefined ? t.totalPriceWan : (t.totalPrice || 0));
+        const newDp = {};
+        newlyMatchedTxs.forEach(t => { const k = dpKey(t); newDp[k] = (newDp[k] || 0) + 1; });
+        const priorDp = {};
+        priorPool.forEach(t => { const k = dpKey(t); priorDp[k] = (priorDp[k] || 0) + 1; });
+        const keptDp = {};
+        const dedupedPrior = priorPool.filter(t => {
+            const k = dpKey(t);
+            const allowed = Math.max(0, priorDp[k] - (newDp[k] || 0));
+            keptDp[k] = (keptDp[k] || 0) + 1;
+            return keptDp[k] <= allowed;
+        });
+        priorPool.length = 0;
+        priorPool.push(...dedupedPrior);
 
         // Multiset merge: take all newly matched, and if prior pool had more instances for any key, preserve the extras
         const newCounts = {};

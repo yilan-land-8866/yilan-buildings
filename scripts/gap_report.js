@@ -25,7 +25,7 @@ function buildGapReport() {
             add(old ? '無實價登錄銷售（備查超過半年）' : '無實價登錄銷售（新案）', p, '實登成交', '', old ? '備查已逾半年仍無預售實登，可能尚未成交、未申報，或名稱／地號無法勾稽' : '備查未滿半年，尚無實登屬正常');
         }
         if (!(p.landStats && p.landStats.hasLandData)) add('無基地購地價', p, '基地購地成本', '', '實價登錄查無與基地地號吻合的土地買賣（可能為祖傳地、合建或地號不一致）');
-        if (p.household && s.rawTxCount > p.household && s.residentialCount > p.household * 1.25) add('疑似歸戶過多（待決定）', p, '實登筆數 vs 戶數', `${s.residentialCount} 筆 / ${p.household} 戶`, '勾稽到的筆數遠多於申報戶數，可能混入同地段其他案或成屋轉手；顯示戶數已封頂，但價格統計可能受影響');
+        if (p.household && s.rawTxCount > p.household && s.residentialCount > p.household * 1.25) add('實登筆數高於備查戶數（建案名稱完全相同，待確認）', p, '實登筆數 vs 戶數', `${s.residentialCount} 筆 / ${p.household} 戶`, '歸戶已改為名稱完全相同或道路相符才計入；仍高於戶數，多半是備查戶數只列部分棟數或有解約重售，無法由資料判斷；顯示已售戶數已封頂在備查戶數');
     }
     for (const b of builders) {
         const st = b.status || '';
@@ -39,8 +39,7 @@ function buildGapReport() {
     }
     for (const p of projects) if (p.caseName === '鳳凰愛買19期') add('已不在內政部清冊', p, '備查清冊', '', '內政部最新備查清冊已無此案，保留原資料');
     // 人工待決定項目
-    add('未歸戶實登候選（待決定）', null, '宜蘭市宜興路三段', '', '114/02–114/12 共 10 筆預售實登未歸任何建案；同街道僅「上喬雙褔城」(編號427) 備查在先，推測屬該案，但僅憑街道與時間，未套用');
-    add('未歸戶實登候選（待決定）', null, '宜蘭市宜中路', '', '115/07/28 一筆 3080 萬（全棟）未歸任何建案；可能為「喜堂」(編號362)，僅為推測，未套用');
+    add('未歸戶實登候選（依使用者決定先不套用）', null, '宜蘭市宜興路三段', '', '114/02–114/12 共 10 筆預售實登未歸任何建案：內政部原始資料的建案名稱為「上喬雙福城」，與本站「上喬雙褔城」(編號427)只差一個異體字，推定屬該案；依決定未套用');
     const header = ['類別', '編號', '鄉鎮', '建案', '欄位', '目前值', '說明'];
     const out = '\ufeff' + [header, ...rows].map(r => r.map(csvCell).join(',')).join('\r\n') + '\r\n';
     fs.mkdirSync(path.join(rootDir, 'reports'), { recursive: true });

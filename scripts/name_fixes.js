@@ -92,11 +92,17 @@ function applyNameFixes(projects, generateSearchAliases) {
     for (const p of projects) {
         const fix = p.numberCode && fixes[p.numberCode];
         if (!fix) continue;
+        // 內政部實登仍可能使用原名（含亂碼字）：記錄在 altNames 供實登比對
+        if (Array.isArray(fix.rawNames) && fix.rawNames.length) {
+            const merged = Array.from(new Set([...(p.altNames || []), ...fix.rawNames]));
+            if (JSON.stringify(merged) !== JSON.stringify(p.altNames || [])) { p.altNames = merged; changed++; }
+        }
         for (const field of NAME_FIELDS) {
             const newVal = fix[field];
             const oldVal = p[field];
             if (!newVal || !oldVal || oldVal === newVal) continue;
             if (!hasBadChars(oldVal) && field !== 'caseName' && field !== 'builder') continue;
+            if (field === 'caseName') p.altNames = Array.from(new Set([...(p.altNames || []), oldVal]));
             p[field] = newVal;
             if (field === 'caseName' && p._caseNameNorm !== undefined) {
                 p._caseNameNorm = String(p._caseNameNorm).split(oldVal).join(newVal);
