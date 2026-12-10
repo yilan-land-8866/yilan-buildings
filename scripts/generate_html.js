@@ -1773,6 +1773,27 @@ const htmlTemplate = `<!DOCTYPE html>
                     buildersMap[b.builderName] = b;
                     if (b.matchedName) buildersMap[b.matchedName] = b;
                 });
+                // 聯合起造人（例：「A、B」「A，B，C」「A及B」）：拆開各自查負責人／統編，合併顯示
+                const jointSplit = (n) => String(n || '').split(/[、，,;；\\/＆&+＋]|\\s+及\\s*|及(?=[^\\s])|\\s+和\\s*|與(?=[^\\s])/).map(x => x.trim()).filter(Boolean);
+                (window.YILAN_CASES_DATA || []).forEach(c => {
+                    const nm = c.builder;
+                    if (!nm || buildersMap[nm]) return;
+                    const parts = jointSplit(nm);
+                    if (parts.length < 2) return;
+                    const infos = parts.map(x => buildersMap[x]).filter(Boolean);
+                    if (!infos.length) return;
+                    const uniq = (arr) => Array.from(new Set(arr.filter(Boolean)));
+                    buildersMap[nm] = {
+                        _joint: true,
+                        builderName: nm,
+                        representative: parts.map((x, i) => buildersMap[x] ? buildersMap[x].representative : x).join(' / '),
+                        unifiedNo: uniq(infos.map(i => i.unifiedNo)).join(' / '),
+                        status: uniq(infos.map(i => i.status)).join(' / '),
+                        capital: uniq(infos.map(i => i.capital)).join(' / '),
+                        address: uniq(infos.map(i => i.address)).join(' / '),
+                        isCompany: true
+                    };
+                });
             }
 
             if (window.YILAN_CASES_DATA && window.YILAN_CASES_DATA.length > 0) {
@@ -2492,6 +2513,7 @@ const htmlTemplate = `<!DOCTYPE html>
                 tr.innerHTML = \`
                     <td class="py-3 px-3.5 font-serif-tc font-black text-[#1C1B18]">
                         \${escapeHtml(b.builderName)}
+                        \${b.matchedName && b.matchedName !== b.builderName && /股份有限公司|有限公司/.test(b.matchedName) && b.isCompany ? \`<span class="text-[10px] text-[#5C4A2E] bg-[#F7F2E6] px-1.5 py-0.2 rounded border border-[#E3D7B8] ml-1">商工登記現名：\${escapeHtml(b.matchedName)}</span>\` : ''}
                         \${b.status && b.status !== '核准設立' ? \`<span class="text-[10px] text-[#992E2E] bg-[#FDF2F2] px-1.5 py-0.2 rounded border border-[#F5C2C2] ml-1">\${b.status}</span>\` : ''}
                     </td>
                     <td class="py-3 px-3 font-serif-tc font-bold text-[#7A5338] whitespace-nowrap">
@@ -3657,7 +3679,9 @@ const htmlTemplate = `<!DOCTYPE html>
             const bAddr = document.getElementById('modalBuilderAddr');
             if (bInfo) {
                 if (bRep) bRep.innerText = bInfo.representative || '自然人/未提供';
-                if (bUni) bUni.innerText = (bInfo.unifiedNo || '無統編') + ' (' + (bInfo.status || '核准設立') + ')';
+                if (bUni) bUni.innerText = (bInfo.unifiedNo || '無統編') + ' (' + (bInfo.status || '核准設立') + ')'
+                    + ((!bInfo._joint && bInfo.matchedName && bInfo.matchedName !== p.builder && bInfo.matchedName !== bInfo.builderName) ? ' ・商工登記現名：' + bInfo.matchedName : '')
+                    + ((!bInfo._joint && bInfo.matchedName && bInfo.builderName === p.builder && bInfo.matchedName !== p.builder) ? ' ・商工登記現名：' + bInfo.matchedName : '');
                 if (bCap) bCap.innerText = bInfo.capital || '未提供';
                 if (bAddr) bAddr.innerText = bInfo.address || '未提供公司地址';
             } else {
@@ -3825,7 +3849,7 @@ const htmlTemplate = `<!DOCTYPE html>
 
                     XLSX.writeFile(wb, '宜蘭建案_房市排行榜.xlsx');
                 } else if (currentView === 'builders') {
-                    const rows = Object.entries(buildersMap).map(([name, info]) => ({
+                    const rows = Object.entries(buildersMap).filter(([name, info]) => !info._joint).map(([name, info]) => ({
                         '建商名稱': name,
                         '統一編號': info.unifiedNo || '--',
                         '代表人/負責人': info.representative || '--',

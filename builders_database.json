@@ -426,9 +426,13 @@
     "type": "股份有限公司",
     "status": "核准設立",
     "unifiedNo": "53870293",
-    "capital": "25,000,000 元",
-    "address": "宜蘭縣宜蘭市東津里南津路56之3號1樓",
-    "directors": [],
+    "capital": "150,000,000 元",
+    "address": "臺北市大同區承德路3段165-1號5樓之6",
+    "directors": [
+      "董事長: 簡局能 ()",
+      "董事: 王武德 ()",
+      "監察人: 曾韻雯 ()"
+    ],
     "caseCount": 2,
     "towns": [
       "宜蘭市",
@@ -715,11 +719,12 @@
     "directors": [
       "董事: 張皓翔 ()"
     ],
-    "caseCount": 1,
+    "caseCount": 2,
     "towns": [
-      "冬山鄉"
+      "冬山鄉",
+      "宜蘭市"
     ],
-    "totalHouseholds": 28,
+    "totalHouseholds": 40,
     "cases": [
       {
         "id": 13,
@@ -728,6 +733,14 @@
         "household": 28,
         "permitDate": "110/09/09",
         "location": "冬山路三段181巷238弄"
+      },
+      {
+        "id": 591,
+        "caseName": "青庭La Vie",
+        "town": "宜蘭市",
+        "household": 12,
+        "permitDate": "115/08/18",
+        "location": "中山路5段287巷"
       }
     ]
   },
@@ -792,7 +805,7 @@
         "caseName": "米諾嚴選",
         "town": "五結鄉",
         "household": 18,
-        "permitDate": "11/07/20",
+        "permitDate": "110/07/20",
         "location": "利成路二段2巷"
       }
     ]
@@ -1254,7 +1267,7 @@
       "頭城鎮",
       "員山鄉"
     ],
-    "totalHouseholds": 142,
+    "totalHouseholds": 135,
     "cases": [
       {
         "id": 26,
@@ -1306,9 +1319,9 @@
       },
       {
         "id": 482,
-        "caseName": "舒美圓山",
+        "caseName": "遇上大院",
         "town": "員山鄉",
-        "household": 26,
+        "household": 19,
         "permitDate": "114/07/21",
         "location": "大湖12路121號附近"
       }
@@ -1358,13 +1371,14 @@
       "董事長: 林怡芝 ()",
       "監察人: 陳建富 (平鼎股份有限公司)"
     ],
-    "caseCount": 4,
+    "caseCount": 5,
     "towns": [
       "宜蘭市",
       "礁溪鄉",
-      "員山鄉"
+      "員山鄉",
+      "壯圍鄉"
     ],
-    "totalHouseholds": 83,
+    "totalHouseholds": 114,
     "cases": [
       {
         "id": 28,
@@ -1397,6 +1411,14 @@
         "household": 40,
         "permitDate": "114/09/17",
         "location": "枕山路"
+      },
+      {
+        "id": 586,
+        "caseName": "鳳凰愛買28期",
+        "town": "壯圍鄉",
+        "household": 31,
+        "permitDate": "115/08/20",
+        "location": "大福路二段"
       }
     ]
   },
@@ -1413,12 +1435,12 @@
     "directors": [
       "董事: 陳太源 ()"
     ],
-    "caseCount": 2,
+    "caseCount": 3,
     "towns": [
       "五結鄉",
       "羅東鎮"
     ],
-    "totalHouseholds": 9,
+    "totalHouseholds": 17,
     "cases": [
       {
         "id": 29,
@@ -1435,6 +1457,14 @@
         "household": 8,
         "permitDate": "112/03/27",
         "location": "中山路三段335巷"
+      },
+      {
+        "id": 585,
+        "caseName": "筑丰",
+        "town": "五結鄉",
+        "household": 8,
+        "permitDate": "115/06/16",
+        "location": "孝威路"
       }
     ]
   },
@@ -1721,11 +1751,12 @@
     "directors": [
       "董事: 林敏靖 ()"
     ],
-    "caseCount": 1,
+    "caseCount": 2,
     "towns": [
-      "宜蘭市"
+      "宜蘭市",
+      "頭城鎮"
     ],
-    "totalHouseholds": 45,
+    "totalHouseholds": 56,
     "cases": [
       {
         "id": 39,
@@ -1734,6 +1765,14 @@
         "household": 45,
         "permitDate": "110/11/01",
         "location": "自強新路60巷"
+      },
+      {
+        "id": 581,
+        "caseName": "園周綠第11期",
+        "town": "頭城鎮",
+        "household": 11,
+        "permitDate": "115/03/24",
+        "location": "青雲路二段"
       }
     ]
   },
@@ -1942,13 +1981,13 @@
       "監察人: 葉哲正 (唯國建設股份有限公司)",
       "監察人: 楊繼超 (合眾資產管理股份有限公司)"
     ],
-    "caseCount": 5,
+    "caseCount": 6,
     "towns": [
       "羅東鎮",
       "宜蘭市",
       "五結鄉"
     ],
-    "totalHouseholds": 106,
+    "totalHouseholds": 119,
     "cases": [
       {
         "id": 46,
@@ -1973,6 +2012,14 @@
         "household": 49,
         "permitDate": "109/10/21",
         "location": "中華路32巷"
+      },
+      {
+        "id": 315,
+        "caseName": "光隱13",
+        "town": "五結鄉",
+        "household": 13,
+        "permitDate": "109/11/18",
+        "location": "三吉一路230巷"
       },
       {
         "id": 400,
@@ -2290,7 +2337,7 @@
     "status": "核准設立",
     "unifiedNo": "12658368",
     "capital": "25,000,000 元",
-    "address": "宜蘭縣羅東鎮四維路156巷2號1樓  ",
+    "address": "宜蘭縣羅東鎮四維路156巷2號1樓",
     "directors": [
       "董事: 田文宣 (富麗鴻有限公司)"
     ],
@@ -2407,7 +2454,7 @@
     "status": "核准設立",
     "unifiedNo": "83495823",
     "capital": "15,000,000 元",
-    "address": "宜蘭縣羅東鎮國華里尚智街36號1樓",
+    "address": "宜蘭縣壯圍鄉功勞村美功路一段80巷16弄2號1樓",
     "directors": [
       "董事: 黃春煥 ()"
     ],
@@ -2465,7 +2512,7 @@
     "status": "核准設立",
     "unifiedNo": "54269101",
     "capital": "15,000,000 元",
-    "address": "臺中市沙鹿區福田北街220號1樓  ",
+    "address": "臺中市沙鹿區福田北街220號1樓",
     "directors": [
       "董事: 陳季平 ()"
     ],
@@ -2572,16 +2619,17 @@
     "directors": [
       "董事: 高惠綸 ()"
     ],
-    "caseCount": 7,
+    "caseCount": 8,
     "towns": [
       "冬山鄉",
       "五結鄉",
       "員山鄉",
       "羅東鎮",
       "宜蘭市",
-      "壯圍鄉"
+      "壯圍鄉",
+      "蘇澳鎮"
     ],
-    "totalHouseholds": 126,
+    "totalHouseholds": 144,
     "cases": [
       {
         "id": 63,
@@ -2638,6 +2686,14 @@
         "household": 32,
         "permitDate": "114/06/23",
         "location": "永美路二段"
+      },
+      {
+        "id": 568,
+        "caseName": "富登新18",
+        "town": "蘇澳鎮",
+        "household": 18,
+        "permitDate": "115/06/09",
+        "location": "嶺腳路"
       }
     ]
   },
@@ -2838,8 +2894,8 @@
     "type": "有限公司",
     "status": "核准設立",
     "unifiedNo": "83594289",
-    "capital": "10,000,000 元",
-    "address": "宜蘭縣冬山鄉三正路23號",
+    "capital": "15,000,000 元",
+    "address": "宜蘭縣羅東鎮仁愛里忠孝新村84號1樓",
     "directors": [
       "董事: 林正超 ()"
     ],
@@ -2855,7 +2911,7 @@
         "caseName": "禾田居",
         "town": "蘇澳鎮",
         "household": 8,
-        "permitDate": "11069",
+        "permitDate": "110/06/09",
         "location": "興安路"
       },
       {
@@ -2877,7 +2933,7 @@
     "status": "核准設立",
     "unifiedNo": "83557566",
     "capital": "25,000,000 元",
-    "address": "宜蘭縣羅東鎮中山路三段328號1樓",
+    "address": "新北市板橋區宏國路61號(1樓)",
     "directors": [
       "董事長: 江培宏 (宏將投資有限公司)",
       "監察人: 林秀鸞 (宏將投資有限公司)"
@@ -3459,7 +3515,7 @@
     "status": "核准設立",
     "unifiedNo": "58534539",
     "capital": "5,000,000 元",
-    "address": "宜蘭縣宜蘭市黎明里環市東路二段195號  ",
+    "address": "宜蘭縣宜蘭市黎明里環市東路二段195號",
     "directors": [
       "董事: 簡焰煌 ()"
     ],
@@ -3654,7 +3710,7 @@
     "isCompany": true,
     "representative": "游茂生",
     "type": "有限公司",
-    "status": "核准設立",
+    "status": "解散",
     "unifiedNo": "86429565",
     "capital": "25,000,000 元",
     "address": "宜蘭縣宜蘭市農權路三段一六三巷四二號",
@@ -3682,9 +3738,11 @@
     "type": "法人公司",
     "status": "核准設立",
     "unifiedNo": "90622633",
-    "capital": "10,000,000 元",
+    "capital": "15,000,000 元",
     "address": "宜蘭縣羅東鎮信義里興東路209號1樓",
-    "directors": [],
+    "directors": [
+      "董事: 郭尚豪 ()"
+    ],
     "caseCount": 2,
     "towns": [
       "蘇澳鎮"
@@ -3718,7 +3776,7 @@
     "type": "有限公司",
     "status": "核准設立",
     "unifiedNo": "54117484",
-    "capital": "15,100,000 元",
+    "capital": "55,000,000 元",
     "address": "宜蘭縣宜蘭市建業里中山路一段745號2樓",
     "directors": [
       "董事: 黃鵬禧 ()"
@@ -3840,15 +3898,18 @@
     "type": "法人公司",
     "status": "核准設立",
     "unifiedNo": "55203205",
-    "capital": "100,000,000 元",
+    "capital": "12,000,000 元",
     "address": "臺北市中正區忠孝東路1段152號12樓之5",
-    "directors": [],
-    "caseCount": 2,
+    "directors": [
+      "董事長: 江弘彥 ()",
+      "監察人: 黃教文 ()"
+    ],
+    "caseCount": 3,
     "towns": [
       "冬山鄉",
       "壯圍鄉"
     ],
-    "totalHouseholds": 23,
+    "totalHouseholds": 33,
     "cases": [
       {
         "id": 102,
@@ -3865,9 +3926,17 @@
         "household": 11,
         "permitDate": "112/08/04",
         "location": "南北三路"
+      },
+      {
+        "id": 545,
+        "caseName": "天晴Ⅲ",
+        "town": "壯圍鄉",
+        "household": 10,
+        "permitDate": "114/07/24",
+        "location": "新南路一段"
       }
     ],
-    "matchedName": "御邦營造股份有限公司"
+    "matchedName": "秉洋建設股份有限公司"
   },
   {
     "builderName": "連興人文建設有限公司",
@@ -4241,7 +4310,7 @@
     "type": "有限公司",
     "status": "核准設立",
     "unifiedNo": "24656196",
-    "capital": "3,000,000 元",
+    "capital": "15,000,000 元",
     "address": "宜蘭縣羅東鎮公正路329號1樓",
     "directors": [
       "董事: 張玉川 ()"
@@ -4413,7 +4482,7 @@
     "status": "核准設立",
     "unifiedNo": "25011525",
     "capital": "20,000,000 元",
-    "address": "宜蘭縣蘇澳鎮南安里南安路103號1樓  ",
+    "address": "宜蘭縣蘇澳鎮南安里南安路103號1樓",
     "directors": [
       "董事: 游禮信 ()"
     ],
@@ -4526,9 +4595,11 @@
     "type": "法人公司",
     "status": "核准設立 (原鼎弘健康生技更名)",
     "unifiedNo": "54111329",
-    "capital": "25,000,000 元",
-    "address": "宜蘭縣礁溪鄉玉田村踏踏一路62號",
-    "directors": [],
+    "capital": "15,000,000 元",
+    "address": "宜蘭縣冬山鄉順安村永興路一段434號",
+    "directors": [
+      "董事: 陳鼎琳 ()"
+    ],
     "caseCount": 3,
     "towns": [
       "礁溪鄉",
@@ -4698,13 +4769,15 @@
     "builderName": "元喆建設有限公司",
     "matchedName": "元喆建設有限公司",
     "isCompany": true,
-    "representative": "簡家珮",
+    "representative": "簡福連",
     "type": "有限公司",
     "status": "核准設立",
     "unifiedNo": "83771159",
-    "capital": "10,000,000 元",
-    "address": "宜蘭縣壯圍鄉美福村美福路二段107號",
-    "directors": [],
+    "capital": "750,000 元",
+    "address": "宜蘭縣壯圍鄉吉祥村吉祥路178號1樓",
+    "directors": [
+      "董事: 簡福連 ()"
+    ],
     "caseCount": 2,
     "towns": [
       "壯圍鄉"
@@ -4735,7 +4808,7 @@
     "isCompany": true,
     "representative": "張世賢",
     "type": "有限公司",
-    "status": "核准設立",
+    "status": "解散",
     "unifiedNo": "86514725",
     "capital": "25,000,000 元",
     "address": "臺北市松山區南京東路５段３５６號３樓之１",
@@ -4921,7 +4994,7 @@
     "builderName": "帝璽開發有限公司",
     "matchedName": "帝璽開發有限公司",
     "isCompany": true,
-    "representative": "邱茂益",
+    "representative": "黃偉豪",
     "type": "有限公司",
     "status": "核准設立",
     "unifiedNo": "83222817",
@@ -4991,7 +5064,7 @@
       "董事: 田正屹 (中租迪和股份有限公司)",
       "監察人: 黃秋月 ()"
     ],
-    "caseCount": 11,
+    "caseCount": 12,
     "towns": [
       "三星鄉",
       "宜蘭市",
@@ -5001,7 +5074,7 @@
       "羅東鎮",
       "礁溪鄉"
     ],
-    "totalHouseholds": 156,
+    "totalHouseholds": 164,
     "cases": [
       {
         "id": 145,
@@ -5090,6 +5163,14 @@
         "household": 9,
         "permitDate": "114/05/06",
         "location": "梅花路"
+      },
+      {
+        "id": 594,
+        "caseName": "松之墅No.8",
+        "town": "宜蘭市",
+        "household": 8,
+        "permitDate": "115/08/28",
+        "location": "公園東路51巷"
       }
     ]
   },
@@ -5135,11 +5216,12 @@
     "directors": [
       "董事: 張成鈺 ()"
     ],
-    "caseCount": 1,
+    "caseCount": 2,
     "towns": [
-      "壯圍鄉"
+      "壯圍鄉",
+      "礁溪鄉"
     ],
-    "totalHouseholds": 4,
+    "totalHouseholds": 13,
     "cases": [
       {
         "id": 147,
@@ -5148,6 +5230,14 @@
         "household": 4,
         "permitDate": "111/03/28",
         "location": "壯五路109巷"
+      },
+      {
+        "id": 589,
+        "caseName": "京晨2",
+        "town": "礁溪鄉",
+        "household": 9,
+        "permitDate": "113/11/21",
+        "location": "瑪僯路"
       }
     ]
   },
@@ -5276,11 +5366,11 @@
     "directors": [
       "董事: 張素月 ()"
     ],
-    "caseCount": 1,
+    "caseCount": 2,
     "towns": [
       "五結鄉"
     ],
-    "totalHouseholds": 44,
+    "totalHouseholds": 107,
     "cases": [
       {
         "id": 153,
@@ -5289,6 +5379,14 @@
         "household": 44,
         "permitDate": "111/11/04",
         "location": "利成路二段60巷旁"
+      },
+      {
+        "id": 592,
+        "caseName": "夢想家第23期-容邑",
+        "town": "五結鄉",
+        "household": 63,
+        "permitDate": "115/09/03",
+        "location": "新店路"
       }
     ]
   },
@@ -5382,12 +5480,12 @@
       "董事長: 陳麗娟 ()",
       "監察人: 陳之茹 ()"
     ],
-    "caseCount": 2,
+    "caseCount": 3,
     "towns": [
       "宜蘭市",
       "冬山鄉"
     ],
-    "totalHouseholds": 16,
+    "totalHouseholds": 31,
     "cases": [
       {
         "id": 158,
@@ -5404,6 +5502,14 @@
         "household": 6,
         "permitDate": "113/01/29",
         "location": "丸山路"
+      },
+      {
+        "id": 587,
+        "caseName": "京采天下",
+        "town": "宜蘭市",
+        "household": 15,
+        "permitDate": "115/07/30",
+        "location": "延平一路136巷"
       }
     ]
   },
@@ -5492,7 +5598,7 @@
     "status": "核准設立",
     "unifiedNo": "70670869",
     "capital": "15,000,000 元",
-    "address": "宜蘭縣羅東鎮國華里尚智街35號1樓",
+    "address": "宜蘭縣羅東鎮東安里光榮路300號1樓",
     "directors": [
       "董事: 簡成斌 ()"
     ],
@@ -5797,9 +5903,11 @@
     "type": "法人公司",
     "status": "核准設立",
     "unifiedNo": "90593573",
-    "capital": "10,000,000 元",
-    "address": "宜蘭縣五結鄉傳藝路一段456巷2號",
-    "directors": [],
+    "capital": "15,000,000 元",
+    "address": "宜蘭縣冬山鄉永美村永安路23巷5弄7號1樓",
+    "directors": [
+      "董事: 楊佳玲 ()"
+    ],
     "caseCount": 1,
     "towns": [
       "五結鄉"
@@ -6160,11 +6268,11 @@
     "directors": [
       "董事: 林世維 ()"
     ],
-    "caseCount": 1,
+    "caseCount": 2,
     "towns": [
       "冬山鄉"
     ],
-    "totalHouseholds": 16,
+    "totalHouseholds": 32,
     "cases": [
       {
         "id": 195,
@@ -6173,6 +6281,14 @@
         "household": 16,
         "permitDate": "111/12/29",
         "location": "永美路"
+      },
+      {
+        "id": 599,
+        "caseName": "匯隱巨擘",
+        "town": "冬山鄉",
+        "household": 16,
+        "permitDate": "114/09/08",
+        "location": "美和路一段689巷"
       }
     ]
   },
@@ -6219,7 +6335,7 @@
     "isCompany": true,
     "representative": "陳菁品",
     "type": "有限公司",
-    "status": "核准設立",
+    "status": "解散",
     "unifiedNo": "27643842",
     "capital": "30,000,000 元",
     "address": "桃園市八德區大成里廣福路９３巷７號",
@@ -6282,12 +6398,12 @@
     "directors": [
       "董事: 李雅涵 ()"
     ],
-    "caseCount": 2,
+    "caseCount": 3,
     "towns": [
       "礁溪鄉",
       "五結鄉"
     ],
-    "totalHouseholds": 23,
+    "totalHouseholds": 36,
     "cases": [
       {
         "id": 200,
@@ -6300,6 +6416,14 @@
       {
         "id": 236,
         "caseName": "光隱V i l l a",
+        "town": "五結鄉",
+        "household": 13,
+        "permitDate": "109/11/18",
+        "location": "三吉一路230巷"
+      },
+      {
+        "id": 315,
+        "caseName": "光隱13",
         "town": "五結鄉",
         "household": 13,
         "permitDate": "109/11/18",
@@ -6764,7 +6888,7 @@
     "builderName": "群寶建設有限公司",
     "matchedName": "群寶建設有限公司",
     "isCompany": true,
-    "representative": "張皓翔",
+    "representative": "林忠發",
     "type": "有限公司",
     "status": "核准設立",
     "unifiedNo": "53966109",
@@ -7018,7 +7142,7 @@
     "isCompany": true,
     "representative": "黃多福",
     "type": "有限公司",
-    "status": "核准設立",
+    "status": "廢止",
     "unifiedNo": "28186695",
     "capital": "1,000,000 元",
     "address": "臺北市信義區虎林街30巷13號1樓",
@@ -8539,7 +8663,7 @@
     "isCompany": true,
     "representative": "張加農",
     "type": "有限公司",
-    "status": "核准設立",
+    "status": "解散",
     "unifiedNo": "69639222",
     "capital": "25,000,000 元",
     "address": "臺南市東區長榮路二段三○二號六樓之一",
@@ -8955,7 +9079,7 @@
     "status": "核准設立",
     "unifiedNo": "53841306",
     "capital": "20,000,000 元",
-    "address": "宜蘭縣蘇澳鎮南安里南安路103號  ",
+    "address": "宜蘭縣蘇澳鎮南安里南安路103號",
     "directors": [
       "董事: 陳玉萍 ()"
     ],
@@ -9362,7 +9486,7 @@
     "isCompany": true,
     "representative": "陳昶春",
     "type": "有限公司",
-    "status": "核准設立",
+    "status": "解散",
     "unifiedNo": "23128269",
     "capital": "25,000,000 元",
     "address": "臺北市信義區信義路５段１５０巷２號１２樓之８",
@@ -9474,7 +9598,7 @@
     "isCompany": true,
     "representative": "林豐菖",
     "type": "有限公司",
-    "status": "核准設立",
+    "status": "解散",
     "unifiedNo": "86528018",
     "capital": "25,000,000 元",
     "address": "新北市板橋區民生路一段十九號",
@@ -9715,7 +9839,7 @@
     "status": "核准設立",
     "unifiedNo": "42566274",
     "capital": "5,000,000 元",
-    "address": "宜蘭縣宜蘭市自強路133號7樓  ",
+    "address": "宜蘭縣宜蘭市自強路133號7樓",
     "directors": [
       "董事: 陳佩茹 ()"
     ],
@@ -10015,7 +10139,7 @@
     "status": "核准設立",
     "unifiedNo": "82936787",
     "capital": "1,200,000 元",
-    "address": "宜蘭縣羅東鎮中華路240號1樓  ",
+    "address": "宜蘭縣羅東鎮中華路240號1樓",
     "directors": [
       "董事: 郭兩興 ()"
     ],
@@ -10765,7 +10889,7 @@
     "isCompany": true,
     "representative": "王永欣",
     "type": "有限公司",
-    "status": "核准設立",
+    "status": "解散",
     "unifiedNo": "86049615",
     "capital": "25,000,000 元",
     "address": "高雄市苓雅區武營路469巷16號5樓",
@@ -11325,7 +11449,7 @@
     "builderName": "萬達建設股份有限公司",
     "matchedName": "萬達建設股份有限公司",
     "isCompany": true,
-    "representative": "劉正昭",
+    "representative": "劉哲平",
     "type": "股份有限公司",
     "status": "核准設立",
     "unifiedNo": "04737517",
@@ -11394,11 +11518,12 @@
     "directors": [
       "董事: 呂浩瑋 ()"
     ],
-    "caseCount": 1,
+    "caseCount": 2,
     "towns": [
-      "蘇澳鎮"
+      "蘇澳鎮",
+      "頭城鎮"
     ],
-    "totalHouseholds": 30,
+    "totalHouseholds": 83,
     "cases": [
       {
         "id": 496,
@@ -11407,6 +11532,14 @@
         "household": 30,
         "permitDate": "114/07/28",
         "location": "信義路"
+      },
+      {
+        "id": 598,
+        "caseName": "田邊先生",
+        "town": "頭城鎮",
+        "household": 53,
+        "permitDate": "115/08/17",
+        "location": "竹安路58-65號旁"
       }
     ]
   },
@@ -11480,21 +11613,22 @@
     "builderName": "千水建設股份有限公司",
     "matchedName": "千水建設股份有限公司",
     "isCompany": true,
-    "representative": "林明賢",
+    "representative": "陳建宏",
     "type": "股份有限公司",
     "status": "核准設立",
     "unifiedNo": "95492650",
     "capital": "15,000,000 元",
-    "address": "宜蘭縣羅東鎮中正北路77號4樓",
+    "address": "宜蘭縣羅東鎮中正北路61號1樓",
     "directors": [
       "董事長: 林明賢 (以寬有限公司)",
       "監察人: 陳立沛 ()"
     ],
-    "caseCount": 1,
+    "caseCount": 2,
     "towns": [
-      "冬山鄉"
+      "冬山鄉",
+      "礁溪鄉"
     ],
-    "totalHouseholds": 42,
+    "totalHouseholds": 57,
     "cases": [
       {
         "id": 500,
@@ -11503,6 +11637,14 @@
         "household": 42,
         "permitDate": "114/09/11",
         "location": "富堵六路85巷"
+      },
+      {
+        "id": 578,
+        "caseName": "鳳凰愛買27期",
+        "town": "礁溪鄉",
+        "household": 15,
+        "permitDate": "115/06/16",
+        "location": "白雲二路132巷"
       }
     ]
   },
@@ -11568,7 +11710,7 @@
     "builderName": "晨欣建設股份有限公司",
     "matchedName": "晨欣建設股份有限公司",
     "isCompany": true,
-    "representative": "林明賢",
+    "representative": "陳建宏",
     "type": "股份有限公司",
     "status": "核准設立",
     "unifiedNo": "00037360",
@@ -11719,7 +11861,7 @@
     "status": "核准設立",
     "unifiedNo": "89311652",
     "capital": "25,000,000 元",
-    "address": "宜蘭縣宜蘭市宜中路155號1樓  ",
+    "address": "宜蘭縣宜蘭市宜中路155號1樓",
     "directors": [
       "董事: 劉于甄 ()"
     ],
@@ -12215,7 +12357,7 @@
     "isCompany": true,
     "representative": "陳玉鼎",
     "type": "股份有限公司",
-    "status": "核准設立",
+    "status": "撤銷",
     "unifiedNo": "30894028",
     "capital": "0 元",
     "address": "臺北市資料空白",
@@ -12250,11 +12392,11 @@
       "董事長: 楊明財 ()",
       "監察人: 楊凱婷 ()"
     ],
-    "caseCount": 1,
+    "caseCount": 2,
     "towns": [
       "宜蘭市"
     ],
-    "totalHouseholds": 45,
+    "totalHouseholds": 163,
     "cases": [
       {
         "id": 552,
@@ -12262,6 +12404,14 @@
         "town": "宜蘭市",
         "household": 45,
         "permitDate": "114/01/20",
+        "location": "大坡路一段121巷"
+      },
+      {
+        "id": 597,
+        "caseName": "晴朗",
+        "town": "宜蘭市",
+        "household": 118,
+        "permitDate": "115/06/15",
         "location": "大坡路一段121巷"
       }
     ]
@@ -12366,12 +12516,74 @@
     "directors": [
       "董事: 高惠綸 ()"
     ],
-    "caseCount": 1,
+    "caseCount": 8,
     "towns": [
+      "冬山鄉",
+      "五結鄉",
+      "員山鄉",
+      "羅東鎮",
+      "宜蘭市",
+      "壯圍鄉",
       "蘇澳鎮"
     ],
-    "totalHouseholds": 18,
+    "totalHouseholds": 144,
     "cases": [
+      {
+        "id": 63,
+        "caseName": "富登新7",
+        "town": "冬山鄉",
+        "household": 21,
+        "permitDate": "111/01/24",
+        "location": "永興路二段640巷"
+      },
+      {
+        "id": 280,
+        "caseName": "富登新13",
+        "town": "五結鄉",
+        "household": 8,
+        "permitDate": "112/11/14",
+        "location": "三吉一路"
+      },
+      {
+        "id": 309,
+        "caseName": "富登新15",
+        "town": "員山鄉",
+        "household": 17,
+        "permitDate": "113/03/06",
+        "location": "茄苳路"
+      },
+      {
+        "id": 363,
+        "caseName": "富登新17",
+        "town": "羅東鎮",
+        "household": 4,
+        "permitDate": "110/12/10",
+        "location": "南盟路69巷"
+      },
+      {
+        "id": 370,
+        "caseName": "富登新16",
+        "town": "宜蘭市",
+        "household": 37,
+        "permitDate": "113/07/22",
+        "location": "中山路五段"
+      },
+      {
+        "id": 474,
+        "caseName": "富登新11",
+        "town": "員山鄉",
+        "household": 7,
+        "permitDate": "114/06/23",
+        "location": "深福路"
+      },
+      {
+        "id": 475,
+        "caseName": "富登新21",
+        "town": "壯圍鄉",
+        "household": 32,
+        "permitDate": "114/06/23",
+        "location": "永美路二段"
+      },
       {
         "id": 568,
         "caseName": "富登新18",
@@ -12392,7 +12604,7 @@
     "status": "核准設立",
     "unifiedNo": "53939687",
     "capital": "150,000,000 元",
-    "address": "臺北市中山區南京東路1段46號10樓",
+    "address": "臺北市中山區南京東路1段46號11樓",
     "directors": [
       "董事長: 應光偉 ()",
       "監察人: 李良晏 ()"
@@ -12422,7 +12634,7 @@
     "status": "核准設立",
     "unifiedNo": "27617491",
     "capital": "20,000,000 元",
-    "address": "宜蘭縣宜蘭市復興里農權路171號1樓  ",
+    "address": "宜蘭縣宜蘭市復興里農權路171號1樓",
     "directors": [
       "董事: 石當發 ()"
     ],
@@ -12498,6 +12710,330 @@
         "household": 22,
         "permitDate": "115/05/07",
         "location": "古亭村古亭路"
+      }
+    ]
+  },
+  {
+    "builderName": "金澤建設股份有限公司",
+    "matchedName": "金澤建設股份有限公司",
+    "isCompany": true,
+    "representative": "江文志",
+    "type": "股份有限公司",
+    "status": "核准設立",
+    "unifiedNo": "00135995",
+    "capital": "8,000,000 元",
+    "address": "臺北市中山區樂群二路277號",
+    "directors": [
+      "董事長: 江文志 ()",
+      "監察人: 江文宏 ()"
+    ],
+    "caseCount": 1,
+    "towns": [
+      "冬山鄉"
+    ],
+    "totalHouseholds": 45,
+    "cases": [
+      {
+        "id": 583,
+        "caseName": "金澤．山嵐境",
+        "town": "冬山鄉",
+        "household": 45,
+        "permitDate": "115/07/01",
+        "location": "溪心路230號"
+      }
+    ]
+  },
+  {
+    "builderName": "日豐建設有限公司",
+    "matchedName": "日豐建設有限公司",
+    "isCompany": true,
+    "representative": "陳雅莉",
+    "type": "有限公司",
+    "status": "核准設立",
+    "unifiedNo": "45109357",
+    "capital": "23,500,000 元",
+    "address": "宜蘭縣羅東鎮信義里純精路三段162之8號一樓",
+    "directors": [
+      "董事: 陳雅莉 ()"
+    ],
+    "caseCount": 1,
+    "towns": [
+      "五結鄉"
+    ],
+    "totalHouseholds": 25,
+    "cases": [
+      {
+        "id": 580,
+        "caseName": "臻品公園",
+        "town": "五結鄉",
+        "household": 25,
+        "permitDate": "114/08/20",
+        "location": "公園三路"
+      }
+    ]
+  },
+  {
+    "builderName": "騰豐建設股份有限公司",
+    "matchedName": "騰豐建設股份有限公司",
+    "isCompany": true,
+    "representative": "游逸祥",
+    "type": "股份有限公司",
+    "status": "核准設立",
+    "unifiedNo": "95445138",
+    "capital": "65,000,000 元",
+    "address": "宜蘭縣五結鄉清水路15巷30號",
+    "directors": [
+      "董事長: 游逸祥 (騰逸投資股份有限公司)",
+      "董事: 翁宜均 (均鎰投資股份有限公司)",
+      "董事: 甘泓昇 (高昇開發投資有限公司)",
+      "監察人: 蔡宗彥 (第華投資有限公司)"
+    ],
+    "caseCount": 1,
+    "towns": [
+      "三星鄉"
+    ],
+    "totalHouseholds": 24,
+    "cases": [
+      {
+        "id": 582,
+        "caseName": "晴川境",
+        "town": "三星鄉",
+        "household": 24,
+        "permitDate": "115/03/23",
+        "location": "星德二路、雙義路交叉路口"
+      }
+    ]
+  },
+  {
+    "builderName": "安合建設有限公司",
+    "matchedName": "安合建設有限公司",
+    "isCompany": true,
+    "representative": "李育安",
+    "type": "有限公司",
+    "status": "核准設立",
+    "unifiedNo": "93552457",
+    "capital": "12,000,000 元",
+    "address": "宜蘭縣五結鄉上四村中正路二段109號",
+    "directors": [
+      "董事: 李育安 ()"
+    ],
+    "caseCount": 1,
+    "towns": [
+      "五結鄉"
+    ],
+    "totalHouseholds": 7,
+    "cases": [
+      {
+        "id": 588,
+        "caseName": "鎮安序",
+        "town": "五結鄉",
+        "household": 7,
+        "permitDate": "114/07/17",
+        "location": "鎮安路"
+      }
+    ]
+  },
+  {
+    "builderName": "雲川事業有限公司",
+    "matchedName": "雲川事業有限公司",
+    "isCompany": true,
+    "representative": "吳添勝",
+    "type": "有限公司",
+    "status": "核准設立",
+    "unifiedNo": "54974280",
+    "capital": "20,000,000 元",
+    "address": "宜蘭縣員山鄉永和村溫泉路95-3號二樓之5",
+    "directors": [
+      "董事: 吳添勝 ()"
+    ],
+    "caseCount": 1,
+    "towns": [
+      "宜蘭市"
+    ],
+    "totalHouseholds": 51,
+    "cases": [
+      {
+        "id": 579,
+        "caseName": "天御",
+        "town": "宜蘭市",
+        "household": 51,
+        "permitDate": "110/10/07",
+        "location": "農權路"
+      }
+    ]
+  },
+  {
+    "builderName": "向泰建設有限公司",
+    "matchedName": "向泰建設有限公司",
+    "isCompany": true,
+    "representative": "張群威",
+    "type": "有限公司",
+    "status": "核准設立",
+    "unifiedNo": "00118068",
+    "capital": "10,000,000 元",
+    "address": "臺北市中山區伊通街66巷13號1樓",
+    "directors": [
+      "董事: 張群威 ()"
+    ],
+    "caseCount": 1,
+    "towns": [
+      "五結鄉"
+    ],
+    "totalHouseholds": 13,
+    "cases": [
+      {
+        "id": 584,
+        "caseName": "敘白勻川",
+        "town": "五結鄉",
+        "household": 13,
+        "permitDate": "115/07/03",
+        "location": "五結中路三段"
+      }
+    ]
+  },
+  {
+    "builderName": "彥韋建設開發股份有限公司",
+    "matchedName": "彥韋建設開發股份有限公司",
+    "isCompany": true,
+    "representative": "游芷豪",
+    "type": "股份有限公司",
+    "status": "核准設立",
+    "unifiedNo": "42775737",
+    "capital": "57,000,000 元",
+    "address": "宜蘭縣羅東鎮賢文里14鄰純精路二段205號1樓",
+    "directors": [
+      "董事長: 游芷豪 ()",
+      "監察人: 林哲宇 (彥韋營造工程股份有限公司)"
+    ],
+    "caseCount": 1,
+    "towns": [
+      "宜蘭市"
+    ],
+    "totalHouseholds": 57,
+    "cases": [
+      {
+        "id": 593,
+        "caseName": "傳承3",
+        "town": "宜蘭市",
+        "household": 57,
+        "permitDate": "114/09/03",
+        "location": "建業里中山路一段826號旁"
+      }
+    ]
+  },
+  {
+    "builderName": "喬億開發建設有限公司",
+    "matchedName": "喬億開發建設有限公司",
+    "isCompany": true,
+    "representative": "王美習",
+    "type": "有限公司",
+    "status": "核准設立",
+    "unifiedNo": "69001004",
+    "capital": "1,000,000 元",
+    "address": "新北市新莊區中誠街16巷8號",
+    "directors": [
+      "董事: 王美習 ()"
+    ],
+    "caseCount": 1,
+    "towns": [
+      "冬山鄉"
+    ],
+    "totalHouseholds": 12,
+    "cases": [
+      {
+        "id": 596,
+        "caseName": "藍圖2",
+        "town": "冬山鄉",
+        "household": 12,
+        "permitDate": "115/01/22",
+        "location": "廣安路"
+      }
+    ]
+  },
+  {
+    "builderName": "巨呈國際有限公司",
+    "matchedName": "巨呈國際有限公司",
+    "isCompany": true,
+    "representative": "陳嘉棋",
+    "type": "有限公司",
+    "status": "核准設立",
+    "unifiedNo": "83213824",
+    "capital": "1,000,000 元",
+    "address": "宜蘭縣員山鄉同樂村同新路3巷19號一樓",
+    "directors": [
+      "董事: 陳嘉棋 ()"
+    ],
+    "caseCount": 1,
+    "towns": [
+      "壯圍鄉"
+    ],
+    "totalHouseholds": 10,
+    "cases": [
+      {
+        "id": 595,
+        "caseName": "巨呈美沂",
+        "town": "壯圍鄉",
+        "household": 10,
+        "permitDate": "113/09/24",
+        "location": "美宜路"
+      }
+    ]
+  },
+  {
+    "builderName": "恒福建設有限公司",
+    "matchedName": "恒福建設有限公司",
+    "isCompany": true,
+    "representative": "許恒輯",
+    "type": "有限公司",
+    "status": "核准設立",
+    "unifiedNo": "83755171",
+    "capital": "1,000,000 元",
+    "address": "宜蘭縣員山鄉枕山村坡城路52號",
+    "directors": [
+      "董事: 許恒輯 ()"
+    ],
+    "caseCount": 1,
+    "towns": [
+      "員山鄉"
+    ],
+    "totalHouseholds": 3,
+    "cases": [
+      {
+        "id": 590,
+        "caseName": "寬美5",
+        "town": "員山鄉",
+        "household": 3,
+        "permitDate": "114/07/25",
+        "location": "興農路"
+      }
+    ]
+  },
+  {
+    "builderName": "以寬建設有限公司",
+    "matchedName": "以寬建設有限公司",
+    "isCompany": true,
+    "representative": "林明賢",
+    "type": "有限公司",
+    "status": "核准設立",
+    "unifiedNo": "60425239",
+    "capital": "10,000,000 元",
+    "address": "宜蘭縣員山鄉永金路20號5樓之2",
+    "directors": [
+      "董事: 林明賢 (以寬有限公司)"
+    ],
+    "caseCount": 1,
+    "towns": [
+      "羅東鎮"
+    ],
+    "totalHouseholds": 10,
+    "cases": [
+      {
+        "id": 600,
+        "caseName": "品家建築1期",
+        "town": "羅東鎮",
+        "household": 10,
+        "permitDate": "115/09/21",
+        "location": "新群北路"
       }
     ]
   }

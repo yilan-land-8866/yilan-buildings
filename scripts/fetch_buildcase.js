@@ -4,6 +4,7 @@ const fs = require('fs');
 const path = require('path');
 const XLSX = require('xlsx');
 const nameFixes = require('./name_fixes');
+const supplements = require('./data_supplements');
 
 const rootDir = path.resolve(__dirname, '..');
 const xlsPath = path.join(rootDir, 'g_lvr_buildcase.xls');
@@ -389,9 +390,8 @@ async function syncLatestBuildcases() {
         const permitDateRaw = (row[11] || '').trim();
         const firstRegDateRaw = (row[13] || '').trim();
 
-        let household = null;
-        const hMatch = householdRaw.match(/(\d+)\s*戶/);
-        if (hMatch) household = parseInt(hMatch[1], 10);
+        // 內政部新版清冊「層棟戶數」只有數字（無「戶」字），兩種寫法都要能解析
+        const household = supplements.parseHousehold(householdRaw);
 
         const declareDate = parseRocDate(declareDateRaw);
         const permitDate = parseRocDate(permitDateRaw);
@@ -512,6 +512,29 @@ async function syncLatestBuildcases() {
         console.log(`  + 發現新增建案：[${town}] ${caseName} (編號: ${numberCode || permitNo || '--'})`);
     }
 
+    // 既有建案刷新（第1次登記日期、銷售期間、戶數、備查編號、更名）＋戶數補齊
+    const knownFixesForRefresh = nameFixes.loadFixes();
+    const clsRows = [];
+    for (let i = 1; i < rawMain.length; i++) {
+        const row = rawMain[i];
+        if (!row || !row[1] || row[1] === 'BUILDCASE' || row[1] === '建案名稱') continue;
+        clsRows.push({
+            town: (row[0] || '').trim(), caseName: (row[1] || '').trim(), location: (row[2] || '').trim(),
+            builder: (row[3] || '').trim(), householdRaw: String(row[4] == null ? '' : row[4]).trim(),
+            sellingPeriod: (row[9] || '').trim(), mainLand: (row[10] || '').trim(), permitNo: (row[12] || '').trim(),
+            firstRegDateRaw: (row[13] || '').trim(), numberCode: (row[14] || '').trim()
+        });
+    }
+    const refreshStats = supplements.refreshExisting(projects, clsRows, { parseRocDate, generateSearchAliases, knownFixes: knownFixesForRefresh });
+    const repairedHouseholds = supplements.repairHouseholds(projects);
+    const refreshedTotal = refreshStats.firstRegDate + refreshStats.sellingPeriod + refreshStats.household + refreshStats.numberCode + refreshStats.caseName + repairedHouseholds;
+    if (refreshedTotal) {
+        console.log(`  ↻ 既有建案刷新：第1次登記日期 ${refreshStats.firstRegDate}、銷售期間 ${refreshStats.sellingPeriod}、戶數 ${refreshStats.household + repairedHouseholds}、備查編號 ${refreshStats.numberCode}、更名 ${refreshStats.caseName}`);
+    }
+    if (refreshStats.notInMoi.length) {
+        console.log(`  ℹ️ ${refreshStats.notInMoi.length} 筆建案已不在內政部最新清冊中（保留原資料）：${refreshStats.notInMoi.map(p => p.caseName).join('、')}`);
+    }
+
     // 內政部清冊會把 Big5 以外的字輸出成「?」（例：恒），起造人名稱改查宜蘭縣建築執照開放資料補正
     const knownFixes = nameFixes.loadFixes();
     for (const p of newBadBuilders) {
@@ -528,9 +551,10 @@ async function syncLatestBuildcases() {
         }
     }
     const fixedCount = nameFixes.applyNameFixes(projects, generateSearchAliases);
+    const overriddenCount = supplements.applyOverrides(projects);
     nameFixes.reportBadNames(projects);
 
-    if (newProjectsCount > 0 || fixedCount > 0) {
+    if (newProjectsCount > 0 || fixedCount > 0 || refreshedTotal > 0 || overriddenCount > 0) {
         fs.writeFileSync(dataJsonPath, JSON.stringify(projects, null, 2), 'utf-8');
         console.log(`✓ 備查清冊同步完成：新增 ${newProjectsCount} 筆建案，總建案數：${projects.length} 案`);
     } else {

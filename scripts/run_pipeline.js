@@ -76,6 +76,18 @@ async function main() {
 
     console.log('\n-----------------------------------------------------');
 
+    // Step 3.5: 同步建商名冊（經濟部商工登記）並重算各建商推案量
+    try {
+        const { syncBuilders } = require('./builders_sync');
+        await syncBuilders(JSON.parse(fs.readFileSync(dataJsonPath, 'utf-8')));
+    } catch (e) {
+        console.error('⚠️ 建商名冊同步失敗（不影響其他流程）：', e.message);
+    }
+
+    console.log('\n-----------------------------------------------------');
+
+    try { require('./gap_report').buildGapReport(); } catch (e) { console.error('⚠️ 資料缺漏清單產生失敗：', e.message); }
+
     // Step 4: Generate HTML files
     const { buildHTML } = require('./generate_html');
     buildHTML(labelDate);
