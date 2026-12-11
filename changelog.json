@@ -1,6 +1,176 @@
 {
   "entries": [
     {
+      "release": "2026/12/11",
+      "noNewData": false,
+      "moiNote": "資料內容：登記日期 115年11月21日至 115年11月30日之買賣案件，及訂約日期 115年10月21日至 115年10月31日之租賃案件，及交易日期115年10月21日至 115年10月31日之預售屋案件",
+      "saleRegPeriod": "115/11/21–115/11/30",
+      "presalePeriod": "115/10/21–115/10/31",
+      "totalCases": 600,
+      "addedCases": [],
+      "removedCases": [],
+      "presaleTx": {
+        "total": 33,
+        "caseCount": 20,
+        "tradeDateFrom": "114/10/13",
+        "tradeDateTo": "115/10/31",
+        "byTown": {
+          "宜蘭市": 11,
+          "五結鄉": 4,
+          "冬山鄉": 5,
+          "頭城鎮": 2,
+          "三星鄉": 2,
+          "員山鄉": 3,
+          "礁溪鄉": 4,
+          "羅東鎮": 1,
+          "蘇澳鎮": 1
+        },
+        "byCase": [
+          {
+            "caseName": "京采天下",
+            "town": "宜蘭市",
+            "count": 5,
+            "minPricePerPing": 29.5,
+            "maxPricePerPing": 32.7
+          },
+          {
+            "caseName": "敘白勻川",
+            "town": "五結鄉",
+            "count": 3,
+            "minPricePerPing": 28.3,
+            "maxPricePerPing": 28.9
+          },
+          {
+            "caseName": "掬月6",
+            "town": "冬山鄉",
+            "count": 3,
+            "minPricePerPing": 25.4,
+            "maxPricePerPing": 31.1
+          },
+          {
+            "caseName": "青庭La Vie",
+            "town": "宜蘭市",
+            "count": 3,
+            "minPricePerPing": 31.7,
+            "maxPricePerPing": 32.9
+          },
+          {
+            "caseName": "幸福苑",
+            "town": "冬山鄉",
+            "count": 2,
+            "minPricePerPing": 29.3,
+            "maxPricePerPing": 29.3
+          },
+          {
+            "caseName": "皇程首賦",
+            "town": "宜蘭市",
+            "count": 2,
+            "minPricePerPing": 42.4,
+            "maxPricePerPing": 53.9
+          },
+          {
+            "caseName": "園周綠第11期",
+            "town": "頭城鎮",
+            "count": 2,
+            "minPricePerPing": 31,
+            "maxPricePerPing": 34.6
+          },
+          {
+            "caseName": "丰野．哲隱五期",
+            "town": "三星鄉",
+            "count": 1,
+            "minPricePerPing": 24.8,
+            "maxPricePerPing": 24.8
+          },
+          {
+            "caseName": "謙藏3",
+            "town": "三星鄉",
+            "count": 1,
+            "minPricePerPing": 24.9,
+            "maxPricePerPing": 24.9
+          },
+          {
+            "caseName": "怡華艾菲爾",
+            "town": "五結鄉",
+            "count": 1,
+            "minPricePerPing": 42.8,
+            "maxPricePerPing": 42.8
+          },
+          {
+            "caseName": "協通光韻",
+            "town": "宜蘭市",
+            "count": 1,
+            "minPricePerPing": 27.2,
+            "maxPricePerPing": 27.2
+          },
+          {
+            "caseName": "文風翠庭第21期",
+            "town": "員山鄉",
+            "count": 1,
+            "minPricePerPing": 26.7,
+            "maxPricePerPing": 26.7
+          },
+          {
+            "caseName": "鳳凰愛買20期",
+            "town": "員山鄉",
+            "count": 1,
+            "minPricePerPing": 24.3,
+            "maxPricePerPing": 24.3
+          },
+          {
+            "caseName": "頤和知序",
+            "town": "員山鄉",
+            "count": 1,
+            "minPricePerPing": 29.9,
+            "maxPricePerPing": 29.9
+          },
+          {
+            "caseName": "早稻田",
+            "town": "礁溪鄉",
+            "count": 1,
+            "minPricePerPing": 25.7,
+            "maxPricePerPing": 25.7
+          },
+          {
+            "caseName": "鳳凰愛買11-1期",
+            "town": "礁溪鄉",
+            "count": 1,
+            "minPricePerPing": 29.9,
+            "maxPricePerPing": 29.9
+          },
+          {
+            "caseName": "富登新20",
+            "town": "礁溪鄉",
+            "count": 1,
+            "minPricePerPing": 24.5,
+            "maxPricePerPing": 24.5
+          },
+          {
+            "caseName": "青井澤16",
+            "town": "礁溪鄉",
+            "count": 1,
+            "minPricePerPing": 28.9,
+            "maxPricePerPing": 28.9
+          },
+          {
+            "caseName": "美澍家10",
+            "town": "羅東鎮",
+            "count": 1,
+            "minPricePerPing": 35.1,
+            "maxPricePerPing": 35.1
+          },
+          {
+            "caseName": "卓閱",
+            "town": "蘇澳鎮",
+            "count": 1,
+            "minPricePerPing": 23.6,
+            "maxPricePerPing": 23.6
+          }
+        ]
+      },
+      "generatedAt": "2026-12-11T18:29:17.107Z"
+    },
+    {
       "release": "2026/12/01",
       "noNewData": false,
       "moiNote": "資料內容：登記日期 115年11月11日至 115年11月20日之買賣案件，及訂約日期 115年10月11日至 115年10月20日之租賃案件，及交易日期115年10月11日至 115年10月20日之預售屋案件",
@@ -1702,5 +1872,5 @@
       "remark": "由網站歷史版本比對（9/21 版 → 10/1 版）得出；成交交易日期跨 115/05/11–08/19，含當期新資料及補登／重新勾稽的成交。內政部當期公告期間未保存於歷史紀錄。"
     }
   ],
-  "updatedAt": "2026-12-01T14:23:38.593Z"
+  "updatedAt": "2026-12-11T18:29:17.107Z"
 }
