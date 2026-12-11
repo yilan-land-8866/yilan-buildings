@@ -1265,6 +1265,47 @@
                 </div>
             </div>
 
+            <!-- SECTION 1b: 十大解約建案排行榜 (與熱銷榜共用 getRankingCutoffDate()，依解約日期計) -->
+            <div id="cancelRankSection" class="bg-[#FFFFFF] p-5 sm:p-6 rounded-2xl sm:rounded-3xl border border-[#DCD4C5] shadow-xs">
+                <div class="flex items-center justify-between mb-4 flex-wrap gap-2">
+                    <div>
+                        <h3 class="text-base sm:text-lg font-serif-tc font-black text-[#1C1B18] tracking-wide flex items-center gap-2">
+                            <span class="text-xl">↩️</span>
+                            <span>十大解約建案排行榜</span>
+                        </h3>
+                        <p class="text-xs text-[#6E675B] mt-0.5 font-medium">
+                            與熱銷榜同一時段（同一套程式計算起點，回推近 6 個月），依內政部實登註記之「解約日期」計算各建案解約戶數（含全部解約與部分解約），作為熱銷去化的對照數據
+                        </p>
+                    </div>
+                    <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-mono font-bold bg-[#FBEDEC] text-[#9B3B2F] border border-[#EBC7C2]">
+                        <span class="w-1.5 h-1.5 rounded-full bg-[#9B3B2F] animate-pulse"></span>
+                        <span id="cancelRankBadgeText">近 6 個月解約 Top 10</span>
+                    </span>
+                </div>
+
+                <div class="overflow-x-auto rounded-xl border border-[#EBE5DA]">
+                    <table class="w-full text-left text-xs sm:text-sm text-[#24211D]">
+                        <thead class="bg-[#F2ECE1] text-[#38342D] font-serif-tc font-bold border-b border-[#DCD4C5]">
+                            <tr>
+                                <th class="py-3 px-3 text-center whitespace-nowrap">排名</th>
+                                <th class="py-3 px-3 whitespace-nowrap">鄉鎮</th>
+                                <th class="py-3 px-3.5 whitespace-nowrap">建案名稱</th>
+                                <th class="py-3 px-3 whitespace-nowrap">起造建商</th>
+                                <th class="py-3 px-3 text-center whitespace-nowrap">最近解約日</th>
+                                <th class="py-3 px-3 text-center font-bold text-[#9B3B2F] whitespace-nowrap">近6個月解約</th>
+                                <th class="py-3 px-3 text-center whitespace-nowrap">累計解約／已售</th>
+                                <th class="py-3 px-3 text-center whitespace-nowrap">累計銷售進度</th>
+                                <th class="py-3 px-3 text-center whitespace-nowrap">詳情</th>
+                            </tr>
+                        </thead>
+                        <tbody id="updateTopCancelProjectsTableBody" class="divide-y divide-[#EBE5DA]">
+                            <!-- Populated dynamically by JavaScript -->
+                        </tbody>
+                    </table>
+                </div>
+                <p id="cancelRankNote" class="text-[11px] text-[#6E675B] mt-2.5 leading-relaxed"></p>
+            </div>
+
             <!-- SECTION 2: 成交單價前十名建案 (以單價中位數排名) -->
             <div class="bg-[#FFFFFF] p-5 sm:p-6 rounded-2xl sm:rounded-3xl border border-[#DCD4C5] shadow-xs">
                 <div class="flex items-center justify-between mb-4 flex-wrap gap-2">
@@ -222439,6 +222480,7 @@
         function renderWeeklyUpdateView() {
             // 1. Render Section 1: Top 10 Hot Selling Projects
             renderTopHotSellingProjects('updateTopHotProjectsTableBody');
+            renderTopCancelProjects('updateTopCancelProjectsTableBody');
             renderTopPriceProjects('updateTopPriceProjectsTableBody');
 
             // 2. Render Section 3: Recent 5 Pre-sale Buildcases (最新備查建案登錄 依序五名 表格版)
@@ -222719,6 +222761,126 @@
             });
         }
 
+        // ==========================================
+        // 十大解約建案排行榜：與熱銷榜相同時段（更新日回推 6 個月），依解約日期計算
+        // ==========================================
+        // 熱銷榜與解約榜共用的統計起點＝基準日回推 6 個月。
+        // 基準日沿用熱銷榜原本的寫法：先找頁首 <span> 內的「更新：YYYY/MM/DD」，找不到就用瀏覽當天。
+        // 目前更新日期顯示在按鈕而非 span 內，所以實際上是「瀏覽當天回推 6 個月」（與熱銷榜既有結果相同）。
+        function getRankingCutoffDate() {
+            let base = new Date();
+            const badge = Array.from(document.querySelectorAll('header span')).find(el => el.textContent.includes('更新：'));
+            if (badge) {
+                const m = badge.textContent.match(/(\d{4})[\/\-](\d{1,2})[\/\-](\d{1,2})/);
+                if (m) base = new Date(parseInt(m[1]), parseInt(m[2]) - 1, parseInt(m[3]));
+            }
+            return new Date(base.getFullYear(), base.getMonth() - 6, base.getDate());
+        }
+
+        function computeCancelRanking() {
+            const cutoff = getRankingCutoffDate();
+            const pad = n => (n < 10 ? '0' : '') + n;
+            const cutStr = cutoff.getFullYear() + '-' + pad(cutoff.getMonth() + 1) + '-' + pad(cutoff.getDate());
+            const list = [];
+            allProjects.forEach(p => {
+                const cs = p.cancelStats;
+                if (!cs || !Array.isArray(cs.list) || cs.list.length === 0) return;
+                const recent = cs.list.filter(c => c.cancelDate && c.cancelDate >= cutStr);
+                if (recent.length === 0) return;
+                const full = recent.filter(c => c.kind === '全部').length;
+                const latest = recent.map(c => c.cancelDate).sort().pop();
+                const sold = (p.salesStats && p.salesStats.soldUnits) || 0;
+                list.push({
+                    project: p,
+                    recentCount: recent.length,
+                    recentFull: full,
+                    recentPartial: recent.length - full,
+                    latestCancel: latest,
+                    totalCancel: cs.total || cs.list.length,
+                    soldUnits: sold,
+                    cancelRatio: sold > 0 ? Math.round((cs.total || cs.list.length) / sold * 1000) / 10 : null
+                });
+            });
+            // 排名：近6個月解約戶數 → 全部解約較多者 → 最近解約日較新者 → 累計解約較多者 → 建案名稱
+            list.sort((a, b) => (b.recentCount - a.recentCount) || (b.recentFull - a.recentFull) ||
+                b.latestCancel.localeCompare(a.latestCancel) || (b.totalCancel - a.totalCancel) ||
+                String(a.project.caseName || '').localeCompare(String(b.project.caseName || ''), 'zh-Hant'));
+            return { cutoff: cutoff, cutStr: cutStr, list: list };
+        }
+
+        function adToRocStr(ad) {
+            const m = String(ad || '').match(/^(\d{4})-(\d{2})-(\d{2})/);
+            return m ? ((parseInt(m[1]) - 1911) + '/' + m[2] + '/' + m[3]) : (ad || '--');
+        }
+
+        function renderTopCancelProjects(targetTableId) {
+            const tbody = document.getElementById(targetTableId || 'updateTopCancelProjectsTableBody');
+            if (!tbody) return;
+            tbody.innerHTML = '';
+            const res = computeCancelRanking();
+            const top10 = res.list.slice(0, 10);
+            const note = document.getElementById('cancelRankNote');
+            const cutRoc = adToRocStr(res.cutStr);
+
+            if (top10.length === 0) {
+                tbody.innerHTML = '<tr><td colspan="9" class="py-6 text-center text-xs text-[#6E675B]">' + cutRoc + ' 以來無解約註記紀錄</td></tr>';
+            }
+
+            top10.forEach((item, idx) => {
+                const p = item.project;
+                const s = p.salesStats || {};
+                const bInfo = buildersMap[p.builder] || {};
+                const townColor = townColors[p.town] || 'bg-[#FFFFFF] text-[#38342D] border-[#DCD4C5]';
+
+                let rankBadge = '<span class="w-6 h-6 rounded-full inline-flex items-center justify-center font-bold text-xs bg-[#FAF8F5] text-[#5C564C] border border-[#D5C7B5]">' + (idx + 1) + '</span>';
+                if (idx === 0) rankBadge = '<span class="w-6 h-6 rounded-full inline-flex items-center justify-center font-bold text-xs bg-[#E5C392] text-[#4A2F1C] shadow-xs">🥇</span>';
+                else if (idx === 1) rankBadge = '<span class="w-6 h-6 rounded-full inline-flex items-center justify-center font-bold text-xs bg-[#D8D2C4] text-[#2C2924] shadow-xs">🥈</span>';
+                else if (idx === 2) rankBadge = '<span class="w-6 h-6 rounded-full inline-flex items-center justify-center font-bold text-xs bg-[#E8C5A8] text-[#592D14] shadow-xs">🥉</span>';
+
+                const rep = (bInfo.representative || bInfo.rep) ? ('<span class="text-[10.5px] font-serif-tc font-bold text-[#7A5338] bg-[#F7EFE8] px-1.5 py-0.2 rounded border border-[#DECDBE] ml-1">' + escapeHtml(bInfo.representative || bInfo.rep) + '</span>') : '';
+                const hh = p.household || s.totalHouseholds || '--';
+                const salesRateText = s.isSoldOut ? '完銷 100%' : ((s.salesRate != null ? s.salesRate : '--') + '%');
+                const salesRateClass = s.isSoldOut ? 'text-[#2C4A24]' : 'text-[#4A5D44]';
+                const splitText = '全部 ' + item.recentFull + '・部分 ' + item.recentPartial;
+                const ratioText = item.cancelRatio != null ? ('占已售 ' + item.cancelRatio + '%') : '尚無已售';
+
+                const tr = document.createElement('tr');
+                tr.className = 'hover:bg-[#F7F3EB] transition-colors cursor-pointer group';
+                tr.onclick = () => openDetailModal(p.id);
+                tr.innerHTML =
+                    '<td class="py-3 px-3 text-center whitespace-nowrap font-mono">' + rankBadge + '</td>' +
+                    '<td class="py-3 px-3 whitespace-nowrap"><span class="badge border ' + townColor + ' text-xs px-2 py-0.2 font-serif-tc font-bold">' + escapeHtml(p.town || '宜蘭縣') + '</span></td>' +
+                    '<td class="py-3 px-3.5 font-serif-tc font-black text-xs sm:text-sm text-[#1C1B18] group-hover:text-[#7A5338] whitespace-nowrap transition-colors">' + escapeHtml(p.caseName || '未命名') + '</td>' +
+                    '<td class="py-3 px-3 text-[#38342D] font-medium whitespace-nowrap text-xs"><span>' + escapeHtml(p.builder || '--') + '</span>' + rep + '</td>' +
+                    '<td class="py-3 px-3 text-center whitespace-nowrap font-mono text-xs text-[#38342D]">' + escapeHtml(adToRocStr(item.latestCancel)) + '</td>' +
+                    '<td class="py-3 px-3 text-center whitespace-nowrap">' +
+                        '<span class="font-mono font-black text-xs sm:text-sm text-[#9B3B2F] bg-[#FBEDEC] px-2.5 py-1 rounded-full border border-[#EBC7C2]">' + item.recentCount + ' 戶</span>' +
+                        '<div class="text-[10.5px] text-[#6E675B] mt-1">' + splitText + '</div>' +
+                    '</td>' +
+                    '<td class="py-3 px-3 text-center whitespace-nowrap">' +
+                        '<div class="font-mono text-xs font-semibold text-[#1C1B18]">' + item.totalCancel + ' / ' + item.soldUnits + ' 戶</div>' +
+                        '<div class="text-[10.5px] font-bold text-[#9B3B2F]">' + ratioText + '</div>' +
+                    '</td>' +
+                    '<td class="py-3 px-3 text-center whitespace-nowrap">' +
+                        '<div class="font-mono text-xs font-semibold text-[#1C1B18]">' + (s.soldUnits || 0) + ' / ' + hh + ' 戶</div>' +
+                        '<div class="text-[10.5px] font-bold ' + salesRateClass + '">' + salesRateText + '</div>' +
+                    '</td>' +
+                    '<td class="py-3 px-3 text-center whitespace-nowrap">' +
+                        '<button onclick="openDetailModal(' + p.id + '); event.stopPropagation();" class="text-xs font-semibold text-[#7A5338] hover:text-[#4A2F1C] bg-[#F7EFE8] hover:bg-[#EAE0D4] px-2.5 py-1 rounded-lg transition border border-[#DECDBE]">詳情 ➔</button>' +
+                    '</td>';
+                tbody.appendChild(tr);
+            });
+
+            const badgeText = document.getElementById('cancelRankBadgeText');
+            if (badgeText) badgeText.textContent = top10.length >= 10 ? '近 6 個月解約 Top 10' : ('近 6 個月解約 ' + top10.length + ' 案');
+            if (note) {
+                let t = '統計區間：' + cutRoc + ' 起（依解約日期）。「累計解約／已售」為全案歷來解約戶數對照目前實登已售戶數。';
+                if (top10.length < 10) t += ' 目前區間內僅 ' + res.list.length + ' 個建案有解約註記，故列出全部 ' + res.list.length + ' 案（不足十名）。';
+                t += ' 解約註記由內政部於實登資料事後補登，近期解約可能尚未出現，會隨每期更新自動重算。';
+                note.textContent = t;
+            }
+        }
+
         function renderTopHotSellingProjects(targetTableId) {
             if (!targetTableId) targetTableId = 'updateTopHotProjectsTableBody';
             const tbody = document.getElementById(targetTableId);
@@ -222735,18 +222897,8 @@
                 return new Date(yr, m, d);
             }
 
-            // 取得系統更新基準日（以頁面頂部更新日期為準）
-            let baseUpdateDate = new Date();
-            const headerBadge = Array.from(document.querySelectorAll('header span')).find(el => el.textContent.includes('更新：'));
-            if (headerBadge) {
-                const m = headerBadge.textContent.match(/(d{4})[/-](d{1,2})[/-](d{1,2})/);
-                if (m) {
-                    baseUpdateDate = new Date(parseInt(m[1]), parseInt(m[2]) - 1, parseInt(m[3]));
-                }
-            }
-
-            // 近 6 個月統計截止點（以更新日回推 6 個月）
-            const cutoffDate = new Date(baseUpdateDate.getFullYear(), baseUpdateDate.getMonth() - 6, baseUpdateDate.getDate());
+            // 統計截止點：與十大解約榜共用 getRankingCutoffDate()，確保兩榜時段完全一致
+            const cutoffDate = getRankingCutoffDate();
 
             const candidates = [];
 
@@ -223554,13 +223706,7 @@
                         if (parts.length < 3) return null;
                         return new Date(parseInt(parts[0]) + 1911, parseInt(parts[1]) - 1, parseInt(parts[2]));
                     }
-                    let baseUpdateDate = new Date();
-                    const headerBadge = Array.from(document.querySelectorAll('header span')).find(el => el.textContent.includes('更新：'));
-                    if (headerBadge) {
-                        const m = headerBadge.textContent.match(/(d{4})[/-](d{1,2})[/-](d{1,2})/);
-                        if (m) baseUpdateDate = new Date(parseInt(m[1]), parseInt(m[2]) - 1, parseInt(m[3]));
-                    }
-                    const cutoffDate = new Date(baseUpdateDate.getFullYear(), baseUpdateDate.getMonth() - 6, baseUpdateDate.getDate());
+                    const cutoffDate = getRankingCutoffDate();
 
                     const hotCandidates = [];
                     allProjects.forEach(p => {
@@ -223603,6 +223749,23 @@
                         '基地購地地價(萬/坪)': item.avgLandPrice
                     }));
                     XLSX.utils.book_append_sheet(wb, XLSX.utils.json_to_sheet(topHotRows), '十大熱銷建案榜');
+                    try {
+                        const cr = computeCancelRanking();
+                        const topCancelRows = cr.list.slice(0, 10).map((item, idx) => ({
+                            '排名': idx + 1,
+                            '鄉鎮市': item.project.town,
+                            '建案名稱': item.project.caseName,
+                            '起造建商': item.project.builder,
+                            '最近解約日': adToRocStr(item.latestCancel),
+                            '近6個月解約戶數(本榜排名依據，依解約日期)': item.recentCount,
+                            '其中全部解約': item.recentFull,
+                            '其中部分解約': item.recentPartial,
+                            '全案累計解約(戶)': item.totalCancel,
+                            '全案累計已售(戶)': item.soldUnits,
+                            '累計解約占已售(%)': item.cancelRatio != null ? item.cancelRatio + '%' : '--'
+                        }));
+                        if (topCancelRows.length) XLSX.utils.book_append_sheet(wb, XLSX.utils.json_to_sheet(topCancelRows), '十大解約建案榜');
+                    } catch (e) { console.warn('cancel ranking export skipped', e); }
 
                     const priceCandidates = allProjects.filter(p => p.salesStats && (p.salesStats.medianPricePerPing > 0 || p.salesStats.avgPricePerPing > 0));
                     priceCandidates.sort((a, b) => {
