@@ -1224,7 +1224,7 @@
             <!-- VIEW 4: RANKING & UPDATE VIEW (排行榜) -->
         <div id="updateView" class="hidden space-y-6">
 
-            <!-- SECTION 1: 十大熱銷建案排行榜 (近6個月更新日回推) -->
+            <!-- SECTION 1: 十大熱銷建案排行榜 (本站更新日回推 6 個月，getRankingCutoffDate) -->
             <div class="bg-[#FFFFFF] p-5 sm:p-6 rounded-2xl sm:rounded-3xl border border-[#DCD4C5] shadow-xs">
                 <div class="flex items-center justify-between mb-4 flex-wrap gap-2">
                     <div>
@@ -1233,7 +1233,7 @@
                             <span>十大熱銷建案排行榜</span>
                         </h3>
                         <p class="text-xs text-[#6E675B] mt-0.5 font-medium">
-                            統計以系統更新日回推近 6 個月內實價登錄去化量最多之十大代表建案，實時呈現宜蘭房市最熱銷主力
+                            統計期間：<b class="font-mono">115/06/01</b> 起至本期資料（以本站更新日 115/12/01 回推 6 個月），取期間內實價登錄去化量（不含車位）最多之十大建案
                         </p>
                     </div>
                     <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-mono font-bold bg-[#EEF4EC] text-[#2C4A24] border border-[#C5D9C0]">
@@ -1274,7 +1274,7 @@
                             <span>十大解約建案排行榜</span>
                         </h3>
                         <p class="text-xs text-[#6E675B] mt-0.5 font-medium">
-                            與熱銷榜同一時段（同一套程式計算起點，回推近 6 個月），依內政部實登註記之「解約日期」計算各建案解約戶數（含全部解約與部分解約），作為熱銷去化的對照數據
+                            統計期間：<b class="font-mono">115/06/01</b> 起至本期資料（與熱銷榜相同，以本站更新日 115/12/01 回推 6 個月），依內政部實登註記之「解約日期」計算各建案解約戶數（含全部解約與部分解約），作為熱銷去化的對照數據
                         </p>
                     </div>
                     <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-mono font-bold bg-[#FBEDEC] text-[#9B3B2F] border border-[#EBC7C2]">
@@ -222762,18 +222762,14 @@
         }
 
         // ==========================================
-        // 十大解約建案排行榜：與熱銷榜相同時段（更新日回推 6 個月），依解約日期計算
+        // 十大解約建案排行榜：與熱銷榜相同時段（本站更新日回推 6 個月），依解約日期計算
         // ==========================================
-        // 熱銷榜與解約榜共用的統計起點＝基準日回推 6 個月。
-        // 基準日沿用熱銷榜原本的寫法：先找頁首 <span> 內的「更新：YYYY/MM/DD」，找不到就用瀏覽當天。
-        // 目前更新日期顯示在按鈕而非 span 內，所以實際上是「瀏覽當天回推 6 個月」（與熱銷榜既有結果相同）。
+        // 熱銷榜與解約榜共用的統計起點＝本站更新日回推 6 個月。
+        // 更新日在產生頁面時直接寫入（SITE_UPDATE_DATE），每期排程更新會自動換成新的日期，不讀畫面文字、也不用瀏覽當天。
+        const SITE_UPDATE_DATE = '2026/12/01';
         function getRankingCutoffDate() {
-            let base = new Date();
-            const badge = Array.from(document.querySelectorAll('header span')).find(el => el.textContent.includes('更新：'));
-            if (badge) {
-                const m = badge.textContent.match(/(\d{4})[\/\-](\d{1,2})[\/\-](\d{1,2})/);
-                if (m) base = new Date(parseInt(m[1]), parseInt(m[2]) - 1, parseInt(m[3]));
-            }
+            const parts = String(SITE_UPDATE_DATE).split('/').map(n => parseInt(n, 10));
+            let base = (parts.length === 3 && parts.every(n => !isNaN(n))) ? new Date(parts[0], parts[1] - 1, parts[2]) : new Date();
             return new Date(base.getFullYear(), base.getMonth() - 6, base.getDate());
         }
 
@@ -222874,7 +222870,7 @@
             const badgeText = document.getElementById('cancelRankBadgeText');
             if (badgeText) badgeText.textContent = top10.length >= 10 ? '近 6 個月解約 Top 10' : ('近 6 個月解約 ' + top10.length + ' 案');
             if (note) {
-                let t = '統計區間：' + cutRoc + ' 起（依解約日期）。「累計解約／已售」為全案歷來解約戶數對照目前實登已售戶數。';
+                let t = '統計區間：' + cutRoc + ' 起（以本站更新日 ' + adToRocStr(SITE_UPDATE_DATE.replace(/\//g, '-')) + ' 回推 6 個月，依解約日期）。「累計解約／已售」為全案歷來解約戶數對照目前實登已售戶數。';
                 if (top10.length < 10) t += ' 目前區間內僅 ' + res.list.length + ' 個建案有解約註記，故列出全部 ' + res.list.length + ' 案（不足十名）。';
                 t += ' 解約註記由內政部於實登資料事後補登，近期解約可能尚未出現，會隨每期更新自動重算。';
                 note.textContent = t;
