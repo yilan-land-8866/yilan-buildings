@@ -1,6 +1,148 @@
 {
   "entries": [
     {
+      "release": "2026/12/21",
+      "noNewData": false,
+      "moiNote": "資料內容：登記日期 115年12月1日至 115年12月10日之買賣案件，及訂約日期 115年11月1日至 115年11月10日之租賃案件，及交易日期115年11月1日至 115年11月10日之預售屋案件",
+      "saleRegPeriod": "115/12/1–115/12/10",
+      "presalePeriod": "115/11/1–115/11/10",
+      "totalCases": 600,
+      "addedCases": [],
+      "removedCases": [],
+      "presaleTx": {
+        "total": 31,
+        "caseCount": 16,
+        "tradeDateFrom": "115/11/01",
+        "tradeDateTo": "115/11/10",
+        "byTown": {
+          "宜蘭市": 14,
+          "五結鄉": 5,
+          "壯圍鄉": 2,
+          "員山鄉": 2,
+          "三星鄉": 1,
+          "冬山鄉": 2,
+          "頭城鎮": 2,
+          "礁溪鄉": 2,
+          "蘇澳鎮": 1
+        },
+        "byCase": [
+          {
+            "caseName": "天御",
+            "town": "宜蘭市",
+            "count": 13,
+            "minPricePerPing": 39.4,
+            "maxPricePerPing": 41.2
+          },
+          {
+            "caseName": "筑丰",
+            "town": "五結鄉",
+            "count": 2,
+            "minPricePerPing": 29.3,
+            "maxPricePerPing": 29.9
+          },
+          {
+            "caseName": "村聲",
+            "town": "壯圍鄉",
+            "count": 2,
+            "minPricePerPing": 30.1,
+            "maxPricePerPing": 30.3
+          },
+          {
+            "caseName": "頤和知序",
+            "town": "員山鄉",
+            "count": 2,
+            "minPricePerPing": 28.8,
+            "maxPricePerPing": 28.8
+          },
+          {
+            "caseName": "美澍家NO.7",
+            "town": "三星鄉",
+            "count": 1,
+            "minPricePerPing": 24.6,
+            "maxPricePerPing": 24.6
+          },
+          {
+            "caseName": "Dua+",
+            "town": "五結鄉",
+            "count": 1,
+            "minPricePerPing": 31.8,
+            "maxPricePerPing": 31.8
+          },
+          {
+            "caseName": "親合邑",
+            "town": "五結鄉",
+            "count": 1,
+            "minPricePerPing": 27.2,
+            "maxPricePerPing": 27.2
+          },
+          {
+            "caseName": "敘白勻川",
+            "town": "五結鄉",
+            "count": 1,
+            "minPricePerPing": 27.8,
+            "maxPricePerPing": 27.8
+          },
+          {
+            "caseName": "博愛日日春",
+            "town": "冬山鄉",
+            "count": 1,
+            "minPricePerPing": 24.1,
+            "maxPricePerPing": 24.1
+          },
+          {
+            "caseName": "鳳凰愛買26期",
+            "town": "冬山鄉",
+            "count": 1,
+            "minPricePerPing": 23.6,
+            "maxPricePerPing": 23.6
+          },
+          {
+            "caseName": "上喬雙褔城",
+            "town": "宜蘭市",
+            "count": 1,
+            "minPricePerPing": 31.4,
+            "maxPricePerPing": 31.4
+          },
+          {
+            "caseName": "山海序",
+            "town": "頭城鎮",
+            "count": 1,
+            "minPricePerPing": 39.6,
+            "maxPricePerPing": 39.6
+          },
+          {
+            "caseName": "享享生活",
+            "town": "頭城鎮",
+            "count": 1,
+            "minPricePerPing": 25.2,
+            "maxPricePerPing": 25.2
+          },
+          {
+            "caseName": "踏踏鹿",
+            "town": "礁溪鄉",
+            "count": 1,
+            "minPricePerPing": 30.2,
+            "maxPricePerPing": 30.2
+          },
+          {
+            "caseName": "鳳凰愛買27期",
+            "town": "礁溪鄉",
+            "count": 1,
+            "minPricePerPing": 27.8,
+            "maxPricePerPing": 27.8
+          },
+          {
+            "caseName": "富登新18",
+            "town": "蘇澳鎮",
+            "count": 1,
+            "minPricePerPing": 19.5,
+            "maxPricePerPing": 19.5
+          }
+        ]
+      },
+      "generatedAt": "2026-12-21T09:22:09.732Z"
+    },
+    {
       "release": "2026/12/11",
       "noNewData": false,
       "moiNote": "資料內容：登記日期 115年11月21日至 115年11月30日之買賣案件，及訂約日期 115年10月21日至 115年10月31日之租賃案件，及交易日期115年10月21日至 115年10月31日之預售屋案件",
@@ -1872,5 +2014,5 @@
       "remark": "由網站歷史版本比對（9/21 版 → 10/1 版）得出；成交交易日期跨 115/05/11–08/19，含當期新資料及補登／重新勾稽的成交。內政部當期公告期間未保存於歷史紀錄。"
     }
   ],
-  "updatedAt": "2026-12-11T18:29:17.107Z"
+  "updatedAt": "2026-12-21T09:22:09.732Z"
 }
