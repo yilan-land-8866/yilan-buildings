@@ -12,7 +12,11 @@ const indexPath = path.join(rootDir, 'index.html');
 // 🎄 聖誕節主題開關：true＝開啟（紅綠金配色、飄雪、標題裝飾、聖誕快樂）
 //    節日過後改成 false 再重新產生頁面即可完全關閉（不會留下任何聖誕元素）
 // ============================================================
-const CHRISTMAS_THEME = true;
+// 季節主題總開關：'none'＝原樣、'christmas'＝聖誕、'cny'＝中國風新年
+//    要換主題或關閉，只改這一行再重新產生頁面即可（排程更新也會沿用這個設定）
+const SEASONAL_THEME = 'cny'; // 'none' | 'christmas' | 'cny'
+const CHRISTMAS_THEME = SEASONAL_THEME === 'christmas';
+const CNY_THEME = SEASONAL_THEME === 'cny';
 
 const XMAS_CSS = `
     <style id="xmasThemeCss">
@@ -263,6 +267,260 @@ const XMAS_CSS2 = `
         }
         @media print { .xg-sky, .xg-peek, .xg-footer-scene, .xg-header-tree { display: none !important; } }
     </style>`;
+
+// ============================================================
+// 🏮 中國風新年主題（inline SVG + CSS，不外連圖片；受上方 SEASONAL_THEME 控制）
+// ============================================================
+const CNY_CSS = `
+    <style id="cnyThemeCss">
+        body.cny {
+            --c-red: #B91C1C;
+            --c-red-dark: #991B1B;
+            --c-red-deep: #7F1D1D;
+            --c-gold: #C8922A;
+            --c-gold-light: #E8C36A;
+            --wabi-bg: #FDFAF3;
+            background-color: #FDFAF3;
+            background-image:
+                radial-gradient(circle at 10% 12%, rgba(185, 28, 28, 0.045) 0, transparent 38%),
+                radial-gradient(circle at 90% 6%, rgba(200, 146, 42, 0.07) 0, transparent 36%),
+                radial-gradient(circle at 75% 92%, rgba(185, 28, 28, 0.035) 0, transparent 40%);
+            background-attachment: fixed;
+            color: #1F1B16;
+        }
+        /* 頁首：上方金紅描邊＋下方回紋金邊紅底 */
+        body.cny > header { border-top: 4px solid var(--c-red-dark); box-shadow: inset 0 6px 0 -4px var(--c-gold), 0 1px 2px rgba(0,0,0,.04); position: sticky; }
+        body.cny > header::after {
+            content: ""; position: absolute; left: 0; right: 0; bottom: -9px; height: 9px; pointer-events: none; z-index: 1;
+            background-color: var(--c-red-dark);
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='9' viewBox='0 0 18 9'%3E%3Cpath d='M2 7.5V1.5h14v4.5H6V4h6' fill='none' stroke='%23E8C36A' stroke-width='1.1'/%3E%3C/svg%3E");
+            background-repeat: repeat-x; background-size: 18px 9px;
+            border-bottom: 1.5px solid var(--c-gold);
+        }
+        body.cny h1 { color: var(--c-red-dark) !important; }
+        /* 深色主按鈕／分頁／彈窗標頭 → 朱紅 */
+        body.cny [class~="bg-[#1C1B18]"] { background-color: var(--c-red-dark) !important; }
+        body.cny [class~="hover:bg-[#38342D]"]:hover { background-color: var(--c-red-deep) !important; }
+        body.cny [class~="text-[#E5C392]"] { color: #F6D98A !important; }
+        body.cny #detailModal [class~="bg-[#1C1B18]"] { background: linear-gradient(120deg, var(--c-red-deep), var(--c-red)) !important; border-bottom: 3px solid var(--c-gold); }
+        body.cny #detailModal > div { border-color: var(--c-gold) !important; }
+        /* 重點字：咖啡 → 朱紅；綠 → 古金褐，保持可讀 */
+        body.cny [class~="text-[#7A5338]"] { color: var(--c-red) !important; }
+        body.cny [class~="text-[#4A2F1C]"] { color: var(--c-red-dark) !important; }
+        body.cny [class~="text-[#4A5D44]"], body.cny [class~="text-[#2C4A24]"], body.cny [class~="text-[#3E523A]"] { color: #8A5A12 !important; }
+        body.cny [class~="text-[#8C6D2B]"] { color: #A8741A !important; }
+        body.cny [class~="bg-[#4A5D44]"] { background-color: var(--c-red) !important; }
+        body.cny [class~="bg-[#7A5338]"] { background-color: var(--c-red) !important; }
+        body.cny [class~="bg-[#F7EFE8]"] { background-color: #FBEAEA !important; }
+        body.cny [class~="border-[#DECDBE]"] { border-color: #EBC9A6 !important; }
+        body.cny [class~="bg-[#F2ECE1]"] { background-color: #F8EFDD !important; }
+        body.cny [class~="bg-[#EEF4EC]"] { background-color: #FDF3DC !important; }
+        body.cny [class~="border-[#C5D9C0]"] { border-color: #E6C98A !important; }
+        /* 排序鈕、鄉鎮鈕、表頭排序中 */
+        body.cny .sort-toggle-btn.active, body.cny .town-btn.active { background-color: var(--c-red) !important; border-color: var(--c-gold) !important; box-shadow: 0 3px 10px rgba(185, 28, 28, 0.25) !important; }
+        body.cny .sort-toggle-btn.active .sort-arrow, body.cny .sort-toggle-btn.active .sort-icon { color: #FFE9A8 !important; }
+        body.cny .sortable-th.active-sort { background-color: #F6E3BC !important; }
+
+        /* 標題旁：梅花＋恭賀新喜徽章 */
+        .cny-title-wrap { position: relative; display: inline-flex; align-items: center; min-width: 0; }
+        .cny-plum-title { width: 1.05em; height: 1.05em; margin-right: 0.3em; flex-shrink: 0; pointer-events: none; filter: drop-shadow(0 1px 1px rgba(127,29,29,.15)); }
+        .cny-greet { display: inline-flex; align-items: center; gap: 0.3rem; padding: 0.05rem 0.6rem 0.05rem 0.45rem; border-radius: 9999px; font-size: 0.74rem; font-weight: 700; color: #FFEFC2;
+            background: linear-gradient(90deg, var(--c-red-deep), var(--c-red)); border: 1px solid var(--c-gold-light); white-space: nowrap; letter-spacing: 0.12em; box-shadow: 0 1px 3px rgba(127,29,29,.25); }
+        .cny-greet svg { width: 0.85rem; height: 1.1rem; }
+
+        /* 頁首下方垂掛的燈籠（掛在回紋邊下方，不擋按鈕） */
+        .cny-lanterns { position: absolute; left: 0; right: 0; top: 100%; height: 0; pointer-events: none; z-index: 2; }
+        .cny-lantern { position: absolute; top: 7px; transform-origin: 50% 0; animation: cnySway 5.5s ease-in-out infinite; filter: drop-shadow(0 3px 3px rgba(127,29,29,.18)); }
+        .cny-lantern svg { display: block; width: 100%; height: auto; }
+        .cny-lantern.l1 { left: 1.0%; width: 34px; }
+        .cny-lantern.l2 { left: 4.4%; width: 25px; animation-duration: 6.5s; animation-delay: -2s; }
+        .cny-lantern.r1 { right: 1.0%; width: 34px; animation-duration: 6s; animation-delay: -1s; }
+        .cny-lantern.r2 { right: 4.4%; width: 25px; animation-duration: 5s; animation-delay: -3s; }
+        @keyframes cnySway { 0%, 100% { transform: rotate(-4deg); } 50% { transform: rotate(4deg); } }
+
+        /* 飄落梅花與金光 */
+        #cnyPetals { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 25; }
+
+        /* KPI 卡片：紅金上緣＋角落小裝飾（僅桌機） */
+        body.cny #kpiMetricsSection > div { position: relative; border-top: 3px solid var(--c-gold) !important; }
+        body.cny #kpiMetricsSection > div:nth-child(odd) { border-top-color: var(--c-red) !important; }
+        .cny-accent { position: absolute; left: 50%; top: 3px; transform: translateX(-50%); width: 34px; height: 21px; pointer-events: none; opacity: .9; }
+        .cny-accent svg { display: block; width: 100%; height: 100%; }
+        .cny-accent-lantern { width: 15px; height: 28px; top: 2px; }
+
+        /* 頁尾新年場景 */
+        body.cny > footer { border-top: 3px solid var(--c-red-dark); background-image: linear-gradient(180deg, #FFF8EA 0%, #FFFFFF 100%); position: relative; }
+        body.cny > footer::before { content: ""; position: absolute; left: 0; right: 0; top: 3px; height: 2px; background: var(--c-gold); }
+        .cny-footer-scene { display: flex; flex-direction: column; align-items: center; margin: -4px auto 8px; pointer-events: none; }
+        .cny-footer-scene svg.scene { display: block; width: 520px; max-width: 92vw; height: auto; }
+        .cny-footer-wish { margin-top: 2px; font-weight: 800; font-size: 15px; letter-spacing: 0.3em; color: var(--c-red-dark); }
+        .cny-footer-wish span { color: var(--c-gold); padding: 0 0.2em; }
+
+        @media (max-width: 640px) {
+            .cny-lanterns { display: none; }
+            .cny-plum-title { width: 0.95em; height: 0.95em; margin-right: 0.2em; }
+            .cny-accent { display: none; }
+            .cny-footer-scene svg.scene { width: 340px; }
+            .cny-footer-wish { font-size: 13px; }
+        }
+        @media (min-width: 641px) and (max-width: 1100px) { .cny-lantern.l2, .cny-lantern.r2 { display: none; } }
+        @media (prefers-reduced-motion: reduce) { #cnyPetals { display: none !important; } .cny-lantern { animation: none !important; } }
+        @media print {
+            #cnyPetals, .cny-lanterns, .cny-accent, .cny-footer-scene, .cny-greet, .cny-plum-title { display: none !important; }
+            body.cny > header::after, body.cny > footer::before { display: none !important; }
+        }
+    </style>`;
+
+// 燈籠
+const cnyLanternSvg = (id) => `<svg viewBox="0 0 40 92" aria-hidden="true" focusable="false">
+  <defs><radialGradient id="IDID" cx="0.38" cy="0.35" r="0.75"><stop offset="0" stop-color="#F0524A"/><stop offset="0.6" stop-color="#D1242A"/><stop offset="1" stop-color="#9B1419"/></radialGradient></defs>
+  <line x1="20" y1="0" x2="20" y2="12" stroke="#8A5A12" stroke-width="1.4"/>
+  <rect x="12" y="11" width="16" height="4.5" rx="1.2" fill="#D9A93E" stroke="#A8741A" stroke-width=".6"/>
+  <ellipse cx="20" cy="36" rx="17" ry="20" fill="url(#IDID)" stroke="#E8C36A" stroke-width="1"/>
+  <g stroke="#F2CF7A" stroke-width=".9" fill="none" opacity=".85"><path d="M13 17.5 Q10 36 13 54.5"/><path d="M20 16 V56"/><path d="M27 17.5 Q30 36 27 54.5"/></g>
+  <rect x="12" y="55" width="16" height="4.5" rx="1.2" fill="#D9A93E" stroke="#A8741A" stroke-width=".6"/>
+  <line x1="20" y1="59.5" x2="20" y2="66" stroke="#C8922A" stroke-width="1.2"/>
+  <circle cx="20" cy="67.5" r="2.4" fill="#E8C36A" stroke="#A8741A" stroke-width=".5"/>
+  <path d="M17.2 70 h5.6 l1.4 17 h-8.4 z" fill="#D9A93E"/>
+  <g stroke="#A8741A" stroke-width=".5"><path d="M18.4 71 v15.5"/><path d="M20 71 v16"/><path d="M21.6 71 v15.5"/></g>
+</svg>`.replace(/IDID/g, id);
+
+const CNY_PLUM_SVG = `<svg class="cny-plum-title" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+  <g fill="#D6336C" stroke="#A61E4D" stroke-width=".6">
+    <circle cx="20" cy="9.5" r="7"/><circle cx="30" cy="17" r="7"/><circle cx="26" cy="29" r="7"/><circle cx="14" cy="29" r="7"/><circle cx="10" cy="17" r="7"/>
+  </g>
+  <g fill="#F7A8C4" opacity=".55"><circle cx="20" cy="8" r="2.6"/><circle cx="30.5" cy="16" r="2.6"/><circle cx="9.5" cy="16" r="2.6"/></g>
+  <circle cx="20" cy="20" r="4" fill="#F6D98A"/>
+  <g fill="#A8741A"><circle cx="20" cy="17.6" r=".8"/><circle cx="22.3" cy="21" r=".8"/><circle cx="17.7" cy="21" r=".8"/></g>
+</svg>`;
+
+const CNY_BADGE_LANTERN = `<svg viewBox="0 0 20 26" aria-hidden="true" focusable="false"><line x1="10" y1="0" x2="10" y2="4" stroke="#F6D98A" stroke-width="1.2"/><rect x="6" y="3.5" width="8" height="2" rx=".6" fill="#F6D98A"/><ellipse cx="10" cy="12.5" rx="8" ry="7" fill="#F0524A" stroke="#F6D98A" stroke-width=".8"/><rect x="6" y="19" width="8" height="2" rx=".6" fill="#F6D98A"/><path d="M8.5 21.5 h3 l.6 4.5 h-4.2z" fill="#F6D98A"/></svg>`;
+
+const CNY_HEADER_LANTERNS = `<div class="cny-lanterns" aria-hidden="true">
+  <span class="cny-lantern l1">LANTERN1</span><span class="cny-lantern l2">LANTERN2</span>
+  <span class="cny-lantern r2">LANTERN3</span><span class="cny-lantern r1">LANTERN4</span>
+</div>`.replace('LANTERN1', cnyLanternSvg('cnyLG1')).replace('LANTERN2', cnyLanternSvg('cnyLG2')).replace('LANTERN3', cnyLanternSvg('cnyLG3')).replace('LANTERN4', cnyLanternSvg('cnyLG4'));
+
+// KPI 卡片角落裝飾：祥雲、燈籠、金元寶、梅花
+const CNY_CLOUD = `<svg viewBox="0 0 48 30" aria-hidden="true" focusable="false"><path d="M6 24 C2 24 1 19 5 17 C4 12 10 9 14 12 C16 6 25 5 28 10 C33 7 39 10 38 15 C44 15 46 21 41 24 Z" fill="#FBE3B0" stroke="#C8922A" stroke-width="1.3" stroke-linejoin="round"/><path d="M12 19 q3 -4 7 -1 M26 15 q4 -3 7 1" fill="none" stroke="#C8922A" stroke-width="1.1" stroke-linecap="round"/></svg>`;
+const CNY_INGOT = `<svg viewBox="0 0 48 30" aria-hidden="true" focusable="false"><path d="M4 17 C4 10 12 8 16 13 C19 6 29 6 32 13 C36 8 44 10 44 17 C44 24 36 27 24 27 C12 27 4 24 4 17 Z" fill="#E0B04A" stroke="#A8741A" stroke-width="1.2"/><ellipse cx="24" cy="14" rx="9" ry="5.5" fill="#F3CF74" stroke="#A8741A" stroke-width="1"/><path d="M8 19 q16 6 32 0" fill="none" stroke="#F8E3A1" stroke-width="1.2"/></svg>`;
+const CNY_PLUM_SMALL = `<svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><path d="M2 36 Q14 26 22 20" stroke="#6B3E1F" stroke-width="1.6" fill="none"/><g fill="#D6336C"><circle cx="24" cy="8" r="5"/><circle cx="31" cy="13" r="5"/><circle cx="28" cy="21" r="5"/><circle cx="20" cy="21" r="5"/><circle cx="17" cy="13" r="5"/></g><circle cx="24" cy="15" r="2.6" fill="#F6D98A"/><g fill="#E86A96"><circle cx="12" cy="27" r="3.4"/><circle cx="16" cy="29" r="3.4"/><circle cx="14" cy="33" r="3.4"/><circle cx="10" cy="32" r="3.4"/></g></svg>`;
+const CNY_ACCENTS = [
+    '<span class="cny-accent" aria-hidden="true">' + CNY_CLOUD + '</span>',
+    '<span class="cny-accent cny-accent-lantern" aria-hidden="true">' + cnyLanternSvg('cnyLG5') + '</span>',
+    '<span class="cny-accent" aria-hidden="true">' + CNY_INGOT + '</span>',
+    '<span class="cny-accent" style="width:28px;height:28px;top:1px" aria-hidden="true">' + CNY_PLUM_SMALL + '</span>',
+];
+
+// 頁尾場景：梅花枝、燈籠、祥雲、金元寶
+const CNY_FOOTER_SCENE = `<div class="cny-footer-scene" aria-hidden="true">
+<svg class="scene" viewBox="0 0 520 120" focusable="false">
+  <defs><radialGradient id="cnyFLg" cx="0.38" cy="0.35" r="0.75"><stop offset="0" stop-color="#F0524A"/><stop offset="0.6" stop-color="#D1242A"/><stop offset="1" stop-color="#9B1419"/></radialGradient></defs>
+  <!-- 祥雲 -->
+  <g fill="#FBE3B0" stroke="#C8922A" stroke-width="1.4" stroke-linejoin="round" opacity=".95">
+    <path d="M150 40 C144 40 143 33 149 31 C148 24 156 21 161 25 C164 17 176 16 180 23 C187 19 195 23 193 30 C201 30 203 38 196 40 Z"/>
+    <path d="M330 34 C325 34 324 28 329 26 C328 20 335 17 339 21 C342 14 352 13 355 19 C361 16 368 19 366 25 C373 25 375 32 369 34 Z"/>
+  </g>
+  <g fill="none" stroke="#C8922A" stroke-width="1.1" stroke-linecap="round"><path d="M160 34 q4 -4 8 -1 M180 28 q4 -3 7 1"/><path d="M338 28 q3 -3 7 -1"/></g>
+  <!-- 左：梅花枝 -->
+  <g>
+    <path d="M10 112 C40 100 60 86 92 70 C112 60 128 44 150 30" stroke="#5E3418" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <path d="M62 86 C70 72 66 58 74 46" stroke="#5E3418" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+    <path d="M104 64 C118 66 128 76 142 78" stroke="#5E3418" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+    <g fill="#D6336C" stroke="#A61E4D" stroke-width=".6">
+      <g transform="translate(150 30)"><circle cx="0" cy="-7" r="5.2"/><circle cx="6.6" cy="-2" r="5.2"/><circle cx="4" cy="6" r="5.2"/><circle cx="-4" cy="6" r="5.2"/><circle cx="-6.6" cy="-2" r="5.2"/></g>
+      <g transform="translate(74 44) scale(.85)"><circle cx="0" cy="-7" r="5.2"/><circle cx="6.6" cy="-2" r="5.2"/><circle cx="4" cy="6" r="5.2"/><circle cx="-4" cy="6" r="5.2"/><circle cx="-6.6" cy="-2" r="5.2"/></g>
+      <g transform="translate(142 80) scale(.9)"><circle cx="0" cy="-7" r="5.2"/><circle cx="6.6" cy="-2" r="5.2"/><circle cx="4" cy="6" r="5.2"/><circle cx="-4" cy="6" r="5.2"/><circle cx="-6.6" cy="-2" r="5.2"/></g>
+      <g transform="translate(112 60) scale(.7)"><circle cx="0" cy="-7" r="5.2"/><circle cx="6.6" cy="-2" r="5.2"/><circle cx="4" cy="6" r="5.2"/><circle cx="-4" cy="6" r="5.2"/><circle cx="-6.6" cy="-2" r="5.2"/></g>
+    </g>
+    <g fill="#F6D98A"><circle cx="150" cy="30" r="2.4"/><circle cx="74" cy="44" r="2"/><circle cx="142" cy="80" r="2.1"/><circle cx="112" cy="60" r="1.7"/></g>
+    <g fill="#F4A6C1"><circle cx="50" cy="104" r="3"/><circle cx="170" cy="100" r="2.6"/><circle cx="128" cy="108" r="2.4"/></g>
+  </g>
+  <!-- 中：一對燈籠 -->
+  <g transform="translate(222 0)">
+    <line x1="20" y1="0" x2="20" y2="14" stroke="#8A5A12" stroke-width="1.4"/>
+    <rect x="12" y="13" width="16" height="4.5" rx="1.2" fill="#D9A93E" stroke="#A8741A" stroke-width=".6"/>
+    <ellipse cx="20" cy="38" rx="18" ry="20" fill="url(#cnyFLg)" stroke="#E8C36A" stroke-width="1"/>
+    <g stroke="#F2CF7A" stroke-width=".9" fill="none" opacity=".85"><path d="M12 20 Q9 38 12 56"/><path d="M28 20 Q31 38 28 56"/></g>
+    <text x="20" y="44" text-anchor="middle" font-size="15" font-weight="700" fill="#F8DD8C" font-family="serif">春</text>
+    <rect x="12" y="57" width="16" height="4.5" rx="1.2" fill="#D9A93E" stroke="#A8741A" stroke-width=".6"/>
+    <line x1="20" y1="61.5" x2="20" y2="68" stroke="#C8922A" stroke-width="1.2"/>
+    <circle cx="20" cy="69.5" r="2.3" fill="#E8C36A"/>
+    <path d="M17.2 72 h5.6 l1.3 16 h-8.2 z" fill="#D9A93E"/>
+  </g>
+  <g transform="translate(262 0)">
+    <line x1="20" y1="0" x2="20" y2="8" stroke="#8A5A12" stroke-width="1.4"/>
+    <rect x="13" y="7" width="14" height="4" rx="1.2" fill="#D9A93E" stroke="#A8741A" stroke-width=".6"/>
+    <ellipse cx="20" cy="29" rx="15" ry="17" fill="url(#cnyFLg)" stroke="#E8C36A" stroke-width="1"/>
+    <g stroke="#F2CF7A" stroke-width=".9" fill="none" opacity=".85"><path d="M13 14 Q10 29 13 44"/><path d="M27 14 Q30 29 27 44"/></g>
+    <text x="20" y="34" text-anchor="middle" font-size="13" font-weight="700" fill="#F8DD8C" font-family="serif">福</text>
+    <rect x="13" y="45" width="14" height="4" rx="1.2" fill="#D9A93E" stroke="#A8741A" stroke-width=".6"/>
+    <line x1="20" y1="49" x2="20" y2="55" stroke="#C8922A" stroke-width="1.2"/>
+    <circle cx="20" cy="56.5" r="2.1" fill="#E8C36A"/>
+    <path d="M17.5 59 h5 l1.2 14 h-7.4 z" fill="#D9A93E"/>
+  </g>
+  <!-- 右：金元寶與梅花、祥雲 -->
+  <g transform="translate(380 70)">
+    <path d="M4 17 C4 8 14 6 18 12 C22 4 34 4 38 12 C42 6 52 8 52 17 C52 26 42 30 28 30 C14 30 4 26 4 17 Z" fill="#E0B04A" stroke="#A8741A" stroke-width="1.3"/>
+    <ellipse cx="28" cy="13" rx="11" ry="6.5" fill="#F3CF74" stroke="#A8741A" stroke-width="1.1"/>
+    <path d="M9 20 q19 7 38 0" fill="none" stroke="#F8E3A1" stroke-width="1.4"/>
+  </g>
+  <g transform="translate(452 62) scale(.8)" fill="#D6336C" stroke="#A61E4D" stroke-width=".6"><circle cx="0" cy="-7" r="5.2"/><circle cx="6.6" cy="-2" r="5.2"/><circle cx="4" cy="6" r="5.2"/><circle cx="-4" cy="6" r="5.2"/><circle cx="-6.6" cy="-2" r="5.2"/><circle cx="0" cy="0" r="2.6" fill="#F6D98A" stroke="none"/></g>
+  <g transform="translate(440 92)" fill="#FBE3B0" stroke="#C8922A" stroke-width="1.3" stroke-linejoin="round"><path d="M6 22 C2 22 1 17 5 15 C4 10 10 7 14 10 C16 4 25 3 28 8 C33 5 39 8 38 13 C44 13 46 19 41 22 Z"/></g>
+  <line x1="20" y1="114" x2="500" y2="114" stroke="#E8C36A" stroke-width="1" opacity=".7"/>
+</svg>
+<div class="cny-footer-wish">恭賀新喜<span>❖</span>萬事如意</div>
+</div>`;
+
+// 輕量飄落梅花＋金色光點：canvas、不攔截點擊、分頁隱藏時暫停、尊重「減少動態效果」、手機數量較少
+const CNY_JS = `
+    <canvas id="cnyPetals" aria-hidden="true"></canvas>
+    <script>
+    (function () {
+        try {
+            if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+            var c = document.getElementById('cnyPetals'); if (!c || !c.getContext) return;
+            var ctx = c.getContext('2d'), W = 0, H = 0, dpr = Math.min(window.devicePixelRatio || 1, 2), items = [], running = true, raf = 0;
+            function size() { W = window.innerWidth; H = window.innerHeight; c.width = W * dpr; c.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0); }
+            function make(top) {
+                var gold = Math.random() < 0.28;
+                return { gold: gold, x: Math.random() * W, y: top ? -12 : Math.random() * H, r: gold ? 1.2 + Math.random() * 1.6 : 3 + Math.random() * 3.2,
+                    s: 0.35 + Math.random() * 0.7, d: Math.random() * Math.PI * 2, rot: Math.random() * Math.PI * 2, vr: (Math.random() - 0.5) * 0.03,
+                    o: gold ? 0.45 + Math.random() * 0.4 : 0.45 + Math.random() * 0.35, hue: Math.random() < 0.5 ? '#E86A96' : '#D6336C' };
+            }
+            size();
+            var n = W < 640 ? 12 : 30;
+            for (var i = 0; i < n; i++) items.push(make(false));
+            window.addEventListener('resize', size);
+            document.addEventListener('visibilitychange', function () { running = !document.hidden; if (running) { cancelAnimationFrame(raf); raf = requestAnimationFrame(tick); } });
+            function petal(p) {
+                ctx.save(); ctx.translate(p.x, p.y); ctx.rotate(p.rot); ctx.globalAlpha = p.o;
+                ctx.fillStyle = p.hue; ctx.beginPath(); ctx.ellipse(0, 0, p.r * 0.62, p.r, 0, 0, 6.2832); ctx.fill();
+                ctx.fillStyle = 'rgba(255,220,230,0.55)'; ctx.beginPath(); ctx.ellipse(0, -p.r * 0.35, p.r * 0.22, p.r * 0.35, 0, 0, 6.2832); ctx.fill();
+                ctx.restore();
+            }
+            function glint(p) {
+                ctx.save(); ctx.translate(p.x, p.y); ctx.rotate(p.rot); ctx.globalAlpha = p.o * (0.6 + 0.4 * Math.sin(p.d * 3));
+                ctx.fillStyle = '#D9A93E'; ctx.beginPath();
+                var r = p.r * 1.8, k = r * 0.28;
+                ctx.moveTo(0, -r); ctx.lineTo(k, -k); ctx.lineTo(r, 0); ctx.lineTo(k, k); ctx.lineTo(0, r); ctx.lineTo(-k, k); ctx.lineTo(-r, 0); ctx.lineTo(-k, -k); ctx.closePath(); ctx.fill();
+                ctx.restore();
+            }
+            function tick() {
+                if (!running) return;
+                ctx.clearRect(0, 0, W, H);
+                for (var i = 0; i < items.length; i++) {
+                    var p = items[i];
+                    p.y += p.s; p.d += 0.012; p.rot += p.vr; p.x += Math.sin(p.d) * (p.gold ? 0.25 : 0.6);
+                    if (p.y > H + 12) items[i] = p = make(true);
+                    if (p.gold) glint(p); else petal(p);
+                }
+                raf = requestAnimationFrame(tick);
+            }
+            raf = requestAnimationFrame(tick);
+        } catch (e) { /* 裝飾效果，失敗不影響頁面 */ }
+    })();
+    <\/script>`;
 
 function buildHTML(updateDate) {
     console.log('📄 [Step 3/4] 編譯產生 index.html 與 宜蘭建案檢索系統.html...');
@@ -647,12 +905,14 @@ const htmlTemplate = `<!DOCTYPE html>
         }
     </style>
     ${CHRISTMAS_THEME ? XMAS_CSS + XMAS_CSS2 : ''}
+    ${CNY_THEME ? CNY_CSS : ''}
 </head>
-<body class="antialiased min-h-screen flex flex-col selection:bg-[#DCD3C3] selection:text-[#1C1B18]${CHRISTMAS_THEME ? ' xmas' : ''}">
+<body class="antialiased min-h-screen flex flex-col selection:bg-[#DCD3C3] selection:text-[#1C1B18]${CHRISTMAS_THEME ? ' xmas' : ''}${CNY_THEME ? ' cny' : ''}">
 
     <!-- Top Navigation / Header -->
     <header class="bg-[#FFFFFF]/95 backdrop-blur-md border-b border-[#DCD4C5] sticky top-0 z-30 shadow-xs">
         ${CHRISTMAS_THEME ? XMAS_SVG_DEFS + XMAS_ORNAMENTS : ''}
+        ${CNY_THEME ? CNY_HEADER_LANTERNS : ''}
         <div class="fluid-container">
             <!-- Mobile: 2 rows (Row 1: Title/Badge/Export, Row 2: 4 Tabs) | Desktop: 1 row -->
             <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between py-2 sm:py-2.5 gap-2 sm:gap-4 sm:min-h-[4.5rem]">
@@ -662,9 +922,9 @@ const htmlTemplate = `<!DOCTYPE html>
                     <div class="min-w-0">
                         <div class="flex items-center gap-2 flex-wrap">
                             <h1 class="text-base sm:text-2xl md:text-3xl font-serif-tc font-black tracking-tight sm:tracking-wide text-[#1C1B18] leading-tight truncate${CHRISTMAS_THEME ? ' pl-2 sm:pl-3 pt-1' : ''}">
-                                ${CHRISTMAS_THEME ? '<span class="xmas-title-wrap">' + XMAS_HAT_SVG + '宜蘭縣建案備查與實價登錄檢索</span>' : '宜蘭縣建案備查與實價登錄檢索'}
+                                ${CHRISTMAS_THEME ? '<span class="xmas-title-wrap">' + XMAS_HAT_SVG + '宜蘭縣建案備查與實價登錄檢索</span>' : CNY_THEME ? '<span class="cny-title-wrap">' + CNY_PLUM_SVG + '宜蘭縣建案備查與實價登錄檢索</span>' : '宜蘭縣建案備查與實價登錄檢索'}
                             </h1>
-                            ${CHRISTMAS_THEME ? '<span class="xmas-greet hidden sm:inline-flex" title="祝您聖誕快樂、新年如意">🎄 聖誕快樂</span><span class="xg-header-tree" aria-hidden="true">' + XMAS_TREE_SVG + '</span>' : ''}
+                            ${CHRISTMAS_THEME ? '<span class="xmas-greet hidden sm:inline-flex" title="祝您聖誕快樂、新年如意">🎄 聖誕快樂</span><span class="xg-header-tree" aria-hidden="true">' + XMAS_TREE_SVG + '</span>' : ''}${CNY_THEME ? '<span class="cny-greet hidden sm:inline-flex" title="恭賀新喜，迎春納福">' + CNY_BADGE_LANTERN + '恭賀新喜</span>' : ''}
                             <button type="button" onclick="openChangelog()" title="查看每期更新日誌" class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[10.5px] sm:text-xs font-mono font-semibold bg-[#EEF4EC] text-[#2C4A24] border border-[#C5D9C0] hover:bg-[#DDEBD8] shrink-0">
                                 <span class="w-1.5 h-1.5 rounded-full bg-[#4A5D44] animate-pulse"></span>
                                 更新：${updateDateStr}
@@ -743,6 +1003,7 @@ const htmlTemplate = `<!DOCTYPE html>
             
             <!-- 1. 建案備查總數 -->
             <div class="bg-[#FFFFFF] p-4 sm:p-5 rounded-2xl border border-[#DCD4C5] shadow-xs flex items-center justify-between transition-all duration-200">
+                ${CNY_THEME ? CNY_ACCENTS[0] : ''}
                 ${CHRISTMAS_THEME ? XMAS_PEEK_DEER : ''}
                 <div>
                     <p id="kpiLabelTotalCases" class="text-xs font-semibold text-[#6E675B] uppercase tracking-wider truncate max-w-[140px] sm:max-w-none">建案備查總數</p>
@@ -755,6 +1016,7 @@ const htmlTemplate = `<!DOCTYPE html>
 
             <!-- 2. 實登已售總戶數 -->
             <div class="bg-[#FFFFFF] p-4 sm:p-5 rounded-2xl border border-[#DCD4C5] shadow-xs flex items-center justify-between transition-all duration-200">
+                ${CNY_THEME ? CNY_ACCENTS[1] : ''}
                 <div>
                     <p class="text-xs font-semibold text-[#6E675B] uppercase tracking-wider flex items-center gap-1">
                         <span id="kpiLabelSoldUnits">實登已售總戶數</span>
@@ -769,6 +1031,7 @@ const htmlTemplate = `<!DOCTYPE html>
 
             <!-- 3. 實登平均單價 -->
             <div class="bg-[#FFFFFF] p-4 sm:p-5 rounded-2xl border border-[#DCD4C5] shadow-xs flex items-center justify-between transition-all duration-200">
+                ${CNY_THEME ? CNY_ACCENTS[2] : ''}
                 <div>
                     <p id="kpiLabelAvgPrice" class="text-xs font-semibold text-[#6E675B] uppercase tracking-wider truncate max-w-[140px] sm:max-w-none">實登平均單價</p>
                     <h3 id="kpiAvgUnitPrice" class="text-2xl sm:text-3xl font-serif-tc font-bold text-[#7A5338] mt-0.5">--</h3>
@@ -780,6 +1043,7 @@ const htmlTemplate = `<!DOCTYPE html>
 
             <!-- 4. 申報總戶數 -->
             <div class="bg-[#FFFFFF] p-4 sm:p-5 rounded-2xl border border-[#DCD4C5] shadow-xs flex items-center justify-between transition-all duration-200">
+                ${CNY_THEME ? CNY_ACCENTS[3] : ''}
                 ${CHRISTMAS_THEME ? XMAS_PEEK_SANTA : ''}
                 <div>
                     <p id="kpiLabelTotalHouseholds" class="text-xs font-semibold text-[#6E675B] uppercase tracking-wider truncate max-w-[140px] sm:max-w-none">申報總戶數</p>
@@ -1690,6 +1954,7 @@ const htmlTemplate = `<!DOCTYPE html>
     <!-- Footer -->
     <footer class="bg-[#FFFFFF] border-t border-[#DCD4C5] py-6 mt-12 text-center text-xs text-[#6E675B] no-print space-y-1">
         ${CHRISTMAS_THEME ? XMAS_FOOTER_SCENE : ''}
+        ${CNY_THEME ? CNY_FOOTER_SCENE : ''}
         <p class="font-serif-tc font-bold text-[#38342D] tracking-wide">宜蘭縣建案備查與實價登錄銷售檢索系統</p>
         <p class="text-xs text-[#7A7366]">資料來源：內政部不動產交易實價查詢服務網 ＆ 經濟部商工登記資料庫 · 最新更新日期：<b class="text-[#2C4A24] font-mono font-bold">${updateDateStr}</b></p>
     </footer>
@@ -4528,6 +4793,7 @@ const htmlTemplate = `<!DOCTYPE html>
     })();
     </script>
     ${CHRISTMAS_THEME ? XMAS_JS : ''}
+    ${CNY_THEME ? CNY_JS : ''}
 </body>
 </html>`;
 
