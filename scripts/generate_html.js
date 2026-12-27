@@ -1258,7 +1258,7 @@ const htmlTemplate = `<!DOCTYPE html>
             #kpiMetricsSection { align-items: stretch; }
             #kpiMetricsSection > div { padding: 0.75rem 0.8rem 0.8rem; align-items: flex-start; }
             #kpiMetricsSection > div > .kpi-icon { display: none; }
-            #kpiMetricsSection > div > div:not(.kpi-icon) { min-width: 0; width: 100%; }
+            #kpiMetricsSection > div > div:not(.kpi-icon):not(.cny-watermark):not(.cny-accent) { min-width: 0; width: 100%; }
             #kpiMetricsSection h3 { font-size: 1.4rem; line-height: 1.25; margin-top: 0.15rem; }
             #kpiMetricsSection p, #kpiMetricsSection .kpi-sold-label { letter-spacing: 0; }
             .kpi-sold-label { flex-wrap: wrap; row-gap: 0.2rem; }
