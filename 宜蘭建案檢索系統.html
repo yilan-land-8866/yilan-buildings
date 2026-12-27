@@ -317,6 +317,43 @@
         }
         @media (prefers-reduced-motion: reduce) { .cny-lantern.cny-cracker { animation: none !important; } }
         @media print { .cny-lion-peek, .cny-title-crackers { display: none !important; } }
+
+        /* 標題附近的舞龍舞獅（頁首內，不影響下方閱讀區） */
+        .cny-parade { display: inline-flex; align-items: center; gap: 2px; pointer-events: none; flex-shrink: 0; }
+        .cny-parade svg { display: block; height: auto; }
+        .cny-parade-lion { width: 40px; }
+        .cny-parade-dragon { width: 104px; }
+        .cny-parade-cracker { width: 15px; transform: rotate(8deg); }
+        .cny-parade-lion svg, .cny-parade-dragon svg, .cny-parade-cracker svg { width: 100%; }
+        .cny-parade-lion { animation: cnyBob 2.6s ease-in-out infinite; }
+        .cny-parade-dragon { animation: cnyBob 3.2s ease-in-out infinite; animation-delay: -1.2s; }
+        @keyframes cnyBob { 0%, 100% { transform: translateY(0) rotate(-2deg); } 50% { transform: translateY(-2px) rotate(2deg); } }
+        @media (max-width: 640px) {
+            .cny-parade { gap: 1px; margin-left: 0; }
+            .cny-parade-lion { width: 24px; }
+            .cny-parade-dragon { width: 58px; }
+            .cny-parade-cracker { display: none; }
+        }
+        @media (max-width: 374px) {
+            .cny-parade-lion { width: 20px; }
+            .cny-parade-dragon { width: 44px; }
+        }
+        @media (max-width: 359px) { .cny-parade-dragon { display: none; } }
+        @media (prefers-reduced-motion: reduce) { .cny-parade-lion, .cny-parade-dragon { animation: none !important; } }
+        @media print { .cny-parade, .cny-watermark { display: none !important; } }
+
+        /* 第 1、3 張數據卡：右下角淡色新年浮水印＋一行補充說明 */
+        .cny-watermark { position: absolute; right: 8px; bottom: 6px; width: 58px; height: 58px; opacity: 0.16; pointer-events: none; z-index: 0; }
+        .cny-watermark svg { display: block; width: 100%; height: 100%; }
+        body.cny #kpiMetricsSection > div > div:not(.kpi-icon):not(.cny-watermark):not(.cny-accent) { position: relative; z-index: 1; }
+        .kpi-subline { font-size: 11px; font-weight: 600; color: #8A7A62; margin-top: 1px; white-space: nowrap; }
+        @media (max-width: 639px) {
+            .cny-watermark { width: 46px; height: 46px; right: 6px; bottom: 5px; opacity: 0.17; }
+            #kpiMetricsSection h3 { font-size: 1.6rem; }
+            #kpiMetricsSection > div.kpi-sparse { align-items: center; }
+            #kpiMetricsSection > div.kpi-sparse h3 { font-size: 1.8rem; }
+            .kpi-subline { font-size: 0.7rem; line-height: 1.4; }
+        }
     </style>
     <style id="layoutPolishCss">
         /* 版面與字級比例優化：分頁鈕、數據卡、排行榜說明避免不美觀的換行 */
@@ -443,7 +480,7 @@
   <g fill="#A8741A"><circle cx="20" cy="17.6" r=".8"/><circle cx="22.3" cy="21" r=".8"/><circle cx="17.7" cy="21" r=".8"/></g>
 </svg>宜蘭縣建案備查與實價登錄檢索</span>
                             </h1>
-                            <svg class="cny-title-crackers" viewBox="0 0 40 120" aria-hidden="true" focusable="false"><line x1="20" y1="0" x2="20" y2="14" stroke="#8A5A12" stroke-width="1.4"/>
+                            <span class="cny-parade" aria-hidden="true"><span class="cny-parade-cracker"><svg class="" viewBox="0 0 40 120" aria-hidden="true" focusable="false"><line x1="20" y1="0" x2="20" y2="14" stroke="#8A5A12" stroke-width="1.4"/>
   <circle cx="20" cy="15" r="3" fill="#E8C36A" stroke="#A8741A" stroke-width=".6"/>
   <path d="M20 18 V112" stroke="#8A5A12" stroke-width="1.2"/>
   <g stroke="#7F1D1D" stroke-width=".7">
@@ -468,7 +505,72 @@
   </g>
   <path d="M18 110 h4 l1 8 h-6z" fill="#D9A93E"/>
   <g fill="#F2B632"><path d="M6 100 l1.5 3 3 .4-2.2 2 .6 3-2.9-1.6-2.9 1.6.6-3-2.2-2 3-.4z" transform="scale(.7) translate(2 40)"/></g>
-  <circle cx="33" cy="104" r="1.6" fill="#F2B632"/><circle cx="7" cy="98" r="1.3" fill="#F6D98A"/><circle cx="30" cy="14" r="1.4" fill="#F2B632"/></svg>
+  <circle cx="33" cy="104" r="1.6" fill="#F2B632"/><circle cx="7" cy="98" r="1.3" fill="#F6D98A"/><circle cx="30" cy="14" r="1.4" fill="#F2B632"/></svg></span><span class="cny-parade-lion"><svg class="" viewBox="0 0 120 110" aria-hidden="true" focusable="false"><!-- mane -->
+  <g fill="#D7262E" stroke="#9B1419" stroke-width="1.2">
+    <circle cx="60" cy="58" r="46"/>
+  </g>
+  <g fill="#F2B632">
+    <circle cx="18" cy="40" r="9"/><circle cx="24" cy="22" r="9"/><circle cx="42" cy="12" r="9"/><circle cx="60" cy="9" r="9"/><circle cx="78" cy="12" r="9"/><circle cx="96" cy="22" r="9"/><circle cx="102" cy="40" r="9"/>
+    <circle cx="14" cy="62" r="9"/><circle cx="106" cy="62" r="9"/><circle cx="22" cy="84" r="9"/><circle cx="98" cy="84" r="9"/>
+  </g>
+  <g fill="#F7D36A" opacity=".9"><circle cx="42" cy="12" r="4"/><circle cx="78" cy="12" r="4"/><circle cx="24" cy="22" r="4"/><circle cx="96" cy="22" r="4"/></g>
+  <!-- ears -->
+  <ellipse cx="30" cy="36" rx="10" ry="8" transform="rotate(-30 30 36)" fill="#F4C04A" stroke="#B7791F" stroke-width="1.2"/>
+  <ellipse cx="90" cy="36" rx="10" ry="8" transform="rotate(30 90 36)" fill="#F4C04A" stroke="#B7791F" stroke-width="1.2"/>
+  <ellipse cx="30" cy="36" rx="5" ry="4" transform="rotate(-30 30 36)" fill="#E8556B"/>
+  <ellipse cx="90" cy="36" rx="5" ry="4" transform="rotate(30 90 36)" fill="#E8556B"/>
+  <!-- face -->
+  <path d="M60 24 C84 24 96 40 95 60 C94 80 80 94 60 94 C40 94 26 80 25 60 C24 40 36 24 60 24Z" fill="#F6C453" stroke="#B7791F" stroke-width="1.4"/>
+  <!-- forehead ornament -->
+  <path d="M60 26 L66 36 L60 44 L54 36Z" fill="#D7262E" stroke="#9B1419" stroke-width=".8"/>
+  <circle cx="60" cy="36" r="2" fill="#FFF1B8"/>
+  <!-- brows -->
+  <path d="M34 46 Q44 38 54 45" stroke="#2E7D4F" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M66 45 Q76 38 86 46" stroke="#2E7D4F" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <!-- eyes -->
+  <circle cx="44" cy="56" r="10" fill="#FFFFFF" stroke="#7A4A12" stroke-width="1.2"/>
+  <circle cx="76" cy="56" r="10" fill="#FFFFFF" stroke="#7A4A12" stroke-width="1.2"/>
+  <circle cx="45.5" cy="57" r="5.5" fill="#1F1B16"/>
+  <circle cx="74.5" cy="57" r="5.5" fill="#1F1B16"/>
+  <circle cx="47.5" cy="55" r="2" fill="#FFFFFF"/>
+  <circle cx="76.5" cy="55" r="2" fill="#FFFFFF"/>
+  <!-- nose -->
+  <path d="M54 68 Q60 64 66 68 Q64 74 60 74 Q56 74 54 68Z" fill="#D7262E" stroke="#9B1419" stroke-width=".8"/>
+  <!-- mouth -->
+  <path d="M42 78 Q60 92 78 78 Q60 84 42 78Z" fill="#B3121B" stroke="#7F1D1D" stroke-width="1"/>
+  <path d="M50 82 Q60 90 70 82 Q60 85 50 82Z" fill="#F28B82"/>
+  <rect x="52" y="79" width="4" height="4" rx="1" fill="#fff"/><rect x="64" y="79" width="4" height="4" rx="1" fill="#fff"/>
+  <!-- cheeks -->
+  <circle cx="35" cy="70" r="4.5" fill="#F28B82" opacity=".7"/>
+  <circle cx="85" cy="70" r="4.5" fill="#F28B82" opacity=".7"/>
+  <!-- chin fur -->
+  <path d="M40 94 Q60 106 80 94 Q70 100 60 100 Q50 100 40 94Z" fill="#FFFFFF" stroke="#D6CBB8" stroke-width=".8"/></svg></span><span class="cny-parade-dragon"><svg viewBox="24 20 276 80" aria-hidden="true" focusable="false"><!-- body -->
+  <path d="M262 62 C240 30 210 30 190 58 C172 84 140 86 122 60 C106 36 76 36 58 60" fill="none" stroke="#B7791F" stroke-width="22" stroke-linecap="round"/>
+  <path d="M262 62 C240 30 210 30 190 58 C172 84 140 86 122 60 C106 36 76 36 58 60" fill="none" stroke="#F2B632" stroke-width="18" stroke-linecap="round"/>
+  <path d="M262 66 C240 36 212 36 192 62 C174 86 142 88 124 64 C108 42 78 42 60 64" fill="none" stroke="#D7262E" stroke-width="6" stroke-linecap="round" opacity=".85"/>
+  <!-- dorsal fins -->
+  <g fill="#D7262E" stroke="#9B1419" stroke-width=".8">
+    <path d="M236 40 l6 -12 l5 11z"/><path d="M214 36 l4 -13 l6 12z"/><path d="M150 76 l-2 13 l-7 -11z"/><path d="M128 66 l-6 12 l-5 -13z"/><path d="M84 42 l3 -12 l6 11z"/>
+  </g>
+  <!-- tail -->
+  <path d="M60 60 C44 70 34 60 30 48 C40 52 46 50 50 44 C46 58 56 62 64 56Z" fill="#D7262E" stroke="#9B1419" stroke-width="1"/>
+  <!-- head -->
+  <g transform="translate(262 58)">
+    <path d="M-4 -16 C-8 -30 -2 -34 4 -26" stroke="#F6D98A" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+    <path d="M8 -18 C8 -32 16 -34 18 -24" stroke="#F6D98A" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+    <path d="M-14 -6 C-6 -20 18 -20 26 -6 C32 4 30 16 20 20 L-6 18 C-16 14 -18 2 -14 -6Z" fill="#E23A3A" stroke="#9B1419" stroke-width="1.2"/>
+    <path d="M14 4 C26 2 36 6 36 12 C30 14 26 18 18 18 C12 18 10 10 14 4Z" fill="#F2B632" stroke="#B7791F" stroke-width="1"/>
+    <circle cx="31" cy="9" r="1.3" fill="#7F1D1D"/>
+    <path d="M16 16 Q24 24 34 18" stroke="#7F1D1D" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+    <path d="M22 19 q2 8 6 10" stroke="#D7262E" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <circle cx="8" cy="-2" r="6" fill="#fff" stroke="#7A4A12" stroke-width="1"/>
+    <circle cx="9.5" cy="-1.5" r="3.2" fill="#1F1B16"/><circle cx="10.6" cy="-2.8" r="1.1" fill="#fff"/>
+    <path d="M0 -9 Q8 -14 15 -9" stroke="#2E7D4F" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+    <path d="M-12 0 C-22 -4 -26 4 -20 8" stroke="#F6D98A" stroke-width="2" fill="none"/>
+    <path d="M-10 12 C-20 16 -22 8 -16 6" stroke="#F6D98A" stroke-width="2" fill="none"/>
+  </g>
+  <!-- pearl -->
+  <circle cx="296" cy="40" r="0" fill="#fff"/></svg></span></span>
                             <button type="button" onclick="openChangelog()" title="查看每期更新日誌" class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[10.5px] sm:text-xs font-mono font-semibold bg-[#EEF4EC] text-[#2C4A24] border border-[#C5D9C0] hover:bg-[#DDEBD8] shrink-0">
                                 <span class="w-1.5 h-1.5 rounded-full bg-[#4A5D44] animate-pulse"></span>
                                 更新：2026/12/21
@@ -546,52 +648,25 @@
         <section id="kpiMetricsSection" class="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4.5 mb-6">
             
             <!-- 1. 建案備查總數 -->
-            <div class="bg-[#FFFFFF] p-4 sm:p-5 rounded-2xl border border-[#DCD4C5] shadow-xs flex items-center justify-between transition-all duration-200">
+            <div class="kpi-sparse bg-[#FFFFFF] p-4 sm:p-5 rounded-2xl border border-[#DCD4C5] shadow-xs flex items-center justify-between transition-all duration-200">
                 <span class="cny-accent" aria-hidden="true"><svg viewBox="0 0 48 30" aria-hidden="true" focusable="false"><path d="M6 24 C2 24 1 19 5 17 C4 12 10 9 14 12 C16 6 25 5 28 10 C33 7 39 10 38 15 C44 15 46 21 41 24 Z" fill="#FBE3B0" stroke="#C8922A" stroke-width="1.3" stroke-linejoin="round"/><path d="M12 19 q3 -4 7 -1 M26 15 q4 -3 7 1" fill="none" stroke="#C8922A" stroke-width="1.1" stroke-linecap="round"/></svg></span>
-                <span class="cny-lion-peek" aria-hidden="true"><svg class="" viewBox="0 0 120 110" aria-hidden="true" focusable="false"><!-- mane -->
-  <g fill="#D7262E" stroke="#9B1419" stroke-width="1.2">
-    <circle cx="60" cy="58" r="46"/>
-  </g>
-  <g fill="#F2B632">
-    <circle cx="18" cy="40" r="9"/><circle cx="24" cy="22" r="9"/><circle cx="42" cy="12" r="9"/><circle cx="60" cy="9" r="9"/><circle cx="78" cy="12" r="9"/><circle cx="96" cy="22" r="9"/><circle cx="102" cy="40" r="9"/>
-    <circle cx="14" cy="62" r="9"/><circle cx="106" cy="62" r="9"/><circle cx="22" cy="84" r="9"/><circle cx="98" cy="84" r="9"/>
-  </g>
-  <g fill="#F7D36A" opacity=".9"><circle cx="42" cy="12" r="4"/><circle cx="78" cy="12" r="4"/><circle cx="24" cy="22" r="4"/><circle cx="96" cy="22" r="4"/></g>
-  <!-- ears -->
-  <ellipse cx="30" cy="36" rx="10" ry="8" transform="rotate(-30 30 36)" fill="#F4C04A" stroke="#B7791F" stroke-width="1.2"/>
-  <ellipse cx="90" cy="36" rx="10" ry="8" transform="rotate(30 90 36)" fill="#F4C04A" stroke="#B7791F" stroke-width="1.2"/>
-  <ellipse cx="30" cy="36" rx="5" ry="4" transform="rotate(-30 30 36)" fill="#E8556B"/>
-  <ellipse cx="90" cy="36" rx="5" ry="4" transform="rotate(30 90 36)" fill="#E8556B"/>
-  <!-- face -->
-  <path d="M60 24 C84 24 96 40 95 60 C94 80 80 94 60 94 C40 94 26 80 25 60 C24 40 36 24 60 24Z" fill="#F6C453" stroke="#B7791F" stroke-width="1.4"/>
-  <!-- forehead ornament -->
-  <path d="M60 26 L66 36 L60 44 L54 36Z" fill="#D7262E" stroke="#9B1419" stroke-width=".8"/>
-  <circle cx="60" cy="36" r="2" fill="#FFF1B8"/>
-  <!-- brows -->
-  <path d="M34 46 Q44 38 54 45" stroke="#2E7D4F" stroke-width="4" fill="none" stroke-linecap="round"/>
-  <path d="M66 45 Q76 38 86 46" stroke="#2E7D4F" stroke-width="4" fill="none" stroke-linecap="round"/>
-  <!-- eyes -->
-  <circle cx="44" cy="56" r="10" fill="#FFFFFF" stroke="#7A4A12" stroke-width="1.2"/>
-  <circle cx="76" cy="56" r="10" fill="#FFFFFF" stroke="#7A4A12" stroke-width="1.2"/>
-  <circle cx="45.5" cy="57" r="5.5" fill="#1F1B16"/>
-  <circle cx="74.5" cy="57" r="5.5" fill="#1F1B16"/>
-  <circle cx="47.5" cy="55" r="2" fill="#FFFFFF"/>
-  <circle cx="76.5" cy="55" r="2" fill="#FFFFFF"/>
-  <!-- nose -->
-  <path d="M54 68 Q60 64 66 68 Q64 74 60 74 Q56 74 54 68Z" fill="#D7262E" stroke="#9B1419" stroke-width=".8"/>
-  <!-- mouth -->
-  <path d="M42 78 Q60 92 78 78 Q60 84 42 78Z" fill="#B3121B" stroke="#7F1D1D" stroke-width="1"/>
-  <path d="M50 82 Q60 90 70 82 Q60 85 50 82Z" fill="#F28B82"/>
-  <rect x="52" y="79" width="4" height="4" rx="1" fill="#fff"/><rect x="64" y="79" width="4" height="4" rx="1" fill="#fff"/>
-  <!-- cheeks -->
-  <circle cx="35" cy="70" r="4.5" fill="#F28B82" opacity=".7"/>
-  <circle cx="85" cy="70" r="4.5" fill="#F28B82" opacity=".7"/>
-  <!-- chin fur -->
-  <path d="M40 94 Q60 106 80 94 Q70 100 60 100 Q50 100 40 94Z" fill="#FFFFFF" stroke="#D6CBB8" stroke-width=".8"/></svg></span>
+                <div class="cny-watermark" aria-hidden="true"><svg viewBox="0 0 40 92" aria-hidden="true" focusable="false">
+  <defs><radialGradient id="cnyWM1" cx="0.38" cy="0.35" r="0.75"><stop offset="0" stop-color="#F0524A"/><stop offset="0.6" stop-color="#D1242A"/><stop offset="1" stop-color="#9B1419"/></radialGradient></defs>
+  <line x1="20" y1="0" x2="20" y2="12" stroke="#8A5A12" stroke-width="1.4"/>
+  <rect x="12" y="11" width="16" height="4.5" rx="1.2" fill="#D9A93E" stroke="#A8741A" stroke-width=".6"/>
+  <ellipse cx="20" cy="36" rx="17" ry="20" fill="url(#cnyWM1)" stroke="#E8C36A" stroke-width="1"/>
+  <g stroke="#F2CF7A" stroke-width=".9" fill="none" opacity=".85"><path d="M13 17.5 Q10 36 13 54.5"/><path d="M20 16 V56"/><path d="M27 17.5 Q30 36 27 54.5"/></g>
+  <rect x="12" y="55" width="16" height="4.5" rx="1.2" fill="#D9A93E" stroke="#A8741A" stroke-width=".6"/>
+  <line x1="20" y1="59.5" x2="20" y2="66" stroke="#C8922A" stroke-width="1.2"/>
+  <circle cx="20" cy="67.5" r="2.4" fill="#E8C36A" stroke="#A8741A" stroke-width=".5"/>
+  <path d="M17.2 70 h5.6 l1.4 17 h-8.4 z" fill="#D9A93E"/>
+  <g stroke="#A8741A" stroke-width=".5"><path d="M18.4 71 v15.5"/><path d="M20 71 v16"/><path d="M21.6 71 v15.5"/></g>
+</svg></div>
                 
                 <div>
                     <p id="kpiLabelTotalCases" class="text-xs font-semibold text-[#6E675B] uppercase tracking-wider truncate max-w-[140px] sm:max-w-none">建案備查總數</p>
                     <h3 id="kpiTotalCases" class="text-2xl sm:text-3xl font-serif-tc font-bold text-[#1C1B18] mt-0.5">--</h3>
+                    <p id="kpiTownsSub" class="kpi-subline">涵蓋 -- 個鄉鎮市</p>
                 </div>
                 <div class="kpi-icon w-10 h-10 rounded-xl bg-[#F7EFE8] text-[#7A5338] flex items-center justify-center border border-[#DECDBE] shrink-0">
                     <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 21h19.5m-18-18v18m10.5-18v18m6-13.5V21M6.75 6.75h.75m-.75 3h.75m-.75 3h.75m3-9h.75m-.75 3h.75m-.75 3h.75M6.75 21v-3.75a1.5 1.5 0 011.5-1.5h1.5a1.5 1.5 0 011.5 1.5V21"/></svg>
@@ -625,11 +700,13 @@
             </div>
 
             <!-- 3. 實登平均單價 -->
-            <div class="bg-[#FFFFFF] p-4 sm:p-5 rounded-2xl border border-[#DCD4C5] shadow-xs flex items-center justify-between transition-all duration-200">
+            <div class="kpi-sparse bg-[#FFFFFF] p-4 sm:p-5 rounded-2xl border border-[#DCD4C5] shadow-xs flex items-center justify-between transition-all duration-200">
                 <span class="cny-accent" aria-hidden="true"><svg viewBox="0 0 48 30" aria-hidden="true" focusable="false"><path d="M4 17 C4 10 12 8 16 13 C19 6 29 6 32 13 C36 8 44 10 44 17 C44 24 36 27 24 27 C12 27 4 24 4 17 Z" fill="#E0B04A" stroke="#A8741A" stroke-width="1.2"/><ellipse cx="24" cy="14" rx="9" ry="5.5" fill="#F3CF74" stroke="#A8741A" stroke-width="1"/><path d="M8 19 q16 6 32 0" fill="none" stroke="#F8E3A1" stroke-width="1.2"/></svg></span>
+                <div class="cny-watermark" aria-hidden="true" style="width:64px;height:42px"><svg viewBox="0 0 48 30" aria-hidden="true" focusable="false"><path d="M4 17 C4 10 12 8 16 13 C19 6 29 6 32 13 C36 8 44 10 44 17 C44 24 36 27 24 27 C12 27 4 24 4 17 Z" fill="#E0B04A" stroke="#A8741A" stroke-width="1.2"/><ellipse cx="24" cy="14" rx="9" ry="5.5" fill="#F3CF74" stroke="#A8741A" stroke-width="1"/><path d="M8 19 q16 6 32 0" fill="none" stroke="#F8E3A1" stroke-width="1.2"/></svg></div>
                 <div>
                     <p id="kpiLabelAvgPrice" class="text-xs font-semibold text-[#6E675B] uppercase tracking-wider truncate max-w-[140px] sm:max-w-none">實登平均單價</p>
                     <h3 id="kpiAvgUnitPrice" class="text-2xl sm:text-3xl font-serif-tc font-bold text-[#7A5338] mt-0.5">--</h3>
+                    <p id="kpiPriceCasesSub" class="kpi-subline">共 -- 案有實登單價</p>
                 </div>
                 <div class="kpi-icon w-10 h-10 rounded-xl bg-[#F8F3E6] text-[#8C6D2B] flex items-center justify-center border border-[#E5D7B3] shrink-0">
                     <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6v12m-3-2.818l.879.659c1.171.879 3.07.879 4.242 0 1.172-.879 1.172-2.303 0-3.182C13.536 12.219 12.768 12 12 12c-.725 0-1.45-.22-2.003-.659-1.106-.879-1.106-2.303 0-3.182s2.9-.879 4.006 0l.415.33M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
@@ -222692,7 +222769,11 @@
             const labelHouseholds = document.getElementById('kpiLabelTotalHouseholds');
             if (labelHouseholds) labelHouseholds.innerText = isFiltered ? `${scopeText} 申報戶數` : '申報總戶數';
 
+            const townsSubEl = document.getElementById('kpiTownsSub');
+            if (townsSubEl) townsSubEl.innerText = '涵蓋 ' + new Set(list.map(p => p.town).filter(Boolean)).size + ' 個鄉鎮市';
             const validPrices = list.filter(p => p.salesStats?.avgPricePerPing > 0).map(p => p.salesStats.avgPricePerPing);
+            const priceCasesSubEl = document.getElementById('kpiPriceCasesSub');
+            if (priceCasesSubEl) priceCasesSubEl.innerText = '共 ' + validPrices.length.toLocaleString() + ' 案有實登單價';
             const avgPrice = validPrices.length > 0 ? (validPrices.reduce((a, b) => a + b, 0) / validPrices.length).toFixed(1) : '--';
             setKpiFigure('kpiAvgUnitPrice', (avgPrice !== '--') ? `${avgPrice} 萬/坪` : '--');
 
@@ -224992,53 +225073,5 @@
     })();
     </script>
     
-    
-    <canvas id="cnyPetals" aria-hidden="true"></canvas>
-    <script>
-    (function () {
-        try {
-            if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-            var c = document.getElementById('cnyPetals'); if (!c || !c.getContext) return;
-            var ctx = c.getContext('2d'), W = 0, H = 0, dpr = Math.min(window.devicePixelRatio || 1, 2), items = [], running = true, raf = 0;
-            function size() { W = window.innerWidth; H = window.innerHeight; c.width = W * dpr; c.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0); }
-            function make(top) {
-                var gold = Math.random() < 0.28;
-                return { gold: gold, x: Math.random() * W, y: top ? -12 : Math.random() * H, r: gold ? 1.2 + Math.random() * 1.6 : 3 + Math.random() * 3.2,
-                    s: 0.35 + Math.random() * 0.7, d: Math.random() * Math.PI * 2, rot: Math.random() * Math.PI * 2, vr: (Math.random() - 0.5) * 0.03,
-                    o: gold ? 0.45 + Math.random() * 0.4 : 0.45 + Math.random() * 0.35, hue: Math.random() < 0.5 ? '#E86A96' : '#D6336C' };
-            }
-            size();
-            var n = W < 640 ? 12 : 30;
-            for (var i = 0; i < n; i++) items.push(make(false));
-            window.addEventListener('resize', size);
-            document.addEventListener('visibilitychange', function () { running = !document.hidden; if (running) { cancelAnimationFrame(raf); raf = requestAnimationFrame(tick); } });
-            function petal(p) {
-                ctx.save(); ctx.translate(p.x, p.y); ctx.rotate(p.rot); ctx.globalAlpha = p.o;
-                ctx.fillStyle = p.hue; ctx.beginPath(); ctx.ellipse(0, 0, p.r * 0.62, p.r, 0, 0, 6.2832); ctx.fill();
-                ctx.fillStyle = 'rgba(255,220,230,0.55)'; ctx.beginPath(); ctx.ellipse(0, -p.r * 0.35, p.r * 0.22, p.r * 0.35, 0, 0, 6.2832); ctx.fill();
-                ctx.restore();
-            }
-            function glint(p) {
-                ctx.save(); ctx.translate(p.x, p.y); ctx.rotate(p.rot); ctx.globalAlpha = p.o * (0.6 + 0.4 * Math.sin(p.d * 3));
-                ctx.fillStyle = '#D9A93E'; ctx.beginPath();
-                var r = p.r * 1.8, k = r * 0.28;
-                ctx.moveTo(0, -r); ctx.lineTo(k, -k); ctx.lineTo(r, 0); ctx.lineTo(k, k); ctx.lineTo(0, r); ctx.lineTo(-k, k); ctx.lineTo(-r, 0); ctx.lineTo(-k, -k); ctx.closePath(); ctx.fill();
-                ctx.restore();
-            }
-            function tick() {
-                if (!running) return;
-                ctx.clearRect(0, 0, W, H);
-                for (var i = 0; i < items.length; i++) {
-                    var p = items[i];
-                    p.y += p.s; p.d += 0.012; p.rot += p.vr; p.x += Math.sin(p.d) * (p.gold ? 0.25 : 0.6);
-                    if (p.y > H + 12) items[i] = p = make(true);
-                    if (p.gold) glint(p); else petal(p);
-                }
-                raf = requestAnimationFrame(tick);
-            }
-            raf = requestAnimationFrame(tick);
-        } catch (e) { /* 裝飾效果，失敗不影響頁面 */ }
-    })();
-    </script>
 </body>
 </html>

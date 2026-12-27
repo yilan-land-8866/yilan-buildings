@@ -382,6 +382,43 @@ const CNY_CSS = `
         }
         @media (prefers-reduced-motion: reduce) { .cny-lantern.cny-cracker { animation: none !important; } }
         @media print { .cny-lion-peek, .cny-title-crackers { display: none !important; } }
+
+        /* 標題附近的舞龍舞獅（頁首內，不影響下方閱讀區） */
+        .cny-parade { display: inline-flex; align-items: center; gap: 2px; pointer-events: none; flex-shrink: 0; }
+        .cny-parade svg { display: block; height: auto; }
+        .cny-parade-lion { width: 40px; }
+        .cny-parade-dragon { width: 104px; }
+        .cny-parade-cracker { width: 15px; transform: rotate(8deg); }
+        .cny-parade-lion svg, .cny-parade-dragon svg, .cny-parade-cracker svg { width: 100%; }
+        .cny-parade-lion { animation: cnyBob 2.6s ease-in-out infinite; }
+        .cny-parade-dragon { animation: cnyBob 3.2s ease-in-out infinite; animation-delay: -1.2s; }
+        @keyframes cnyBob { 0%, 100% { transform: translateY(0) rotate(-2deg); } 50% { transform: translateY(-2px) rotate(2deg); } }
+        @media (max-width: 640px) {
+            .cny-parade { gap: 1px; margin-left: 0; }
+            .cny-parade-lion { width: 24px; }
+            .cny-parade-dragon { width: 58px; }
+            .cny-parade-cracker { display: none; }
+        }
+        @media (max-width: 374px) {
+            .cny-parade-lion { width: 20px; }
+            .cny-parade-dragon { width: 44px; }
+        }
+        @media (max-width: 359px) { .cny-parade-dragon { display: none; } }
+        @media (prefers-reduced-motion: reduce) { .cny-parade-lion, .cny-parade-dragon { animation: none !important; } }
+        @media print { .cny-parade, .cny-watermark { display: none !important; } }
+
+        /* 第 1、3 張數據卡：右下角淡色新年浮水印＋一行補充說明 */
+        .cny-watermark { position: absolute; right: 8px; bottom: 6px; width: 58px; height: 58px; opacity: 0.16; pointer-events: none; z-index: 0; }
+        .cny-watermark svg { display: block; width: 100%; height: 100%; }
+        body.cny #kpiMetricsSection > div > div:not(.kpi-icon):not(.cny-watermark):not(.cny-accent) { position: relative; z-index: 1; }
+        .kpi-subline { font-size: 11px; font-weight: 600; color: #8A7A62; margin-top: 1px; white-space: nowrap; }
+        @media (max-width: 639px) {
+            .cny-watermark { width: 46px; height: 46px; right: 6px; bottom: 5px; opacity: 0.17; }
+            #kpiMetricsSection h3 { font-size: 1.6rem; }
+            #kpiMetricsSection > div.kpi-sparse { align-items: center; }
+            #kpiMetricsSection > div.kpi-sparse h3 { font-size: 1.8rem; }
+            .kpi-subline { font-size: 0.7rem; line-height: 1.4; }
+        }
     </style>`;
 
 // 燈籠
@@ -792,6 +829,38 @@ const CNY_JS = `
         } catch (e) { /* 裝飾效果，失敗不影響頁面 */ }
     })();
     <\/script>`;
+
+const CNY_DRAGON_SVG = `<svg viewBox="24 20 276 80" aria-hidden="true" focusable="false"><!-- body -->
+  <path d="M262 62 C240 30 210 30 190 58 C172 84 140 86 122 60 C106 36 76 36 58 60" fill="none" stroke="#B7791F" stroke-width="22" stroke-linecap="round"/>
+  <path d="M262 62 C240 30 210 30 190 58 C172 84 140 86 122 60 C106 36 76 36 58 60" fill="none" stroke="#F2B632" stroke-width="18" stroke-linecap="round"/>
+  <path d="M262 66 C240 36 212 36 192 62 C174 86 142 88 124 64 C108 42 78 42 60 64" fill="none" stroke="#D7262E" stroke-width="6" stroke-linecap="round" opacity=".85"/>
+  <!-- dorsal fins -->
+  <g fill="#D7262E" stroke="#9B1419" stroke-width=".8">
+    <path d="M236 40 l6 -12 l5 11z"/><path d="M214 36 l4 -13 l6 12z"/><path d="M150 76 l-2 13 l-7 -11z"/><path d="M128 66 l-6 12 l-5 -13z"/><path d="M84 42 l3 -12 l6 11z"/>
+  </g>
+  <!-- tail -->
+  <path d="M60 60 C44 70 34 60 30 48 C40 52 46 50 50 44 C46 58 56 62 64 56Z" fill="#D7262E" stroke="#9B1419" stroke-width="1"/>
+  <!-- head -->
+  <g transform="translate(262 58)">
+    <path d="M-4 -16 C-8 -30 -2 -34 4 -26" stroke="#F6D98A" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+    <path d="M8 -18 C8 -32 16 -34 18 -24" stroke="#F6D98A" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+    <path d="M-14 -6 C-6 -20 18 -20 26 -6 C32 4 30 16 20 20 L-6 18 C-16 14 -18 2 -14 -6Z" fill="#E23A3A" stroke="#9B1419" stroke-width="1.2"/>
+    <path d="M14 4 C26 2 36 6 36 12 C30 14 26 18 18 18 C12 18 10 10 14 4Z" fill="#F2B632" stroke="#B7791F" stroke-width="1"/>
+    <circle cx="31" cy="9" r="1.3" fill="#7F1D1D"/>
+    <path d="M16 16 Q24 24 34 18" stroke="#7F1D1D" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+    <path d="M22 19 q2 8 6 10" stroke="#D7262E" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <circle cx="8" cy="-2" r="6" fill="#fff" stroke="#7A4A12" stroke-width="1"/>
+    <circle cx="9.5" cy="-1.5" r="3.2" fill="#1F1B16"/><circle cx="10.6" cy="-2.8" r="1.1" fill="#fff"/>
+    <path d="M0 -9 Q8 -14 15 -9" stroke="#2E7D4F" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+    <path d="M-12 0 C-22 -4 -26 4 -20 8" stroke="#F6D98A" stroke-width="2" fill="none"/>
+    <path d="M-10 12 C-20 16 -22 8 -16 6" stroke="#F6D98A" stroke-width="2" fill="none"/>
+  </g>
+  <!-- pearl -->
+  <circle cx="296" cy="40" r="0" fill="#fff"/></svg>`;
+const CNY_HEADER_PARADE = `<span class="cny-parade" aria-hidden="true"><span class="cny-parade-cracker">` + CNY_CRACKERS_SVG + `</span><span class="cny-parade-lion">` + CNY_LION_SVG + `</span><span class="cny-parade-dragon">` + CNY_DRAGON_SVG + `</span></span>`;
+
+const CNY_WM_LANTERN = `<div class="cny-watermark" aria-hidden="true">` + cnyLanternSvg('cnyWM1') + `</div>`;
+const CNY_WM_INGOT = `<div class="cny-watermark" aria-hidden="true" style="width:64px;height:42px">` + CNY_INGOT + `</div>`;
 
 function buildHTML(updateDate) {
     console.log('📄 [Step 3/4] 編譯產生 index.html 與 宜蘭建案檢索系統.html...');
@@ -1220,7 +1289,7 @@ const htmlTemplate = `<!DOCTYPE html>
                             <h1 class="text-base sm:text-2xl md:text-3xl font-serif-tc font-black tracking-tight sm:tracking-wide text-[#1C1B18] leading-tight truncate${CHRISTMAS_THEME ? ' pl-2 sm:pl-3 pt-1' : ''}">
                                 ${CHRISTMAS_THEME ? '<span class="xmas-title-wrap">' + XMAS_HAT_SVG + '宜蘭縣建案備查與實價登錄檢索</span>' : CNY_THEME ? '<span class="cny-title-wrap">' + CNY_PLUM_SVG + '宜蘭縣建案備查與實價登錄檢索</span>' : '宜蘭縣建案備查與實價登錄檢索'}
                             </h1>
-                            ${CHRISTMAS_THEME ? '<span class="xmas-greet hidden sm:inline-flex" title="祝您聖誕快樂、新年如意">🎄 聖誕快樂</span><span class="xg-header-tree" aria-hidden="true">' + XMAS_TREE_SVG + '</span>' : ''}${CNY_THEME ? CNY_TITLE_CRACKERS : ''}
+                            ${CHRISTMAS_THEME ? '<span class="xmas-greet hidden sm:inline-flex" title="祝您聖誕快樂、新年如意">🎄 聖誕快樂</span><span class="xg-header-tree" aria-hidden="true">' + XMAS_TREE_SVG + '</span>' : ''}${CNY_THEME ? CNY_HEADER_PARADE : ''}
                             <button type="button" onclick="openChangelog()" title="查看每期更新日誌" class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[10.5px] sm:text-xs font-mono font-semibold bg-[#EEF4EC] text-[#2C4A24] border border-[#C5D9C0] hover:bg-[#DDEBD8] shrink-0">
                                 <span class="w-1.5 h-1.5 rounded-full bg-[#4A5D44] animate-pulse"></span>
                                 更新：${updateDateStr}
@@ -1298,13 +1367,14 @@ const htmlTemplate = `<!DOCTYPE html>
         <section id="kpiMetricsSection" class="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4.5 mb-6">
             
             <!-- 1. 建案備查總數 -->
-            <div class="bg-[#FFFFFF] p-4 sm:p-5 rounded-2xl border border-[#DCD4C5] shadow-xs flex items-center justify-between transition-all duration-200">
+            <div class="kpi-sparse bg-[#FFFFFF] p-4 sm:p-5 rounded-2xl border border-[#DCD4C5] shadow-xs flex items-center justify-between transition-all duration-200">
                 ${CNY_THEME ? CNY_ACCENTS[0] : ''}
-                ${CNY_THEME ? CNY_LION_PEEK : ''}
+                ${CNY_THEME ? CNY_WM_LANTERN : ''}
                 ${CHRISTMAS_THEME ? XMAS_PEEK_DEER : ''}
                 <div>
                     <p id="kpiLabelTotalCases" class="text-xs font-semibold text-[#6E675B] uppercase tracking-wider truncate max-w-[140px] sm:max-w-none">建案備查總數</p>
                     <h3 id="kpiTotalCases" class="text-2xl sm:text-3xl font-serif-tc font-bold text-[#1C1B18] mt-0.5">--</h3>
+                    <p id="kpiTownsSub" class="kpi-subline">涵蓋 -- 個鄉鎮市</p>
                 </div>
                 <div class="kpi-icon w-10 h-10 rounded-xl bg-[#F7EFE8] text-[#7A5338] flex items-center justify-center border border-[#DECDBE] shrink-0">
                     <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 21h19.5m-18-18v18m10.5-18v18m6-13.5V21M6.75 6.75h.75m-.75 3h.75m-.75 3h.75m3-9h.75m-.75 3h.75m-.75 3h.75M6.75 21v-3.75a1.5 1.5 0 011.5-1.5h1.5a1.5 1.5 0 011.5 1.5V21"/></svg>
@@ -1327,11 +1397,13 @@ const htmlTemplate = `<!DOCTYPE html>
             </div>
 
             <!-- 3. 實登平均單價 -->
-            <div class="bg-[#FFFFFF] p-4 sm:p-5 rounded-2xl border border-[#DCD4C5] shadow-xs flex items-center justify-between transition-all duration-200">
+            <div class="kpi-sparse bg-[#FFFFFF] p-4 sm:p-5 rounded-2xl border border-[#DCD4C5] shadow-xs flex items-center justify-between transition-all duration-200">
                 ${CNY_THEME ? CNY_ACCENTS[2] : ''}
+                ${CNY_THEME ? CNY_WM_INGOT : ''}
                 <div>
                     <p id="kpiLabelAvgPrice" class="text-xs font-semibold text-[#6E675B] uppercase tracking-wider truncate max-w-[140px] sm:max-w-none">實登平均單價</p>
                     <h3 id="kpiAvgUnitPrice" class="text-2xl sm:text-3xl font-serif-tc font-bold text-[#7A5338] mt-0.5">--</h3>
+                    <p id="kpiPriceCasesSub" class="kpi-subline">共 -- 案有實登單價</p>
                 </div>
                 <div class="kpi-icon w-10 h-10 rounded-xl bg-[#F8F3E6] text-[#8C6D2B] flex items-center justify-center border border-[#E5D7B3] shrink-0">
                     <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6v12m-3-2.818l.879.659c1.171.879 3.07.879 4.242 0 1.172-.879 1.172-2.303 0-3.182C13.536 12.219 12.768 12 12 12c-.725 0-1.45-.22-2.003-.659-1.106-.879-1.106-2.303 0-3.182s2.9-.879 4.006 0l.415.33M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
@@ -2799,7 +2871,11 @@ const htmlTemplate = `<!DOCTYPE html>
             const labelHouseholds = document.getElementById('kpiLabelTotalHouseholds');
             if (labelHouseholds) labelHouseholds.innerText = isFiltered ? \`\${scopeText} 申報戶數\` : '申報總戶數';
 
+            const townsSubEl = document.getElementById('kpiTownsSub');
+            if (townsSubEl) townsSubEl.innerText = '涵蓋 ' + new Set(list.map(p => p.town).filter(Boolean)).size + ' 個鄉鎮市';
             const validPrices = list.filter(p => p.salesStats?.avgPricePerPing > 0).map(p => p.salesStats.avgPricePerPing);
+            const priceCasesSubEl = document.getElementById('kpiPriceCasesSub');
+            if (priceCasesSubEl) priceCasesSubEl.innerText = '共 ' + validPrices.length.toLocaleString() + ' 案有實登單價';
             const avgPrice = validPrices.length > 0 ? (validPrices.reduce((a, b) => a + b, 0) / validPrices.length).toFixed(1) : '--';
             setKpiFigure('kpiAvgUnitPrice', (avgPrice !== '--') ? \`\${avgPrice} 萬/坪\` : '--');
 
@@ -5099,7 +5175,6 @@ const htmlTemplate = `<!DOCTYPE html>
     })();
     </script>
     ${CHRISTMAS_THEME ? XMAS_JS : ''}
-    ${CNY_THEME ? CNY_JS : ''}
 </body>
 </html>`;
 
