@@ -2339,7 +2339,7 @@ const htmlTemplate = `<!DOCTYPE html>
                         <span id="modalPlanBadge" class="px-2.5 py-0.5 text-xs font-bold rounded-full bg-[#38342D] text-[#D5CEC2] border border-[#544F45]"></span>
                         <span id="modalNumberCode" class="text-xs text-[#A8A090] font-mono"></span>
                     </div>
-                    <h2 id="modalCaseName" class="text-xl sm:text-2xl font-serif-tc font-black tracking-wide text-[#FAF8F5]"></h2>
+                    <h2 id="modalCaseName" class="text-2xl sm:text-3xl leading-snug font-serif-tc font-black tracking-wide text-[#FAF8F5] break-words"></h2>
                     <p id="modalBuilderHeader" class="text-xs sm:text-sm text-[#D5CEC2] font-medium mt-1"></p>
                 </div>
                 <button onclick="closeModal()" class="text-[#A8A090] hover:text-[#FAF8F5] p-1.5 rounded-xl hover:bg-[#38342D] transition">
@@ -3254,7 +3254,7 @@ const htmlTemplate = `<!DOCTYPE html>
                         </div>
 
                         <!-- Case Name -->
-                        <h4 class="text-base sm:text-lg font-serif-tc font-black text-[#1C1B18] tracking-wide mb-1 hover:text-[#7A5338] transition flex items-center gap-1.5">
+                        <h4 class="text-xl sm:text-[22px] leading-snug font-serif-tc font-black text-[#1C1B18] tracking-wide mb-1 hover:text-[#7A5338] transition flex items-center gap-1.5">
                             \${escapeHtml(p.caseName || '未命名建案')}
                         </h4>
 
