@@ -304,6 +304,44 @@
             #cnyPetals, .cny-lanterns, .cny-accent, .cny-footer-scene, .cny-greet, .cny-plum-title { display: none !important; }
             body.cny > header::after, body.cny > footer::before { display: none !important; }
         }
+
+        /* 鞭炮、舞獅、標題旁小鞭炮 */
+        .cny-lantern.cny-cracker { width: 24px; }
+        .cny-lantern.cny-cracker svg, .cny-title-crackers { display: block; height: auto; }
+        .cny-title-crackers { display: none; width: 13px; pointer-events: none; margin-left: 1px; flex-shrink: 0; }
+        .cny-lion-peek { position: absolute; right: 64px; top: -24px; width: 46px; pointer-events: none; z-index: 2; filter: drop-shadow(0 2px 2px rgba(127,29,29,.15)); }
+        .cny-lion-peek svg { display: block; width: 100%; height: auto; }
+        @media (max-width: 640px) {
+            .cny-title-crackers { display: block; }
+            .cny-lion-peek { display: none; }
+        }
+        @media (prefers-reduced-motion: reduce) { .cny-lantern.cny-cracker { animation: none !important; } }
+        @media print { .cny-lion-peek, .cny-title-crackers { display: none !important; } }
+    </style>
+    <style id="layoutPolishCss">
+        /* 版面與字級比例優化：分頁鈕、數據卡、排行榜說明避免不美觀的換行 */
+        #tabSearchBtn, #tabBuildersBtn, #tabStatsBtn, #tabUpdateBtn { white-space: nowrap; }
+        .kpi-unit { font-size: 0.58em; font-weight: 700; margin-left: 0.18em; letter-spacing: 0; }
+        #kpiOverallSalesRate { white-space: nowrap; }
+        #kpiMetricsSection h3 { white-space: nowrap; }
+        @media (max-width: 639px) {
+            #tabSearchBtn, #tabBuildersBtn, #tabStatsBtn, #tabUpdateBtn { padding-left: 0.25rem; padding-right: 0.25rem; gap: 0.25rem; font-size: 0.8125rem; min-height: 2.25rem; }
+            #tabTopPill { display: none; }
+            #kpiMetricsSection { align-items: stretch; }
+            #kpiMetricsSection > div { padding: 0.75rem 0.8rem 0.8rem; align-items: flex-start; }
+            #kpiMetricsSection > div > .kpi-icon { display: none; }
+            #kpiMetricsSection > div > div:not(.kpi-icon) { min-width: 0; width: 100%; }
+            #kpiMetricsSection h3 { font-size: 1.4rem; line-height: 1.25; margin-top: 0.15rem; }
+            #kpiMetricsSection p, #kpiMetricsSection .kpi-sold-label { letter-spacing: 0; }
+            .kpi-sold-label { flex-wrap: wrap; row-gap: 0.2rem; }
+            .kpi-sold-label > #kpiLabelSoldUnits { flex-basis: 100%; white-space: nowrap; }
+            #kpiOverallSalesRate { margin-left: 0 !important; }
+            #kpiTotalHouseholdsSub, #kpiCancelSub { font-size: 0.7rem; line-height: 1.4; }
+            .kpi-paren { display: block; }
+        }
+        @media (max-width: 359px) {
+            #tabSearchBtn svg, #tabBuildersBtn svg, #tabStatsBtn svg, #tabUpdateBtn svg { display: none; }
+        }
     </style>
 </head>
 <body class="antialiased min-h-screen flex flex-col selection:bg-[#DCD3C3] selection:text-[#1C1B18] cny">
@@ -323,30 +361,58 @@
   <circle cx="20" cy="67.5" r="2.4" fill="#E8C36A" stroke="#A8741A" stroke-width=".5"/>
   <path d="M17.2 70 h5.6 l1.4 17 h-8.4 z" fill="#D9A93E"/>
   <g stroke="#A8741A" stroke-width=".5"><path d="M18.4 71 v15.5"/><path d="M20 71 v16"/><path d="M21.6 71 v15.5"/></g>
-</svg></span><span class="cny-lantern l2"><svg viewBox="0 0 40 92" aria-hidden="true" focusable="false">
-  <defs><radialGradient id="cnyLG2" cx="0.38" cy="0.35" r="0.75"><stop offset="0" stop-color="#F0524A"/><stop offset="0.6" stop-color="#D1242A"/><stop offset="1" stop-color="#9B1419"/></radialGradient></defs>
-  <line x1="20" y1="0" x2="20" y2="12" stroke="#8A5A12" stroke-width="1.4"/>
-  <rect x="12" y="11" width="16" height="4.5" rx="1.2" fill="#D9A93E" stroke="#A8741A" stroke-width=".6"/>
-  <ellipse cx="20" cy="36" rx="17" ry="20" fill="url(#cnyLG2)" stroke="#E8C36A" stroke-width="1"/>
-  <g stroke="#F2CF7A" stroke-width=".9" fill="none" opacity=".85"><path d="M13 17.5 Q10 36 13 54.5"/><path d="M20 16 V56"/><path d="M27 17.5 Q30 36 27 54.5"/></g>
-  <rect x="12" y="55" width="16" height="4.5" rx="1.2" fill="#D9A93E" stroke="#A8741A" stroke-width=".6"/>
-  <line x1="20" y1="59.5" x2="20" y2="66" stroke="#C8922A" stroke-width="1.2"/>
-  <circle cx="20" cy="67.5" r="2.4" fill="#E8C36A" stroke="#A8741A" stroke-width=".5"/>
-  <path d="M17.2 70 h5.6 l1.4 17 h-8.4 z" fill="#D9A93E"/>
-  <g stroke="#A8741A" stroke-width=".5"><path d="M18.4 71 v15.5"/><path d="M20 71 v16"/><path d="M21.6 71 v15.5"/></g>
-</svg></span>
-  <span class="cny-lantern r2"><svg viewBox="0 0 40 92" aria-hidden="true" focusable="false">
-  <defs><radialGradient id="cnyLG3" cx="0.38" cy="0.35" r="0.75"><stop offset="0" stop-color="#F0524A"/><stop offset="0.6" stop-color="#D1242A"/><stop offset="1" stop-color="#9B1419"/></radialGradient></defs>
-  <line x1="20" y1="0" x2="20" y2="12" stroke="#8A5A12" stroke-width="1.4"/>
-  <rect x="12" y="11" width="16" height="4.5" rx="1.2" fill="#D9A93E" stroke="#A8741A" stroke-width=".6"/>
-  <ellipse cx="20" cy="36" rx="17" ry="20" fill="url(#cnyLG3)" stroke="#E8C36A" stroke-width="1"/>
-  <g stroke="#F2CF7A" stroke-width=".9" fill="none" opacity=".85"><path d="M13 17.5 Q10 36 13 54.5"/><path d="M20 16 V56"/><path d="M27 17.5 Q30 36 27 54.5"/></g>
-  <rect x="12" y="55" width="16" height="4.5" rx="1.2" fill="#D9A93E" stroke="#A8741A" stroke-width=".6"/>
-  <line x1="20" y1="59.5" x2="20" y2="66" stroke="#C8922A" stroke-width="1.2"/>
-  <circle cx="20" cy="67.5" r="2.4" fill="#E8C36A" stroke="#A8741A" stroke-width=".5"/>
-  <path d="M17.2 70 h5.6 l1.4 17 h-8.4 z" fill="#D9A93E"/>
-  <g stroke="#A8741A" stroke-width=".5"><path d="M18.4 71 v15.5"/><path d="M20 71 v16"/><path d="M21.6 71 v15.5"/></g>
-</svg></span><span class="cny-lantern r1"><svg viewBox="0 0 40 92" aria-hidden="true" focusable="false">
+</svg></span><span class="cny-lantern l2 cny-cracker"><svg class="" viewBox="0 0 40 120" aria-hidden="true" focusable="false"><line x1="20" y1="0" x2="20" y2="14" stroke="#8A5A12" stroke-width="1.4"/>
+  <circle cx="20" cy="15" r="3" fill="#E8C36A" stroke="#A8741A" stroke-width=".6"/>
+  <path d="M20 18 V112" stroke="#8A5A12" stroke-width="1.2"/>
+  <g stroke="#7F1D1D" stroke-width=".7">
+    <rect x="9" y="20" width="8" height="16" rx="2" fill="#D7262E" transform="rotate(-18 13 28)"/>
+    <rect x="23" y="26" width="8" height="16" rx="2" fill="#E23A3A" transform="rotate(18 27 34)"/>
+    <rect x="9" y="38" width="8" height="16" rx="2" fill="#E23A3A" transform="rotate(-18 13 46)"/>
+    <rect x="23" y="44" width="8" height="16" rx="2" fill="#D7262E" transform="rotate(18 27 52)"/>
+    <rect x="9" y="56" width="8" height="16" rx="2" fill="#D7262E" transform="rotate(-18 13 64)"/>
+    <rect x="23" y="62" width="8" height="16" rx="2" fill="#E23A3A" transform="rotate(18 27 70)"/>
+    <rect x="9" y="74" width="8" height="16" rx="2" fill="#E23A3A" transform="rotate(-18 13 82)"/>
+    <rect x="23" y="80" width="8" height="16" rx="2" fill="#D7262E" transform="rotate(18 27 88)"/>
+  </g>
+  <g fill="#F6D98A">
+    <rect x="9" y="26" width="8" height="2.4" transform="rotate(-18 13 28)"/>
+    <rect x="23" y="32" width="8" height="2.4" transform="rotate(18 27 34)"/>
+    <rect x="9" y="44" width="8" height="2.4" transform="rotate(-18 13 46)"/>
+    <rect x="23" y="50" width="8" height="2.4" transform="rotate(18 27 52)"/>
+    <rect x="9" y="62" width="8" height="2.4" transform="rotate(-18 13 64)"/>
+    <rect x="23" y="68" width="8" height="2.4" transform="rotate(18 27 70)"/>
+    <rect x="9" y="80" width="8" height="2.4" transform="rotate(-18 13 82)"/>
+    <rect x="23" y="86" width="8" height="2.4" transform="rotate(18 27 88)"/>
+  </g>
+  <path d="M18 110 h4 l1 8 h-6z" fill="#D9A93E"/>
+  <g fill="#F2B632"><path d="M6 100 l1.5 3 3 .4-2.2 2 .6 3-2.9-1.6-2.9 1.6.6-3-2.2-2 3-.4z" transform="scale(.7) translate(2 40)"/></g>
+  <circle cx="33" cy="104" r="1.6" fill="#F2B632"/><circle cx="7" cy="98" r="1.3" fill="#F6D98A"/><circle cx="30" cy="14" r="1.4" fill="#F2B632"/></svg></span>
+  <span class="cny-lantern r2 cny-cracker"><svg class="" viewBox="0 0 40 120" aria-hidden="true" focusable="false"><line x1="20" y1="0" x2="20" y2="14" stroke="#8A5A12" stroke-width="1.4"/>
+  <circle cx="20" cy="15" r="3" fill="#E8C36A" stroke="#A8741A" stroke-width=".6"/>
+  <path d="M20 18 V112" stroke="#8A5A12" stroke-width="1.2"/>
+  <g stroke="#7F1D1D" stroke-width=".7">
+    <rect x="9" y="20" width="8" height="16" rx="2" fill="#D7262E" transform="rotate(-18 13 28)"/>
+    <rect x="23" y="26" width="8" height="16" rx="2" fill="#E23A3A" transform="rotate(18 27 34)"/>
+    <rect x="9" y="38" width="8" height="16" rx="2" fill="#E23A3A" transform="rotate(-18 13 46)"/>
+    <rect x="23" y="44" width="8" height="16" rx="2" fill="#D7262E" transform="rotate(18 27 52)"/>
+    <rect x="9" y="56" width="8" height="16" rx="2" fill="#D7262E" transform="rotate(-18 13 64)"/>
+    <rect x="23" y="62" width="8" height="16" rx="2" fill="#E23A3A" transform="rotate(18 27 70)"/>
+    <rect x="9" y="74" width="8" height="16" rx="2" fill="#E23A3A" transform="rotate(-18 13 82)"/>
+    <rect x="23" y="80" width="8" height="16" rx="2" fill="#D7262E" transform="rotate(18 27 88)"/>
+  </g>
+  <g fill="#F6D98A">
+    <rect x="9" y="26" width="8" height="2.4" transform="rotate(-18 13 28)"/>
+    <rect x="23" y="32" width="8" height="2.4" transform="rotate(18 27 34)"/>
+    <rect x="9" y="44" width="8" height="2.4" transform="rotate(-18 13 46)"/>
+    <rect x="23" y="50" width="8" height="2.4" transform="rotate(18 27 52)"/>
+    <rect x="9" y="62" width="8" height="2.4" transform="rotate(-18 13 64)"/>
+    <rect x="23" y="68" width="8" height="2.4" transform="rotate(18 27 70)"/>
+    <rect x="9" y="80" width="8" height="2.4" transform="rotate(-18 13 82)"/>
+    <rect x="23" y="86" width="8" height="2.4" transform="rotate(18 27 88)"/>
+  </g>
+  <path d="M18 110 h4 l1 8 h-6z" fill="#D9A93E"/>
+  <g fill="#F2B632"><path d="M6 100 l1.5 3 3 .4-2.2 2 .6 3-2.9-1.6-2.9 1.6.6-3-2.2-2 3-.4z" transform="scale(.7) translate(2 40)"/></g>
+  <circle cx="33" cy="104" r="1.6" fill="#F2B632"/><circle cx="7" cy="98" r="1.3" fill="#F6D98A"/><circle cx="30" cy="14" r="1.4" fill="#F2B632"/></svg></span><span class="cny-lantern r1"><svg viewBox="0 0 40 92" aria-hidden="true" focusable="false">
   <defs><radialGradient id="cnyLG4" cx="0.38" cy="0.35" r="0.75"><stop offset="0" stop-color="#F0524A"/><stop offset="0.6" stop-color="#D1242A"/><stop offset="1" stop-color="#9B1419"/></radialGradient></defs>
   <line x1="20" y1="0" x2="20" y2="12" stroke="#8A5A12" stroke-width="1.4"/>
   <rect x="12" y="11" width="16" height="4.5" rx="1.2" fill="#D9A93E" stroke="#A8741A" stroke-width=".6"/>
@@ -377,7 +443,32 @@
   <g fill="#A8741A"><circle cx="20" cy="17.6" r=".8"/><circle cx="22.3" cy="21" r=".8"/><circle cx="17.7" cy="21" r=".8"/></g>
 </svg>宜蘭縣建案備查與實價登錄檢索</span>
                             </h1>
-                            <span class="cny-greet hidden sm:inline-flex" title="恭賀新喜，迎春納福"><svg viewBox="0 0 20 26" aria-hidden="true" focusable="false"><line x1="10" y1="0" x2="10" y2="4" stroke="#F6D98A" stroke-width="1.2"/><rect x="6" y="3.5" width="8" height="2" rx=".6" fill="#F6D98A"/><ellipse cx="10" cy="12.5" rx="8" ry="7" fill="#F0524A" stroke="#F6D98A" stroke-width=".8"/><rect x="6" y="19" width="8" height="2" rx=".6" fill="#F6D98A"/><path d="M8.5 21.5 h3 l.6 4.5 h-4.2z" fill="#F6D98A"/></svg>恭賀新喜</span>
+                            <svg class="cny-title-crackers" viewBox="0 0 40 120" aria-hidden="true" focusable="false"><line x1="20" y1="0" x2="20" y2="14" stroke="#8A5A12" stroke-width="1.4"/>
+  <circle cx="20" cy="15" r="3" fill="#E8C36A" stroke="#A8741A" stroke-width=".6"/>
+  <path d="M20 18 V112" stroke="#8A5A12" stroke-width="1.2"/>
+  <g stroke="#7F1D1D" stroke-width=".7">
+    <rect x="9" y="20" width="8" height="16" rx="2" fill="#D7262E" transform="rotate(-18 13 28)"/>
+    <rect x="23" y="26" width="8" height="16" rx="2" fill="#E23A3A" transform="rotate(18 27 34)"/>
+    <rect x="9" y="38" width="8" height="16" rx="2" fill="#E23A3A" transform="rotate(-18 13 46)"/>
+    <rect x="23" y="44" width="8" height="16" rx="2" fill="#D7262E" transform="rotate(18 27 52)"/>
+    <rect x="9" y="56" width="8" height="16" rx="2" fill="#D7262E" transform="rotate(-18 13 64)"/>
+    <rect x="23" y="62" width="8" height="16" rx="2" fill="#E23A3A" transform="rotate(18 27 70)"/>
+    <rect x="9" y="74" width="8" height="16" rx="2" fill="#E23A3A" transform="rotate(-18 13 82)"/>
+    <rect x="23" y="80" width="8" height="16" rx="2" fill="#D7262E" transform="rotate(18 27 88)"/>
+  </g>
+  <g fill="#F6D98A">
+    <rect x="9" y="26" width="8" height="2.4" transform="rotate(-18 13 28)"/>
+    <rect x="23" y="32" width="8" height="2.4" transform="rotate(18 27 34)"/>
+    <rect x="9" y="44" width="8" height="2.4" transform="rotate(-18 13 46)"/>
+    <rect x="23" y="50" width="8" height="2.4" transform="rotate(18 27 52)"/>
+    <rect x="9" y="62" width="8" height="2.4" transform="rotate(-18 13 64)"/>
+    <rect x="23" y="68" width="8" height="2.4" transform="rotate(18 27 70)"/>
+    <rect x="9" y="80" width="8" height="2.4" transform="rotate(-18 13 82)"/>
+    <rect x="23" y="86" width="8" height="2.4" transform="rotate(18 27 88)"/>
+  </g>
+  <path d="M18 110 h4 l1 8 h-6z" fill="#D9A93E"/>
+  <g fill="#F2B632"><path d="M6 100 l1.5 3 3 .4-2.2 2 .6 3-2.9-1.6-2.9 1.6.6-3-2.2-2 3-.4z" transform="scale(.7) translate(2 40)"/></g>
+  <circle cx="33" cy="104" r="1.6" fill="#F2B632"/><circle cx="7" cy="98" r="1.3" fill="#F6D98A"/><circle cx="30" cy="14" r="1.4" fill="#F2B632"/></svg>
                             <button type="button" onclick="openChangelog()" title="查看每期更新日誌" class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[10.5px] sm:text-xs font-mono font-semibold bg-[#EEF4EC] text-[#2C4A24] border border-[#C5D9C0] hover:bg-[#DDEBD8] shrink-0">
                                 <span class="w-1.5 h-1.5 rounded-full bg-[#4A5D44] animate-pulse"></span>
                                 更新：2026/12/21
@@ -428,7 +519,7 @@
                     <button id="tabUpdateBtn" onclick="switchView('update')" class="px-2 sm:px-4 py-1.5 sm:py-2.5 text-xs sm:text-sm font-semibold rounded-lg sm:rounded-xl text-[#38342D] hover:bg-[#EAE4D8] border border-[#DCD4C5] bg-[#FFFFFF] flex items-center justify-center gap-1 sm:gap-1.5 transition">
                         <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#C98A2C]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M16.5 18.75h-9m9 0a3 3 0 013 3h-15a3 3 0 013-3m9 0v-3.375c0-.621-.503-1.125-1.125-1.125h-.871M7.5 18.75v-3.375c0-.621.504-1.125 1.125-1.125h.872m5.007 0H9.496m5.007 0a2.25 2.25 0 002.25-2.25V5.25A2.25 2.25 0 0014.503 3H9.496a2.25 2.25 0 00-2.25 2.25v7.875a2.25 2.25 0 002.25 2.25z"/></svg>
                         <span>排行榜</span>
-                        <span class="px-1 py-0.2 rounded-full text-[9px] font-mono font-bold bg-[#FEF3C7] text-[#92400E] ml-0.5 border border-[#FDE68A]">TOP</span>
+                        <span id="tabTopPill" class="px-1 py-0.2 rounded-full text-[9px] font-mono font-bold bg-[#FEF3C7] text-[#92400E] ml-0.5 border border-[#FDE68A]">TOP</span>
                     </button>
 
                     <!-- Desktop Export Excel Button -->
@@ -457,12 +548,52 @@
             <!-- 1. 建案備查總數 -->
             <div class="bg-[#FFFFFF] p-4 sm:p-5 rounded-2xl border border-[#DCD4C5] shadow-xs flex items-center justify-between transition-all duration-200">
                 <span class="cny-accent" aria-hidden="true"><svg viewBox="0 0 48 30" aria-hidden="true" focusable="false"><path d="M6 24 C2 24 1 19 5 17 C4 12 10 9 14 12 C16 6 25 5 28 10 C33 7 39 10 38 15 C44 15 46 21 41 24 Z" fill="#FBE3B0" stroke="#C8922A" stroke-width="1.3" stroke-linejoin="round"/><path d="M12 19 q3 -4 7 -1 M26 15 q4 -3 7 1" fill="none" stroke="#C8922A" stroke-width="1.1" stroke-linecap="round"/></svg></span>
+                <span class="cny-lion-peek" aria-hidden="true"><svg class="" viewBox="0 0 120 110" aria-hidden="true" focusable="false"><!-- mane -->
+  <g fill="#D7262E" stroke="#9B1419" stroke-width="1.2">
+    <circle cx="60" cy="58" r="46"/>
+  </g>
+  <g fill="#F2B632">
+    <circle cx="18" cy="40" r="9"/><circle cx="24" cy="22" r="9"/><circle cx="42" cy="12" r="9"/><circle cx="60" cy="9" r="9"/><circle cx="78" cy="12" r="9"/><circle cx="96" cy="22" r="9"/><circle cx="102" cy="40" r="9"/>
+    <circle cx="14" cy="62" r="9"/><circle cx="106" cy="62" r="9"/><circle cx="22" cy="84" r="9"/><circle cx="98" cy="84" r="9"/>
+  </g>
+  <g fill="#F7D36A" opacity=".9"><circle cx="42" cy="12" r="4"/><circle cx="78" cy="12" r="4"/><circle cx="24" cy="22" r="4"/><circle cx="96" cy="22" r="4"/></g>
+  <!-- ears -->
+  <ellipse cx="30" cy="36" rx="10" ry="8" transform="rotate(-30 30 36)" fill="#F4C04A" stroke="#B7791F" stroke-width="1.2"/>
+  <ellipse cx="90" cy="36" rx="10" ry="8" transform="rotate(30 90 36)" fill="#F4C04A" stroke="#B7791F" stroke-width="1.2"/>
+  <ellipse cx="30" cy="36" rx="5" ry="4" transform="rotate(-30 30 36)" fill="#E8556B"/>
+  <ellipse cx="90" cy="36" rx="5" ry="4" transform="rotate(30 90 36)" fill="#E8556B"/>
+  <!-- face -->
+  <path d="M60 24 C84 24 96 40 95 60 C94 80 80 94 60 94 C40 94 26 80 25 60 C24 40 36 24 60 24Z" fill="#F6C453" stroke="#B7791F" stroke-width="1.4"/>
+  <!-- forehead ornament -->
+  <path d="M60 26 L66 36 L60 44 L54 36Z" fill="#D7262E" stroke="#9B1419" stroke-width=".8"/>
+  <circle cx="60" cy="36" r="2" fill="#FFF1B8"/>
+  <!-- brows -->
+  <path d="M34 46 Q44 38 54 45" stroke="#2E7D4F" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M66 45 Q76 38 86 46" stroke="#2E7D4F" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <!-- eyes -->
+  <circle cx="44" cy="56" r="10" fill="#FFFFFF" stroke="#7A4A12" stroke-width="1.2"/>
+  <circle cx="76" cy="56" r="10" fill="#FFFFFF" stroke="#7A4A12" stroke-width="1.2"/>
+  <circle cx="45.5" cy="57" r="5.5" fill="#1F1B16"/>
+  <circle cx="74.5" cy="57" r="5.5" fill="#1F1B16"/>
+  <circle cx="47.5" cy="55" r="2" fill="#FFFFFF"/>
+  <circle cx="76.5" cy="55" r="2" fill="#FFFFFF"/>
+  <!-- nose -->
+  <path d="M54 68 Q60 64 66 68 Q64 74 60 74 Q56 74 54 68Z" fill="#D7262E" stroke="#9B1419" stroke-width=".8"/>
+  <!-- mouth -->
+  <path d="M42 78 Q60 92 78 78 Q60 84 42 78Z" fill="#B3121B" stroke="#7F1D1D" stroke-width="1"/>
+  <path d="M50 82 Q60 90 70 82 Q60 85 50 82Z" fill="#F28B82"/>
+  <rect x="52" y="79" width="4" height="4" rx="1" fill="#fff"/><rect x="64" y="79" width="4" height="4" rx="1" fill="#fff"/>
+  <!-- cheeks -->
+  <circle cx="35" cy="70" r="4.5" fill="#F28B82" opacity=".7"/>
+  <circle cx="85" cy="70" r="4.5" fill="#F28B82" opacity=".7"/>
+  <!-- chin fur -->
+  <path d="M40 94 Q60 106 80 94 Q70 100 60 100 Q50 100 40 94Z" fill="#FFFFFF" stroke="#D6CBB8" stroke-width=".8"/></svg></span>
                 
                 <div>
                     <p id="kpiLabelTotalCases" class="text-xs font-semibold text-[#6E675B] uppercase tracking-wider truncate max-w-[140px] sm:max-w-none">建案備查總數</p>
                     <h3 id="kpiTotalCases" class="text-2xl sm:text-3xl font-serif-tc font-bold text-[#1C1B18] mt-0.5">--</h3>
                 </div>
-                <div class="w-10 h-10 rounded-xl bg-[#F7EFE8] text-[#7A5338] flex items-center justify-center border border-[#DECDBE] shrink-0">
+                <div class="kpi-icon w-10 h-10 rounded-xl bg-[#F7EFE8] text-[#7A5338] flex items-center justify-center border border-[#DECDBE] shrink-0">
                     <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 21h19.5m-18-18v18m10.5-18v18m6-13.5V21M6.75 6.75h.75m-.75 3h.75m-.75 3h.75m3-9h.75m-.75 3h.75m-.75 3h.75M6.75 21v-3.75a1.5 1.5 0 011.5-1.5h1.5a1.5 1.5 0 011.5 1.5V21"/></svg>
                 </div>
             </div>
@@ -482,13 +613,13 @@
   <g stroke="#A8741A" stroke-width=".5"><path d="M18.4 71 v15.5"/><path d="M20 71 v16"/><path d="M21.6 71 v15.5"/></g>
 </svg></span>
                 <div>
-                    <p class="text-xs font-semibold text-[#6E675B] uppercase tracking-wider flex items-center gap-1">
+                    <p class="kpi-sold-label text-xs font-semibold text-[#6E675B] uppercase tracking-wider flex items-center gap-1">
                         <span id="kpiLabelSoldUnits">實登已售總戶數</span>
                         <span id="kpiOverallSalesRate" class="text-[11px] font-bold text-[#4A5D44] bg-[#EEF4EC] px-1.5 py-0.2 rounded-md transition-all">--%</span>
                     </p>
                     <h3 id="kpiTotalSoldUnits" class="text-2xl sm:text-3xl font-serif-tc font-bold text-[#4A5D44] mt-0.5">--</h3>
                 </div>
-                <div class="w-10 h-10 rounded-xl bg-[#EEF4EC] text-[#4A5D44] flex items-center justify-center border border-[#C9DAC5] shrink-0">
+                <div class="kpi-icon w-10 h-10 rounded-xl bg-[#EEF4EC] text-[#4A5D44] flex items-center justify-center border border-[#C9DAC5] shrink-0">
                     <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
                 </div>
             </div>
@@ -500,7 +631,7 @@
                     <p id="kpiLabelAvgPrice" class="text-xs font-semibold text-[#6E675B] uppercase tracking-wider truncate max-w-[140px] sm:max-w-none">實登平均單價</p>
                     <h3 id="kpiAvgUnitPrice" class="text-2xl sm:text-3xl font-serif-tc font-bold text-[#7A5338] mt-0.5">--</h3>
                 </div>
-                <div class="w-10 h-10 rounded-xl bg-[#F8F3E6] text-[#8C6D2B] flex items-center justify-center border border-[#E5D7B3] shrink-0">
+                <div class="kpi-icon w-10 h-10 rounded-xl bg-[#F8F3E6] text-[#8C6D2B] flex items-center justify-center border border-[#E5D7B3] shrink-0">
                     <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6v12m-3-2.818l.879.659c1.171.879 3.07.879 4.242 0 1.172-.879 1.172-2.303 0-3.182C13.536 12.219 12.768 12 12 12c-.725 0-1.45-.22-2.003-.659-1.106-.879-1.106-2.303 0-3.182s2.9-.879 4.006 0l.415.33M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
                 </div>
             </div>
@@ -515,7 +646,7 @@
                     <p id="kpiTotalHouseholdsSub" class="text-[11px] text-[#4A5D44] font-semibold">已銷售 -- 戶</p>
                     <p id="kpiCancelSub" class="text-[11px] text-[#9B3B2F] font-semibold">解約 -- 戶</p>
                 </div>
-                <div class="w-10 h-10 rounded-xl bg-[#EEF3F7] text-[#3D5266] flex items-center justify-center border border-[#C5D5E2] shrink-0">
+                <div class="kpi-icon w-10 h-10 rounded-xl bg-[#EEF3F7] text-[#3D5266] flex items-center justify-center border border-[#C5D5E2] shrink-0">
                     <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8.25 21v-4.875c0-.621.504-1.125 1.125-1.125h5.25c.621 0 1.125.504 1.125 1.125V21m0 0h4.5V3.545M12.75 21h7.5V10.75M2.25 21h1.5m18 0h-18M2.25 9l4.5-1.636M18.75 3l-1.5.545m0 6.205l3 1m1.5.5l-1.5-.5M6.75 7.364V3h-3v6M12 3v18"/></svg>
                 </div>
             </div>
@@ -1212,7 +1343,7 @@
                             <span>十大熱銷建案排行榜</span>
                         </h3>
                         <p class="text-xs text-[#6E675B] mt-0.5 font-medium">
-                            統計期間：<b class="font-mono">115/06/21</b> 起至本期資料（以本站更新日 115/12/21 回推 6 個月），取期間內實價登錄去化量（不含車位）最多之十大建案
+                            統計期間：<b class="font-mono">115/06/21</b> 起至本期資料（以本站更新日 115/12/21 回推 6 個月），取期間內實價登錄去化量<span class="whitespace-nowrap">（不含車位）</span>最多之十大建案
                         </p>
                     </div>
                     <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-mono font-bold bg-[#EEF4EC] text-[#2C4A24] border border-[#C5D9C0]">
@@ -1419,30 +1550,83 @@
     <footer class="bg-[#FFFFFF] border-t border-[#DCD4C5] py-6 mt-12 text-center text-xs text-[#6E675B] no-print space-y-1">
         
         <div class="cny-footer-scene" aria-hidden="true">
-<svg class="scene" viewBox="0 0 520 120" focusable="false">
+<svg class="scene" viewBox="0 0 640 130" focusable="false">
   <defs><radialGradient id="cnyFLg" cx="0.38" cy="0.35" r="0.75"><stop offset="0" stop-color="#F0524A"/><stop offset="0.6" stop-color="#D1242A"/><stop offset="1" stop-color="#9B1419"/></radialGradient></defs>
   <!-- 祥雲 -->
   <g fill="#FBE3B0" stroke="#C8922A" stroke-width="1.4" stroke-linejoin="round" opacity=".95">
-    <path d="M150 40 C144 40 143 33 149 31 C148 24 156 21 161 25 C164 17 176 16 180 23 C187 19 195 23 193 30 C201 30 203 38 196 40 Z"/>
-    <path d="M330 34 C325 34 324 28 329 26 C328 20 335 17 339 21 C342 14 352 13 355 19 C361 16 368 19 366 25 C373 25 375 32 369 34 Z"/>
+    <path d="M236 22 C230 22 229 15 235 13 C234 6 242 3 247 7 C250 -1 262 -2 266 5 C273 1 281 5 279 12 C287 12 289 20 282 22 Z"/>
+    <path d="M372 20 C367 20 366 14 371 12 C370 6 377 3 381 7 C384 0 394 -1 397 5 C403 2 410 5 408 11 C415 11 417 18 411 20 Z"/>
   </g>
-  <g fill="none" stroke="#C8922A" stroke-width="1.1" stroke-linecap="round"><path d="M160 34 q4 -4 8 -1 M180 28 q4 -3 7 1"/><path d="M338 28 q3 -3 7 -1"/></g>
-  <!-- 左：梅花枝 -->
-  <g>
-    <path d="M10 112 C40 100 60 86 92 70 C112 60 128 44 150 30" stroke="#5E3418" stroke-width="4" fill="none" stroke-linecap="round"/>
-    <path d="M62 86 C70 72 66 58 74 46" stroke="#5E3418" stroke-width="2.6" fill="none" stroke-linecap="round"/>
-    <path d="M104 64 C118 66 128 76 142 78" stroke="#5E3418" stroke-width="2.4" fill="none" stroke-linecap="round"/>
-    <g fill="#D6336C" stroke="#A61E4D" stroke-width=".6">
-      <g transform="translate(150 30)"><circle cx="0" cy="-7" r="5.2"/><circle cx="6.6" cy="-2" r="5.2"/><circle cx="4" cy="6" r="5.2"/><circle cx="-4" cy="6" r="5.2"/><circle cx="-6.6" cy="-2" r="5.2"/></g>
-      <g transform="translate(74 44) scale(.85)"><circle cx="0" cy="-7" r="5.2"/><circle cx="6.6" cy="-2" r="5.2"/><circle cx="4" cy="6" r="5.2"/><circle cx="-4" cy="6" r="5.2"/><circle cx="-6.6" cy="-2" r="5.2"/></g>
-      <g transform="translate(142 80) scale(.9)"><circle cx="0" cy="-7" r="5.2"/><circle cx="6.6" cy="-2" r="5.2"/><circle cx="4" cy="6" r="5.2"/><circle cx="-4" cy="6" r="5.2"/><circle cx="-6.6" cy="-2" r="5.2"/></g>
-      <g transform="translate(112 60) scale(.7)"><circle cx="0" cy="-7" r="5.2"/><circle cx="6.6" cy="-2" r="5.2"/><circle cx="4" cy="6" r="5.2"/><circle cx="-4" cy="6" r="5.2"/><circle cx="-6.6" cy="-2" r="5.2"/></g>
-    </g>
-    <g fill="#F6D98A"><circle cx="150" cy="30" r="2.4"/><circle cx="74" cy="44" r="2"/><circle cx="142" cy="80" r="2.1"/><circle cx="112" cy="60" r="1.7"/></g>
-    <g fill="#F4A6C1"><circle cx="50" cy="104" r="3"/><circle cx="170" cy="100" r="2.6"/><circle cx="128" cy="108" r="2.4"/></g>
+  <!-- 左：鞭炮 -->
+  <g transform="translate(8 4) scale(0.95)"><line x1="20" y1="0" x2="20" y2="14" stroke="#8A5A12" stroke-width="1.4"/>
+  <circle cx="20" cy="15" r="3" fill="#E8C36A" stroke="#A8741A" stroke-width=".6"/>
+  <path d="M20 18 V112" stroke="#8A5A12" stroke-width="1.2"/>
+  <g stroke="#7F1D1D" stroke-width=".7">
+    <rect x="9" y="20" width="8" height="16" rx="2" fill="#D7262E" transform="rotate(-18 13 28)"/>
+    <rect x="23" y="26" width="8" height="16" rx="2" fill="#E23A3A" transform="rotate(18 27 34)"/>
+    <rect x="9" y="38" width="8" height="16" rx="2" fill="#E23A3A" transform="rotate(-18 13 46)"/>
+    <rect x="23" y="44" width="8" height="16" rx="2" fill="#D7262E" transform="rotate(18 27 52)"/>
+    <rect x="9" y="56" width="8" height="16" rx="2" fill="#D7262E" transform="rotate(-18 13 64)"/>
+    <rect x="23" y="62" width="8" height="16" rx="2" fill="#E23A3A" transform="rotate(18 27 70)"/>
+    <rect x="9" y="74" width="8" height="16" rx="2" fill="#E23A3A" transform="rotate(-18 13 82)"/>
+    <rect x="23" y="80" width="8" height="16" rx="2" fill="#D7262E" transform="rotate(18 27 88)"/>
   </g>
-  <!-- 中：一對燈籠 -->
-  <g transform="translate(222 0)">
+  <g fill="#F6D98A">
+    <rect x="9" y="26" width="8" height="2.4" transform="rotate(-18 13 28)"/>
+    <rect x="23" y="32" width="8" height="2.4" transform="rotate(18 27 34)"/>
+    <rect x="9" y="44" width="8" height="2.4" transform="rotate(-18 13 46)"/>
+    <rect x="23" y="50" width="8" height="2.4" transform="rotate(18 27 52)"/>
+    <rect x="9" y="62" width="8" height="2.4" transform="rotate(-18 13 64)"/>
+    <rect x="23" y="68" width="8" height="2.4" transform="rotate(18 27 70)"/>
+    <rect x="9" y="80" width="8" height="2.4" transform="rotate(-18 13 82)"/>
+    <rect x="23" y="86" width="8" height="2.4" transform="rotate(18 27 88)"/>
+  </g>
+  <path d="M18 110 h4 l1 8 h-6z" fill="#D9A93E"/>
+  <g fill="#F2B632"><path d="M6 100 l1.5 3 3 .4-2.2 2 .6 3-2.9-1.6-2.9 1.6.6-3-2.2-2 3-.4z" transform="scale(.7) translate(2 40)"/></g>
+  <circle cx="33" cy="104" r="1.6" fill="#F2B632"/><circle cx="7" cy="98" r="1.3" fill="#F6D98A"/><circle cx="30" cy="14" r="1.4" fill="#F2B632"/></g>
+  <!-- 舞獅 -->
+  <g transform="translate(52 22) scale(0.92)"><!-- mane -->
+  <g fill="#D7262E" stroke="#9B1419" stroke-width="1.2">
+    <circle cx="60" cy="58" r="46"/>
+  </g>
+  <g fill="#F2B632">
+    <circle cx="18" cy="40" r="9"/><circle cx="24" cy="22" r="9"/><circle cx="42" cy="12" r="9"/><circle cx="60" cy="9" r="9"/><circle cx="78" cy="12" r="9"/><circle cx="96" cy="22" r="9"/><circle cx="102" cy="40" r="9"/>
+    <circle cx="14" cy="62" r="9"/><circle cx="106" cy="62" r="9"/><circle cx="22" cy="84" r="9"/><circle cx="98" cy="84" r="9"/>
+  </g>
+  <g fill="#F7D36A" opacity=".9"><circle cx="42" cy="12" r="4"/><circle cx="78" cy="12" r="4"/><circle cx="24" cy="22" r="4"/><circle cx="96" cy="22" r="4"/></g>
+  <!-- ears -->
+  <ellipse cx="30" cy="36" rx="10" ry="8" transform="rotate(-30 30 36)" fill="#F4C04A" stroke="#B7791F" stroke-width="1.2"/>
+  <ellipse cx="90" cy="36" rx="10" ry="8" transform="rotate(30 90 36)" fill="#F4C04A" stroke="#B7791F" stroke-width="1.2"/>
+  <ellipse cx="30" cy="36" rx="5" ry="4" transform="rotate(-30 30 36)" fill="#E8556B"/>
+  <ellipse cx="90" cy="36" rx="5" ry="4" transform="rotate(30 90 36)" fill="#E8556B"/>
+  <!-- face -->
+  <path d="M60 24 C84 24 96 40 95 60 C94 80 80 94 60 94 C40 94 26 80 25 60 C24 40 36 24 60 24Z" fill="#F6C453" stroke="#B7791F" stroke-width="1.4"/>
+  <!-- forehead ornament -->
+  <path d="M60 26 L66 36 L60 44 L54 36Z" fill="#D7262E" stroke="#9B1419" stroke-width=".8"/>
+  <circle cx="60" cy="36" r="2" fill="#FFF1B8"/>
+  <!-- brows -->
+  <path d="M34 46 Q44 38 54 45" stroke="#2E7D4F" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M66 45 Q76 38 86 46" stroke="#2E7D4F" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <!-- eyes -->
+  <circle cx="44" cy="56" r="10" fill="#FFFFFF" stroke="#7A4A12" stroke-width="1.2"/>
+  <circle cx="76" cy="56" r="10" fill="#FFFFFF" stroke="#7A4A12" stroke-width="1.2"/>
+  <circle cx="45.5" cy="57" r="5.5" fill="#1F1B16"/>
+  <circle cx="74.5" cy="57" r="5.5" fill="#1F1B16"/>
+  <circle cx="47.5" cy="55" r="2" fill="#FFFFFF"/>
+  <circle cx="76.5" cy="55" r="2" fill="#FFFFFF"/>
+  <!-- nose -->
+  <path d="M54 68 Q60 64 66 68 Q64 74 60 74 Q56 74 54 68Z" fill="#D7262E" stroke="#9B1419" stroke-width=".8"/>
+  <!-- mouth -->
+  <path d="M42 78 Q60 92 78 78 Q60 84 42 78Z" fill="#B3121B" stroke="#7F1D1D" stroke-width="1"/>
+  <path d="M50 82 Q60 90 70 82 Q60 85 50 82Z" fill="#F28B82"/>
+  <rect x="52" y="79" width="4" height="4" rx="1" fill="#fff"/><rect x="64" y="79" width="4" height="4" rx="1" fill="#fff"/>
+  <!-- cheeks -->
+  <circle cx="35" cy="70" r="4.5" fill="#F28B82" opacity=".7"/>
+  <circle cx="85" cy="70" r="4.5" fill="#F28B82" opacity=".7"/>
+  <!-- chin fur -->
+  <path d="M40 94 Q60 106 80 94 Q70 100 60 100 Q50 100 40 94Z" fill="#FFFFFF" stroke="#D6CBB8" stroke-width=".8"/></g>
+  <!-- 燈籠（左） -->
+  <g transform="translate(176 0)">
     <line x1="20" y1="0" x2="20" y2="14" stroke="#8A5A12" stroke-width="1.4"/>
     <rect x="12" y="13" width="16" height="4.5" rx="1.2" fill="#D9A93E" stroke="#A8741A" stroke-width=".6"/>
     <ellipse cx="20" cy="38" rx="18" ry="20" fill="url(#cnyFLg)" stroke="#E8C36A" stroke-width="1"/>
@@ -1453,31 +1637,85 @@
     <circle cx="20" cy="69.5" r="2.3" fill="#E8C36A"/>
     <path d="M17.2 72 h5.6 l1.3 16 h-8.2 z" fill="#D9A93E"/>
   </g>
-  <g transform="translate(262 0)">
-    <line x1="20" y1="0" x2="20" y2="8" stroke="#8A5A12" stroke-width="1.4"/>
-    <rect x="13" y="7" width="14" height="4" rx="1.2" fill="#D9A93E" stroke="#A8741A" stroke-width=".6"/>
-    <ellipse cx="20" cy="29" rx="15" ry="17" fill="url(#cnyFLg)" stroke="#E8C36A" stroke-width="1"/>
-    <g stroke="#F2CF7A" stroke-width=".9" fill="none" opacity=".85"><path d="M13 14 Q10 29 13 44"/><path d="M27 14 Q30 29 27 44"/></g>
-    <text x="20" y="34" text-anchor="middle" font-size="13" font-weight="700" fill="#F8DD8C" font-family="serif">福</text>
-    <rect x="13" y="45" width="14" height="4" rx="1.2" fill="#D9A93E" stroke="#A8741A" stroke-width=".6"/>
-    <line x1="20" y1="49" x2="20" y2="55" stroke="#C8922A" stroke-width="1.2"/>
-    <circle cx="20" cy="56.5" r="2.1" fill="#E8C36A"/>
-    <path d="M17.5 59 h5 l1.2 14 h-7.4 z" fill="#D9A93E"/>
+  <!-- 舞龍 -->
+  <g transform="translate(222 22) scale(0.72)"><!-- body -->
+  <path d="M262 62 C240 30 210 30 190 58 C172 84 140 86 122 60 C106 36 76 36 58 60" fill="none" stroke="#B7791F" stroke-width="22" stroke-linecap="round"/>
+  <path d="M262 62 C240 30 210 30 190 58 C172 84 140 86 122 60 C106 36 76 36 58 60" fill="none" stroke="#F2B632" stroke-width="18" stroke-linecap="round"/>
+  <path d="M262 66 C240 36 212 36 192 62 C174 86 142 88 124 64 C108 42 78 42 60 64" fill="none" stroke="#D7262E" stroke-width="6" stroke-linecap="round" opacity=".85"/>
+  <!-- dorsal fins -->
+  <g fill="#D7262E" stroke="#9B1419" stroke-width=".8">
+    <path d="M236 40 l6 -12 l5 11z"/><path d="M214 36 l4 -13 l6 12z"/><path d="M150 76 l-2 13 l-7 -11z"/><path d="M128 66 l-6 12 l-5 -13z"/><path d="M84 42 l3 -12 l6 11z"/>
   </g>
-  <!-- 右：金元寶與梅花、祥雲 -->
-  <g transform="translate(380 70)">
+  <!-- tail -->
+  <path d="M60 60 C44 70 34 60 30 48 C40 52 46 50 50 44 C46 58 56 62 64 56Z" fill="#D7262E" stroke="#9B1419" stroke-width="1"/>
+  <!-- head -->
+  <g transform="translate(262 58)">
+    <path d="M-4 -16 C-8 -30 -2 -34 4 -26" stroke="#F6D98A" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+    <path d="M8 -18 C8 -32 16 -34 18 -24" stroke="#F6D98A" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+    <path d="M-14 -6 C-6 -20 18 -20 26 -6 C32 4 30 16 20 20 L-6 18 C-16 14 -18 2 -14 -6Z" fill="#E23A3A" stroke="#9B1419" stroke-width="1.2"/>
+    <path d="M14 4 C26 2 36 6 36 12 C30 14 26 18 18 18 C12 18 10 10 14 4Z" fill="#F2B632" stroke="#B7791F" stroke-width="1"/>
+    <circle cx="31" cy="9" r="1.3" fill="#7F1D1D"/>
+    <path d="M16 16 Q24 24 34 18" stroke="#7F1D1D" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+    <path d="M22 19 q2 8 6 10" stroke="#D7262E" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <circle cx="8" cy="-2" r="6" fill="#fff" stroke="#7A4A12" stroke-width="1"/>
+    <circle cx="9.5" cy="-1.5" r="3.2" fill="#1F1B16"/><circle cx="10.6" cy="-2.8" r="1.1" fill="#fff"/>
+    <path d="M0 -9 Q8 -14 15 -9" stroke="#2E7D4F" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+    <path d="M-12 0 C-22 -4 -26 4 -20 8" stroke="#F6D98A" stroke-width="2" fill="none"/>
+    <path d="M-10 12 C-20 16 -22 8 -16 6" stroke="#F6D98A" stroke-width="2" fill="none"/>
+  </g>
+  <!-- pearl -->
+  <circle cx="296" cy="40" r="0" fill="#fff"/></g>
+  <!-- 燈籠（右） -->
+  <g transform="translate(444 0)">
+    <line x1="20" y1="0" x2="20" y2="10" stroke="#8A5A12" stroke-width="1.4"/>
+    <rect x="13" y="9" width="14" height="4" rx="1.2" fill="#D9A93E" stroke="#A8741A" stroke-width=".6"/>
+    <ellipse cx="20" cy="31" rx="16" ry="18" fill="url(#cnyFLg)" stroke="#E8C36A" stroke-width="1"/>
+    <g stroke="#F2CF7A" stroke-width=".9" fill="none" opacity=".85"><path d="M13 16 Q10 31 13 46"/><path d="M27 16 Q30 31 27 46"/></g>
+    <text x="20" y="36" text-anchor="middle" font-size="13" font-weight="700" fill="#F8DD8C" font-family="serif">福</text>
+    <rect x="13" y="48" width="14" height="4" rx="1.2" fill="#D9A93E" stroke="#A8741A" stroke-width=".6"/>
+    <line x1="20" y1="52" x2="20" y2="58" stroke="#C8922A" stroke-width="1.2"/>
+    <circle cx="20" cy="59.5" r="2.1" fill="#E8C36A"/>
+    <path d="M17.5 62 h5 l1.2 14 h-7.4 z" fill="#D9A93E"/>
+  </g>
+  <!-- 金元寶 -->
+  <g transform="translate(486 84)">
     <path d="M4 17 C4 8 14 6 18 12 C22 4 34 4 38 12 C42 6 52 8 52 17 C52 26 42 30 28 30 C14 30 4 26 4 17 Z" fill="#E0B04A" stroke="#A8741A" stroke-width="1.3"/>
     <ellipse cx="28" cy="13" rx="11" ry="6.5" fill="#F3CF74" stroke="#A8741A" stroke-width="1.1"/>
     <path d="M9 20 q19 7 38 0" fill="none" stroke="#F8E3A1" stroke-width="1.4"/>
   </g>
-  <g transform="translate(452 62) scale(.8)" fill="#D6336C" stroke="#A61E4D" stroke-width=".6"><circle cx="0" cy="-7" r="5.2"/><circle cx="6.6" cy="-2" r="5.2"/><circle cx="4" cy="6" r="5.2"/><circle cx="-4" cy="6" r="5.2"/><circle cx="-6.6" cy="-2" r="5.2"/><circle cx="0" cy="0" r="2.6" fill="#F6D98A" stroke="none"/></g>
-  <g transform="translate(440 92)" fill="#FBE3B0" stroke="#C8922A" stroke-width="1.3" stroke-linejoin="round"><path d="M6 22 C2 22 1 17 5 15 C4 10 10 7 14 10 C16 4 25 3 28 8 C33 5 39 8 38 13 C44 13 46 19 41 22 Z"/></g>
-  <line x1="20" y1="114" x2="500" y2="114" stroke="#E8C36A" stroke-width="1" opacity=".7"/>
+  <!-- 右：鞭炮 -->
+  <g transform="translate(592 4) scale(0.95)"><line x1="20" y1="0" x2="20" y2="14" stroke="#8A5A12" stroke-width="1.4"/>
+  <circle cx="20" cy="15" r="3" fill="#E8C36A" stroke="#A8741A" stroke-width=".6"/>
+  <path d="M20 18 V112" stroke="#8A5A12" stroke-width="1.2"/>
+  <g stroke="#7F1D1D" stroke-width=".7">
+    <rect x="9" y="20" width="8" height="16" rx="2" fill="#D7262E" transform="rotate(-18 13 28)"/>
+    <rect x="23" y="26" width="8" height="16" rx="2" fill="#E23A3A" transform="rotate(18 27 34)"/>
+    <rect x="9" y="38" width="8" height="16" rx="2" fill="#E23A3A" transform="rotate(-18 13 46)"/>
+    <rect x="23" y="44" width="8" height="16" rx="2" fill="#D7262E" transform="rotate(18 27 52)"/>
+    <rect x="9" y="56" width="8" height="16" rx="2" fill="#D7262E" transform="rotate(-18 13 64)"/>
+    <rect x="23" y="62" width="8" height="16" rx="2" fill="#E23A3A" transform="rotate(18 27 70)"/>
+    <rect x="9" y="74" width="8" height="16" rx="2" fill="#E23A3A" transform="rotate(-18 13 82)"/>
+    <rect x="23" y="80" width="8" height="16" rx="2" fill="#D7262E" transform="rotate(18 27 88)"/>
+  </g>
+  <g fill="#F6D98A">
+    <rect x="9" y="26" width="8" height="2.4" transform="rotate(-18 13 28)"/>
+    <rect x="23" y="32" width="8" height="2.4" transform="rotate(18 27 34)"/>
+    <rect x="9" y="44" width="8" height="2.4" transform="rotate(-18 13 46)"/>
+    <rect x="23" y="50" width="8" height="2.4" transform="rotate(18 27 52)"/>
+    <rect x="9" y="62" width="8" height="2.4" transform="rotate(-18 13 64)"/>
+    <rect x="23" y="68" width="8" height="2.4" transform="rotate(18 27 70)"/>
+    <rect x="9" y="80" width="8" height="2.4" transform="rotate(-18 13 82)"/>
+    <rect x="23" y="86" width="8" height="2.4" transform="rotate(18 27 88)"/>
+  </g>
+  <path d="M18 110 h4 l1 8 h-6z" fill="#D9A93E"/>
+  <g fill="#F2B632"><path d="M6 100 l1.5 3 3 .4-2.2 2 .6 3-2.9-1.6-2.9 1.6.6-3-2.2-2 3-.4z" transform="scale(.7) translate(2 40)"/></g>
+  <circle cx="33" cy="104" r="1.6" fill="#F2B632"/><circle cx="7" cy="98" r="1.3" fill="#F6D98A"/><circle cx="30" cy="14" r="1.4" fill="#F2B632"/></g>
+  <g fill="#F4A6C1"><circle cx="160" cy="112" r="2.6"/><circle cx="470" cy="118" r="2.4"/></g>
+  <line x1="20" y1="124" x2="620" y2="124" stroke="#E8C36A" stroke-width="1" opacity=".7"/>
 </svg>
-<div class="cny-footer-wish">恭賀新喜<span>❖</span>萬事如意</div>
 </div>
         <p class="font-serif-tc font-bold text-[#38342D] tracking-wide">宜蘭縣建案備查與實價登錄銷售檢索系統</p>
-        <p class="text-xs text-[#7A7366]">資料來源：內政部不動產交易實價查詢服務網 ＆ 經濟部商工登記資料庫 · 最新更新日期：<b class="text-[#2C4A24] font-mono font-bold">2026/12/21</b></p>
+        <p class="text-xs text-[#7A7366]">資料來源：內政部不動產交易實價查詢服務網 ＆ 經濟部商工登記資料庫 · <span class="whitespace-nowrap">最新更新日期：<b class="text-[#2C4A24] font-mono font-bold">2026/12/21</b></span></p>
     </footer>
 
     <!-- DETAIL MODAL -->
@@ -222397,15 +222635,24 @@
             }
         });
 
+        // 數據卡數字與單位分開：單位字級較小，比例較協調
+        function setKpiFigure(id, text) {
+            const el = document.getElementById(id);
+            if (!el) return;
+            const m = String(text).match(/^(.*?)\s+(筆|戶|萬\/坪)$/);
+            if (!m) { el.textContent = text; return; }
+            el.innerHTML = '<span class="kpi-num">' + m[1] + '</span><span class="kpi-unit">' + m[2] + '</span>';
+        }
+
         function updateDynamicKPIs(data) {
             const list = data || filteredProjects || allProjects;
             const totalCases = list.length;
-            document.getElementById('kpiTotalCases').innerText = totalCases.toLocaleString() + ' 筆';
+            setKpiFigure('kpiTotalCases', totalCases.toLocaleString() + ' 筆');
             
             const totalPlannedUnits = list.reduce((acc, p) => acc + (p.household || 0), 0);
             const totalSold = list.reduce((acc, p) => acc + (p.salesStats?.soldUnits || 0), 0);
             
-            document.getElementById('kpiTotalSoldUnits').innerText = totalSold.toLocaleString() + ' 戶';
+            setKpiFigure('kpiTotalSoldUnits', totalSold.toLocaleString() + ' 戶');
             const rateVal = totalPlannedUnits > 0 ? ((totalSold / totalPlannedUnits) * 100).toFixed(1) : '0';
 
             // Determine active scope label
@@ -222447,14 +222694,14 @@
 
             const validPrices = list.filter(p => p.salesStats?.avgPricePerPing > 0).map(p => p.salesStats.avgPricePerPing);
             const avgPrice = validPrices.length > 0 ? (validPrices.reduce((a, b) => a + b, 0) / validPrices.length).toFixed(1) : '--';
-            document.getElementById('kpiAvgUnitPrice').innerText = (avgPrice !== '--') ? `${avgPrice} 萬/坪` : '--';
+            setKpiFigure('kpiAvgUnitPrice', (avgPrice !== '--') ? `${avgPrice} 萬/坪` : '--');
 
-            document.getElementById('kpiTotalHouseholds').innerText = totalPlannedUnits.toLocaleString() + ' 戶';
-            document.getElementById('kpiTotalHouseholdsSub').innerText = `已銷售 ${totalSold.toLocaleString()} 戶 (佔 ${rateVal}%)`;
+            setKpiFigure('kpiTotalHouseholds', totalPlannedUnits.toLocaleString() + ' 戶');
+            document.getElementById('kpiTotalHouseholdsSub').innerHTML = `已銷售 ${totalSold.toLocaleString()} 戶 <span class="kpi-paren">(佔 ${rateVal}%)</span>`;
             const cFull = list.reduce((a, p) => a + ((p.cancelStats && p.cancelStats.full) || 0), 0);
             const cPart = list.reduce((a, p) => a + ((p.cancelStats && p.cancelStats.partial) || 0), 0);
             const cancelSubEl = document.getElementById('kpiCancelSub');
-            if (cancelSubEl) cancelSubEl.innerText = '解約 ' + (cFull + cPart).toLocaleString() + ' 戶（全部 ' + cFull + '・部分 ' + cPart + '）';
+            if (cancelSubEl) cancelSubEl.innerHTML = '解約 ' + (cFull + cPart).toLocaleString() + ' 戶<span class="kpi-paren">（全部 ' + cFull + '・部分 ' + cPart + '）</span>';
         }
 
         function buildTownPills() {
