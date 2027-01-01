@@ -39506,13 +39506,13 @@
   },
   {
     "id": 98,
-    "numberCode": "VPRNMLKLNHHGFDG78CG",
+    "numberCode": "XPRNMLKLNHHGFDG98CG",
     "town": "宜蘭市",
     "caseName": "水硯",
     "location": "環河路",
     "builder": "昇築建設有限公司",
-    "household": 42,
-    "householdRaw": "42",
+    "household": 43,
+    "householdRaw": "43",
     "useZoning": "住宅區",
     "zoningInfo": {
       "planType": "都市計畫內 (都市土地)",
@@ -39530,7 +39530,7 @@
     "normalizedUse": "住商用 (含店面)",
     "mainMaterial": "鋼筋混凝土(RC)",
     "normalizedMaterial": "鋼筋混凝土(RC)",
-    "sellingPeriod": "自售:1110615~1141231;代銷:1110615~1151231;",
+    "sellingPeriod": "自售:無;代銷:1110615~1160630;",
     "mainLand": "乾門一段413地號",
     "allLands": [
       "乾門一段413地號",
@@ -39563,16 +39563,16 @@
         "adDate": "2022-04-27"
       }
     ],
-    "searchTokens": "宜蘭市 水硯 環河路 昇築建設有限公司 住宅區 g3:店鋪，h2:集合住宅 鋼筋混凝土(rc) 建管建字第00261號 乾門一段413地號 自售:1110615~1141231;代銷:1110615~1151231; vprnmlklnhhgfdg78cg 111/05/20 2022-05-20 111/04/27 2022-04-27 乾門一段413地號 乾門一段414地號 乾門一段415地號 乾門一段416地號 乾門一段422地號 乾門一段423地號 乾門一段438地號 建管建字第00261號 111/04/27 2022-04-27",
+    "searchTokens": "宜蘭市 水硯 環河路 昇築建設有限公司 住宅區 g3:店鋪，h2:集合住宅 鋼筋混凝土(rc) 建管建字第00261號 乾門一段413地號 自售:1110615~1141231;代銷:1110615~1151231; vprnmlklnhhgfdg78cg 111/05/20 2022-05-20 111/04/27 2022-04-27 乾門一段413地號 乾門一段414地號 乾門一段415地號 乾門一段416地號 乾門一段422地號 乾門一段423地號 乾門一段438地號 建管建字第00261號 111/04/27 2022-04-27 自售:無;代銷:1110615~1160630; xprnmlklnhhgfdg98cg",
     "salesStats": {
       "hasSalesData": true,
-      "soldUnits": 42,
+      "soldUnits": 43,
       "rawTxCount": 48,
       "residentialCount": 48,
       "parkingCount": 0,
       "presaleCount": 48,
       "completedCount": 0,
-      "totalHouseholds": 42,
+      "totalHouseholds": 43,
       "salesRate": 100,
       "isSoldOut": true,
       "avgPricePerPing": 31.9,
@@ -40191,7 +40191,10 @@
       "total": 0,
       "list": []
     },
-    "supersededTx": []
+    "supersededTx": [],
+    "prevNumberCodes": [
+      "VPRNMLKLNHHGFDG78CG"
+    ]
   },
   {
     "id": 99,
@@ -145639,9 +145642,9 @@
     "declareDateAd": "2024-07-06",
     "declareYearRoc": 113,
     "declareYearAd": 2024,
-    "firstRegDateRaw": "",
-    "firstRegDate": "",
-    "firstRegDateAd": "",
+    "firstRegDateRaw": "1151202",
+    "firstRegDate": "115/12/02",
+    "firstRegDateAd": "2026-12-02",
     "allPermits": [
       {
         "permitNo": "建管建字第00219號",
@@ -151281,9 +151284,9 @@
     "declareDateAd": "2024-09-12",
     "declareYearRoc": 113,
     "declareYearAd": 2024,
-    "firstRegDateRaw": "",
-    "firstRegDate": "",
-    "firstRegDateAd": "",
+    "firstRegDateRaw": "1151216",
+    "firstRegDate": "115/12/16",
+    "firstRegDateAd": "2026-12-16",
     "allPermits": [
       {
         "permitNo": "建管建字第00212號",
@@ -153098,9 +153101,9 @@
     "declareDateAd": "2024-09-24",
     "declareYearRoc": 113,
     "declareYearAd": 2024,
-    "firstRegDateRaw": "",
-    "firstRegDate": "",
-    "firstRegDateAd": "",
+    "firstRegDateRaw": "1151229",
+    "firstRegDate": "115/12/29",
+    "firstRegDateAd": "2026-12-29",
     "allPermits": [
       {
         "permitNo": "建管建師字第90071號",
@@ -154430,23 +154433,35 @@
     "searchTokens": "五結鄉 輕時尚3 孝威路348巷 鼎宇開發建設有限公司 鄉村區乙種建築用地 集合住宅 鋼筋混凝土造 建管建師第90017號 孝威二段385地號 自售:無;代銷:1130915~1140915; uppnmlrlrhjgfdg17cg 113/09/27 2024-09-27 113/07/29 2024-07-29 孝威二段385地號 孝威二段386地號 建管建師第90017號 113/07/29 2024-07-29",
     "salesStats": {
       "hasSalesData": true,
-      "soldUnits": 24,
-      "rawTxCount": 24,
-      "residentialCount": 24,
+      "soldUnits": 25,
+      "rawTxCount": 25,
+      "residentialCount": 25,
       "parkingCount": 0,
-      "presaleCount": 24,
+      "presaleCount": 25,
       "completedCount": 0,
       "totalHouseholds": 36,
-      "salesRate": 66.7,
+      "salesRate": 69.4,
       "isSoldOut": false,
-      "avgPricePerPing": 23.9,
+      "avgPricePerPing": 24,
       "minPricePerPing": 23,
       "maxPricePerPing": 25.7,
-      "avgTotalPrice": 663.4,
+      "avgTotalPrice": 656.1,
       "minTotalPrice": 448,
       "maxTotalPrice": 925,
-      "latestTransactionDate": "115/09/12",
+      "latestTransactionDate": "115/11/18",
       "transactions": [
+        {
+          "source": "預售屋實登",
+          "isParking": false,
+          "dateRoc": "115/11/18",
+          "unit": "宜蘭縣五結鄉孝威路348巷",
+          "floor": "三層",
+          "areaPing": 19.8,
+          "pricePerPing": 24.2,
+          "totalPrice": 480,
+          "layout": "1房1廳1衛",
+          "parking": "土地2建物1車位0"
+        },
         {
           "source": "預售屋實登",
           "isParking": false,
@@ -165798,19 +165813,19 @@
     "searchTokens": "宜蘭市 上喬雙褔城 宜興路三段 上喬建設有限公司 住宅區 集合住宅 鋼筋混凝土 建管建字第00327號 雙福段742-1地號 自售:1140201~1200201;代銷:1150501~1151031; sppnmlklkijgfdg38dg 113/12/20 2024-12-20 113/11/07 2024-11-07 雙福段742-1地號 雙福段742-2地號 建管建字第00327號 113/11/07 2024-11-07",
     "salesStats": {
       "hasSalesData": true,
-      "soldUnits": 11,
-      "rawTxCount": 11,
-      "residentialCount": 11,
+      "soldUnits": 13,
+      "rawTxCount": 13,
+      "residentialCount": 13,
       "parkingCount": 0,
-      "presaleCount": 11,
+      "presaleCount": 13,
       "completedCount": 0,
       "totalHouseholds": 24,
-      "salesRate": 45.8,
+      "salesRate": 54.2,
       "isSoldOut": false,
-      "avgPricePerPing": 31.7,
+      "avgPricePerPing": 32.1,
       "minPricePerPing": 29.8,
       "maxPricePerPing": 34.4,
-      "avgTotalPrice": 834.5,
+      "avgTotalPrice": 829.8,
       "minTotalPrice": 714,
       "maxTotalPrice": 940,
       "latestTransactionDate": "115/11/02",
@@ -165826,6 +165841,30 @@
           "totalPrice": 880,
           "layout": "2房2廳1衛",
           "parking": "一樓平面"
+        },
+        {
+          "source": "預售屋實登",
+          "isParking": false,
+          "dateRoc": "115/09/05",
+          "unit": "宜蘭縣宜蘭市宜興路三段",
+          "floor": "四層",
+          "areaPing": 23.7,
+          "pricePerPing": 33.8,
+          "totalPrice": 800,
+          "layout": "2房2廳1衛",
+          "parking": "土地2建物1車位0"
+        },
+        {
+          "source": "預售屋實登",
+          "isParking": false,
+          "dateRoc": "115/08/16",
+          "unit": "宜蘭縣宜蘭市宜興路三段",
+          "floor": "三層",
+          "areaPing": 23.7,
+          "pricePerPing": 34.2,
+          "totalPrice": 809,
+          "layout": "2房2廳1衛",
+          "parking": "土地2建物1車位0"
         },
         {
           "source": "預售屋實登",
@@ -166683,9 +166722,9 @@
     "declareDateAd": "2025-01-04",
     "declareYearRoc": 114,
     "declareYearAd": 2025,
-    "firstRegDateRaw": "",
-    "firstRegDate": "",
-    "firstRegDateAd": "",
+    "firstRegDateRaw": "1151229",
+    "firstRegDate": "115/12/29",
+    "firstRegDateAd": "2026-12-29",
     "allPermits": [
       {
         "permitNo": "員鄉工字第19292號",
@@ -168479,23 +168518,35 @@
     "searchTokens": "冬山鄉 國磐季 冬山路 國磐建設股份有限公司 住宅區 住家用 鋼筋混凝土造 建管建字第00006號 香和段1107地號 自售:1140211~1170603; uppnmllljhkgfdg48cg 114/01/21 2025-01-21 114/01/09 2025-01-09 香和段1107地號 香和段1114地號 香和段1126地號 建管建字第00006號 114/01/09 2025-01-09",
     "salesStats": {
       "hasSalesData": true,
-      "soldUnits": 16,
-      "rawTxCount": 16,
-      "residentialCount": 16,
+      "soldUnits": 17,
+      "rawTxCount": 17,
+      "residentialCount": 17,
       "parkingCount": 0,
-      "presaleCount": 16,
+      "presaleCount": 17,
       "completedCount": 0,
       "totalHouseholds": 25,
-      "salesRate": 64,
+      "salesRate": 68,
       "isSoldOut": false,
       "avgPricePerPing": 30.9,
       "minPricePerPing": 28,
       "maxPricePerPing": 45,
-      "avgTotalPrice": 1353.4,
+      "avgTotalPrice": 1352.6,
       "minTotalPrice": 900,
       "maxTotalPrice": 2188,
-      "latestTransactionDate": "115/10/10",
+      "latestTransactionDate": "115/11/20",
       "transactions": [
+        {
+          "source": "預售屋實登",
+          "isParking": false,
+          "dateRoc": "115/11/20",
+          "unit": "宜蘭縣冬山鄉香和路",
+          "floor": "五層",
+          "areaPing": 50.4,
+          "pricePerPing": 29.9,
+          "totalPrice": 1340,
+          "layout": "3房2廳2衛",
+          "parking": "坡道平面"
+        },
         {
           "source": "預售屋實登",
           "isParking": false,
@@ -168902,23 +168953,35 @@
     "searchTokens": "壯圍鄉 古亭郡2 永美路一段148巷 益騰建設有限公司 特定農業區甲種建築用地 住宅 鋼筋混凝土 壯鄉工字第12098號 壯東段532地號 自售:1140123~1171231; spqnmlmljhkgfdg58dg 114/01/22 2025-01-22 113/11/11 2024-11-11 壯東段532地號 壯鄉工字第12098號 113/11/11 2024-11-11 壯鄉工字第12098-01號 113/11/11 2024-11-11 壯鄉工字第12098-10號 113/11/11 2024-11-11 壯鄉工字第12098-11號 113/11/11 2024-11-11 壯鄉工字第12098-12號 113/11/11 2024-11-11 壯鄉工字第12098-13號 113/11/11 2024-11-11 壯鄉工字第12098-14號 113/11/11 2024-11-11 壯鄉工字第12098-15號 113/11/11 2024-11-11 壯鄉工字第12098-16號 113/11/11 2024-11-11 壯鄉工字第12098-17號 113/11/11 2024-11-11 壯鄉工字第12098-02號 113/11/11 2024-11-11 壯鄉工字第12098-03號 113/11/11 2024-11-11 壯鄉工字第12098-04號 113/11/11 2024-11-11 壯鄉工字第12098-05號 113/11/11 2024-11-11 壯鄉工字第12098-06號 113/11/11 2024-11-11 壯鄉工字第12098-07號 113/11/11 2024-11-11 壯鄉工字第12098-08號 113/11/11 2024-11-11 壯鄉工字第12098-09號 113/11/11 2024-11-11",
     "salesStats": {
       "hasSalesData": true,
-      "soldUnits": 4,
-      "rawTxCount": 4,
-      "residentialCount": 4,
+      "soldUnits": 5,
+      "rawTxCount": 5,
+      "residentialCount": 5,
       "parkingCount": 0,
-      "presaleCount": 4,
+      "presaleCount": 5,
       "completedCount": 0,
       "totalHouseholds": 18,
-      "salesRate": 22.2,
+      "salesRate": 27.8,
       "isSoldOut": false,
-      "avgPricePerPing": 22.6,
+      "avgPricePerPing": 22.7,
       "minPricePerPing": 22,
-      "maxPricePerPing": 23,
-      "avgTotalPrice": 967.5,
+      "maxPricePerPing": 23.2,
+      "avgTotalPrice": 992,
       "minTotalPrice": 880,
-      "maxTotalPrice": 1080,
-      "latestTransactionDate": "115/08/09",
+      "maxTotalPrice": 1090,
+      "latestTransactionDate": "115/08/17",
       "transactions": [
+        {
+          "source": "預售屋實登",
+          "isParking": false,
+          "dateRoc": "115/08/17",
+          "unit": "宜蘭縣壯圍鄉永美路一段148巷",
+          "floor": "全",
+          "areaPing": 47,
+          "pricePerPing": 23.2,
+          "totalPrice": 1090,
+          "layout": "3房2廳3衛",
+          "parking": "土地2建物1車位0"
+        },
         {
           "source": "預售屋實登",
           "isParking": false,
@@ -172820,23 +172883,59 @@
     "searchTokens": "三星鄉 丰野．哲隱五期 大德中路 丰野建設股份有限公司 特定農業區甲種建築用地 集合住宅 鋼筋混凝土造 建管建師字第90108號 大洲二段1082地號 自售:自申報日起至完銷日止; 114/05/06 2025-05-06 114/04/17 2025-04-17 大洲二段1082地號 建管建師字第90108號 114/04/17 2025-04-17",
     "salesStats": {
       "hasSalesData": true,
-      "soldUnits": 27,
-      "rawTxCount": 27,
-      "residentialCount": 27,
+      "soldUnits": 30,
+      "rawTxCount": 30,
+      "residentialCount": 30,
       "parkingCount": 0,
-      "presaleCount": 27,
+      "presaleCount": 30,
       "completedCount": 0,
       "totalHouseholds": 36,
-      "salesRate": 75,
+      "salesRate": 83.3,
       "isSoldOut": false,
-      "avgPricePerPing": 24.8,
+      "avgPricePerPing": 24.9,
       "minPricePerPing": 21.3,
       "maxPricePerPing": 29.9,
-      "avgTotalPrice": 721.3,
+      "avgTotalPrice": 726,
       "minTotalPrice": 568,
       "maxTotalPrice": 898,
-      "latestTransactionDate": "115/10/28",
+      "latestTransactionDate": "115/11/16",
       "transactions": [
+        {
+          "source": "預售屋實登",
+          "isParking": false,
+          "dateRoc": "115/11/16",
+          "unit": "宜蘭縣三星鄉大德中路",
+          "floor": "一層",
+          "areaPing": 26.8,
+          "pricePerPing": 29.9,
+          "totalPrice": 738,
+          "layout": "2房2廳2衛",
+          "parking": "一樓平面"
+        },
+        {
+          "source": "預售屋實登",
+          "isParking": false,
+          "dateRoc": "115/11/16",
+          "unit": "宜蘭縣三星鄉大德中路",
+          "floor": "四層",
+          "areaPing": 35.4,
+          "pricePerPing": 26.1,
+          "totalPrice": 878,
+          "layout": "3房2廳2衛",
+          "parking": "一樓平面"
+        },
+        {
+          "source": "預售屋實登",
+          "isParking": false,
+          "dateRoc": "115/11/16",
+          "unit": "宜蘭縣三星鄉大德中路",
+          "floor": "四層",
+          "areaPing": 30.5,
+          "pricePerPing": 23.7,
+          "totalPrice": 688,
+          "layout": "2房2廳2衛",
+          "parking": "一樓平面"
+        },
         {
           "source": "預售屋實登",
           "isParking": false,
@@ -174683,9 +174782,9 @@
     "declareDateAd": "2025-06-03",
     "declareYearRoc": 114,
     "declareYearAd": 2025,
-    "firstRegDateRaw": "",
-    "firstRegDate": "",
-    "firstRegDateAd": "",
+    "firstRegDateRaw": "1151211",
+    "firstRegDate": "115/12/11",
+    "firstRegDateAd": "2026-12-11",
     "allPermits": [
       {
         "permitNo": "建管建字第00255號",
@@ -174712,8 +174811,20 @@
       "avgTotalPrice": 1019.2,
       "minTotalPrice": 960,
       "maxTotalPrice": 1060,
-      "latestTransactionDate": "115/07/22",
+      "latestTransactionDate": "115/08/14",
       "transactions": [
+        {
+          "source": "預售屋實登",
+          "isParking": false,
+          "dateRoc": "115/08/14",
+          "unit": "宜蘭縣五結鄉二結路",
+          "floor": "二層",
+          "areaPing": 38.1,
+          "pricePerPing": 29.3,
+          "totalPrice": 1050,
+          "layout": "3房2廳2衛",
+          "parking": "一樓平面"
+        },
         {
           "source": "預售屋實登",
           "isParking": false,
@@ -174735,18 +174846,6 @@
           "areaPing": 38.2,
           "pricePerPing": 28.9,
           "totalPrice": 1040,
-          "layout": "3房2廳2衛",
-          "parking": "一樓平面"
-        },
-        {
-          "source": "預售屋實登",
-          "isParking": false,
-          "dateRoc": "115/05/01",
-          "unit": "宜蘭縣五結鄉二結路",
-          "floor": "二層",
-          "areaPing": 38.1,
-          "pricePerPing": 29.3,
-          "totalPrice": 1050,
           "layout": "3房2廳2衛",
           "parking": "一樓平面"
         },
@@ -174938,7 +175037,14 @@
       "total": 0,
       "list": []
     },
-    "supersededTx": []
+    "supersededTx": [
+      {
+        "unitNo": "2F-A4號",
+        "dateRoc": "115/05/01",
+        "totalPriceWan": 1050,
+        "supersededBy": "115/08/14"
+      }
+    ]
   },
   {
     "id": 464,
@@ -175204,9 +175310,9 @@
     "declareDateAd": "2025-06-06",
     "declareYearRoc": 114,
     "declareYearAd": 2025,
-    "firstRegDateRaw": "",
-    "firstRegDate": "",
-    "firstRegDateAd": "",
+    "firstRegDateRaw": "1151228",
+    "firstRegDate": "115/12/28",
+    "firstRegDateAd": "2026-12-28",
     "allPermits": [
       {
         "permitNo": "建管建字第00142號",
@@ -176243,23 +176349,35 @@
     "searchTokens": "宜蘭市 皇程首賦 東港路二段 皇程建設股份有限公司 住宅區 集合住宅 鋼筋混凝土造 建管建字第00018號 大東段580地號 自售:無;代銷:1140602~自完售止;1140602~使用執照取得後六個月止; rppnmltlnhkgfdg76cg 114/06/19 2025-06-19 114/01/24 2025-01-24 大東段580地號 大東段607地號 大東段608地號 大東段645地號 大東段658地號 大東段660地號 建管建字第00018號 114/01/24 2025-01-24",
     "salesStats": {
       "hasSalesData": true,
-      "soldUnits": 100,
-      "rawTxCount": 100,
-      "residentialCount": 100,
+      "soldUnits": 101,
+      "rawTxCount": 101,
+      "residentialCount": 101,
       "parkingCount": 0,
-      "presaleCount": 100,
+      "presaleCount": 101,
       "completedCount": 0,
       "totalHouseholds": 109,
-      "salesRate": 91.7,
+      "salesRate": 92.7,
       "isSoldOut": false,
       "avgPricePerPing": 42.4,
       "minPricePerPing": 36.9,
       "maxPricePerPing": 53.9,
-      "avgTotalPrice": 1584.2,
+      "avgTotalPrice": 1585.5,
       "minTotalPrice": 1088,
       "maxTotalPrice": 3718,
-      "latestTransactionDate": "115/10/29",
+      "latestTransactionDate": "115/11/14",
       "transactions": [
+        {
+          "source": "預售屋實登",
+          "isParking": false,
+          "dateRoc": "115/11/14",
+          "unit": "宜蘭縣宜蘭市東港路二段",
+          "floor": "四層",
+          "areaPing": 47.8,
+          "pricePerPing": 41.4,
+          "totalPrice": 1715,
+          "layout": "3房2廳2衛",
+          "parking": "坡道平面"
+        },
         {
           "source": "預售屋實登",
           "isParking": false,
@@ -179594,19 +179712,19 @@
     "searchTokens": "冬山鄉 幸福苑 幸福三路 向昱建設股份有限公司 特定農業區甲種建築用地 住家用 鋼筋混凝土造 冬鄉建字第15689號 八仙段253地號 自售:1140805~1170806; 114/07/14 2025-07-14 114/07/29 2025-07-29 八仙段253地號 冬鄉建字第15689號 114/07/29 2025-07-29",
     "salesStats": {
       "hasSalesData": true,
-      "soldUnits": 23,
-      "rawTxCount": 23,
-      "residentialCount": 23,
+      "soldUnits": 22,
+      "rawTxCount": 22,
+      "residentialCount": 22,
       "parkingCount": 0,
-      "presaleCount": 23,
+      "presaleCount": 22,
       "completedCount": 0,
       "totalHouseholds": 36,
-      "salesRate": 63.9,
+      "salesRate": 61.1,
       "isSoldOut": false,
-      "avgPricePerPing": 29,
+      "avgPricePerPing": 28.9,
       "minPricePerPing": 27,
       "maxPricePerPing": 31.1,
-      "avgTotalPrice": 1195.5,
+      "avgTotalPrice": 1163.6,
       "minTotalPrice": 718,
       "maxTotalPrice": 2158,
       "latestTransactionDate": "115/10/21",
@@ -179866,18 +179984,6 @@
         {
           "source": "預售屋實登",
           "isParking": false,
-          "dateRoc": "114/10/13",
-          "unit": "宜蘭縣冬山鄉幸福三路599巷",
-          "floor": "全",
-          "areaPing": 64.9,
-          "pricePerPing": 29.3,
-          "totalPrice": 1898,
-          "layout": "4房2廳5衛",
-          "parking": "土地2建物1車位0"
-        },
-        {
-          "source": "預售屋實登",
-          "isParking": false,
           "dateRoc": "114/10/10",
           "unit": "宜蘭縣冬山鄉幸福三路599巷",
           "floor": "二層",
@@ -179920,6 +180026,12 @@
       "list": []
     },
     "supersededTx": [
+      {
+        "unitNo": "A棟6號",
+        "dateRoc": "114/10/13",
+        "totalPriceWan": 1898,
+        "supersededBy": "115/10/19"
+      },
       {
         "unitNo": "A棟1號",
         "dateRoc": "115/01/16",
@@ -183999,7 +184111,7 @@
   },
   {
     "id": 498,
-    "numberCode": "RPPNMLLKRHKGFDG88CG",
+    "numberCode": "SPPNMLLKRHKGFDG98CG",
     "town": "冬山鄉",
     "caseName": "五集誠臻",
     "location": "永興路1段",
@@ -184023,7 +184135,7 @@
     "normalizedUse": "純住宅用",
     "mainMaterial": "鋼筋混凝土造",
     "normalizedMaterial": "鋼筋混凝土(RC)",
-    "sellingPeriod": "自售:自114年9月8日起算至取得使照止;代銷:自114年9月8日起算至使用執照下來 6 個月內止;",
+    "sellingPeriod": "自售:自114年9月8日起算至取得使照止;代銷:1140908~1151217;",
     "mainLand": "鹿安二段174地號",
     "allLands": [
       "鹿安二段174地號",
@@ -184065,7 +184177,7 @@
         "adDate": "2025-01-24"
       }
     ],
-    "searchTokens": "冬山鄉 五集誠臻 永興路1段 五集建設有限公司 住宅區 住家用 鋼筋混凝土造 建管建字第00019號 鹿安二段174地號 自售:自114年9月8日起算至取得使照止;代銷:自114年9月8日起算至使用執照下來 6 個月內止; rppnmllkrhkgfdg88cg 114/09/11 2025-09-11 114/01/24 2025-01-24 鹿安二段174地號 鹿安二段174-2地號 鹿安二段174-11地號 鹿安二段174-12地號 鹿安二段174-13地號 鹿安二段174-14地號 鹿安二段174-15地號 鹿安二段174-16地號 鹿安二段174-3地號 鹿安二段174-4地號 鹿安二段174-5地號 鹿安二段174-6地號 鹿安二段174-7地號 鹿安二段174-8地號 鹿安二段174-9地號 鹿安二段174-10地號 建管建字第00019號 114/01/24 2025-01-24",
+    "searchTokens": "冬山鄉 五集誠臻 永興路1段 五集建設有限公司 住宅區 住家用 鋼筋混凝土造 建管建字第00019號 鹿安二段174地號 自售:自114年9月8日起算至取得使照止;代銷:自114年9月8日起算至使用執照下來 6 個月內止; rppnmllkrhkgfdg88cg 114/09/11 2025-09-11 114/01/24 2025-01-24 鹿安二段174地號 鹿安二段174-2地號 鹿安二段174-11地號 鹿安二段174-12地號 鹿安二段174-13地號 鹿安二段174-14地號 鹿安二段174-15地號 鹿安二段174-16地號 鹿安二段174-3地號 鹿安二段174-4地號 鹿安二段174-5地號 鹿安二段174-6地號 鹿安二段174-7地號 鹿安二段174-8地號 鹿安二段174-9地號 鹿安二段174-10地號 建管建字第00019號 114/01/24 2025-01-24 自售:自114年9月8日起算至取得使照止;代銷:1140908~1151217; sppnmllkrhkgfdg98cg",
     "salesStats": {
       "hasSalesData": true,
       "soldUnits": 58,
@@ -184804,7 +184916,10 @@
       "total": 0,
       "list": []
     },
-    "supersededTx": []
+    "supersededTx": [],
+    "prevNumberCodes": [
+      "RPPNMLLKRHKGFDG88CG"
+    ]
   },
   {
     "id": 499,
@@ -185261,11 +185376,11 @@
     "id": 500,
     "numberCode": "",
     "town": "冬山鄉",
-    "caseName": "鳳凰愛買19期",
+    "caseName": "鳳凰愛買31期",
     "location": "富堵六路85巷",
     "builder": "千水建設股份有限公司",
-    "household": 42,
-    "householdRaw": "42",
+    "household": 32,
+    "householdRaw": "32",
     "useZoning": "風景區丙種建築用地",
     "zoningInfo": {
       "planType": "都市計畫外 (非都市土地)",
@@ -185289,7 +185404,7 @@
     "normalizedUse": "純住宅用",
     "mainMaterial": "鋼筋混凝土(RC)",
     "normalizedMaterial": "鋼筋混凝土(RC)",
-    "sellingPeriod": "自售:1140919~1160919;",
+    "sellingPeriod": "自售:1151123~1181123;",
     "mainLand": "武淵三段57地號",
     "allLands": [
       "武淵三段57地號"
@@ -185316,7 +185431,7 @@
         "adDate": "2025-09-11"
       }
     ],
-    "searchTokens": "冬山鄉 鳳凰愛買19期 富堵六路85巷 千水建設股份有限公司 風景區丙種建築用地 集合住宅 鋼筋混凝土(rc) 建管建師字第90333號 武淵三段57地號 自售:1140919~1160919; 114/09/19 2025-09-19 114/09/11 2025-09-11 武淵三段57地號 建管建師字第90333號 114/09/11 2025-09-11",
+    "searchTokens": "冬山鄉 鳳凰愛買19期 富堵六路85巷 千水建設股份有限公司 風景區丙種建築用地 集合住宅 鋼筋混凝土(rc) 建管建師字第90333號 武淵三段57地號 自售:1140919~1160919; 114/09/19 2025-09-19 114/09/11 2025-09-11 武淵三段57地號 建管建師字第90333號 114/09/11 2025-09-11 自售:1151123~1181123; 鳳凰愛買31期 鳳凰愛買31期 鳳凰愛買第31期 鳳凰愛買第三十一期 鳳凰愛買三十一期 鳳凰愛買31",
     "salesStats": {
       "hasSalesData": false,
       "soldUnits": 0,
@@ -185325,7 +185440,7 @@
       "parkingCount": 0,
       "presaleCount": 0,
       "completedCount": 0,
-      "totalHouseholds": 42,
+      "totalHouseholds": 32,
       "salesRate": 0,
       "isSoldOut": false,
       "avgPricePerPing": 0,
@@ -185357,8 +185472,8 @@
         }
       ]
     },
-    "_caseNameNorm": "鳳凰愛買19期",
     "_allNorms": [
+      "鳳凰愛買31期",
       "鳳凰愛買19期"
     ],
     "cancelStats": {
@@ -185367,7 +185482,11 @@
       "total": 0,
       "list": []
     },
-    "supersededTx": []
+    "supersededTx": [],
+    "formerNames": [
+      "鳳凰愛買19期"
+    ],
+    "_caseNameNorm": "鳳凰愛買31期"
   },
   {
     "id": 501,
@@ -189560,23 +189679,59 @@
     "searchTokens": "冬山鄉 博愛日日春 珍珠三路 富麗金建設有限公司 特定農業區甲種建築用地 集合住宅 鋼筋混凝土造 建管建師字第90074號 珍珠一段477地號 自售:114年11月19日~售完為止;代銷:1150401~售完為止; 114/11/18 2025-11-18 114/03/20 2025-03-20 珍珠一段477地號 建管建師字第90074號 114/03/20 2025-03-20",
     "salesStats": {
       "hasSalesData": true,
-      "soldUnits": 22,
-      "rawTxCount": 22,
-      "residentialCount": 22,
+      "soldUnits": 25,
+      "rawTxCount": 25,
+      "residentialCount": 25,
       "parkingCount": 0,
-      "presaleCount": 22,
+      "presaleCount": 25,
       "completedCount": 0,
       "totalHouseholds": 39,
-      "salesRate": 56.4,
+      "salesRate": 64.1,
       "isSoldOut": false,
       "avgPricePerPing": 24.5,
       "minPricePerPing": 22.2,
       "maxPricePerPing": 28.8,
-      "avgTotalPrice": 698.8,
+      "avgTotalPrice": 697.3,
       "minTotalPrice": 559,
       "maxTotalPrice": 865,
-      "latestTransactionDate": "115/11/08",
+      "latestTransactionDate": "115/11/12",
       "transactions": [
+        {
+          "source": "預售屋實登",
+          "isParking": false,
+          "dateRoc": "115/11/12",
+          "unit": "宜蘭縣冬山鄉珍珠三路",
+          "floor": "三層",
+          "areaPing": 26.3,
+          "pricePerPing": 24.9,
+          "totalPrice": 654,
+          "layout": "2房2廳2衛",
+          "parking": "土地1建物1車位0"
+        },
+        {
+          "source": "預售屋實登",
+          "isParking": false,
+          "dateRoc": "115/11/12",
+          "unit": "宜蘭縣冬山鄉珍珠三路",
+          "floor": "四層",
+          "areaPing": 26.3,
+          "pricePerPing": 24.9,
+          "totalPrice": 654,
+          "layout": "2房2廳2衛",
+          "parking": "土地1建物1車位0"
+        },
+        {
+          "source": "預售屋實登",
+          "isParking": false,
+          "dateRoc": "115/11/12",
+          "unit": "宜蘭縣冬山鄉珍珠三路",
+          "floor": "四層",
+          "areaPing": 32.1,
+          "pricePerPing": 23.4,
+          "totalPrice": 750,
+          "layout": "3房2廳2衛",
+          "parking": "土地1建物1車位0"
+        },
         {
           "source": "預售屋實登",
           "isParking": false,
@@ -190171,23 +190326,35 @@
     "searchTokens": "冬山鄉 掬月6 美和路一段62巷 家興建設有限公司 特定農業區甲種建築用地 集合住宅 鋼筋混凝土(rc) 建管建字第00520號 太山段451地號 自售:無;代銷:1141118~1161231; 114/11/26 2025-11-26 112/08/28 2023-08-28 太山段451地號 建管建字第00520號 112/08/28 2023-08-28",
     "salesStats": {
       "hasSalesData": true,
-      "soldUnits": 6,
-      "rawTxCount": 6,
-      "residentialCount": 6,
+      "soldUnits": 7,
+      "rawTxCount": 7,
+      "residentialCount": 7,
       "parkingCount": 0,
-      "presaleCount": 6,
+      "presaleCount": 7,
       "completedCount": 0,
       "totalHouseholds": 17,
-      "salesRate": 35.3,
+      "salesRate": 41.2,
       "isSoldOut": false,
-      "avgPricePerPing": 26.7,
+      "avgPricePerPing": 26.8,
       "minPricePerPing": 24.6,
       "maxPricePerPing": 31.1,
-      "avgTotalPrice": 698.2,
+      "avgTotalPrice": 678.1,
       "minTotalPrice": 538,
       "maxTotalPrice": 865,
-      "latestTransactionDate": "115/10/29",
+      "latestTransactionDate": "115/11/11",
       "transactions": [
+        {
+          "source": "預售屋實登",
+          "isParking": false,
+          "dateRoc": "115/11/11",
+          "unit": "宜蘭縣冬山鄉美和路一段",
+          "floor": "三層",
+          "areaPing": 20.1,
+          "pricePerPing": 27.7,
+          "totalPrice": 558,
+          "layout": "2房2廳1衛",
+          "parking": "土地2建物1車位0"
+        },
         {
           "source": "預售屋實登",
           "isParking": false,
@@ -190300,7 +190467,7 @@
   },
   {
     "id": 518,
-    "numberCode": "TPRNMLSJKIKGFDG66CG",
+    "numberCode": "UPRNMLSJKIKGFDG76CG",
     "town": "五結鄉",
     "caseName": "謙羽3",
     "location": "利成路二段",
@@ -190359,7 +190526,7 @@
         "adDate": "2025-07-17"
       }
     ],
-    "searchTokens": "五結鄉 謙羽3 利成路二段 唐承開發建設有限公司 鄉村區乙種建築用地 集合住宅 鋼筋混凝土造 建管建師字第90235號 利福段515地號 自售:無;代銷:114年10年19日起至本案銷售100%為止; tprnmlsjkikgfdg66cg 114/12/08 2025-12-08 114/07/17 2025-07-17 利福段515地號 利福段516地號 利福段517地號 建管建師字第90235號 114/07/17 2025-07-17",
+    "searchTokens": "五結鄉 謙羽3 利成路二段 唐承開發建設有限公司 鄉村區乙種建築用地 集合住宅 鋼筋混凝土造 建管建師字第90235號 利福段515地號 自售:無;代銷:114年10年19日起至本案銷售100%為止; tprnmlsjkikgfdg66cg 114/12/08 2025-12-08 114/07/17 2025-07-17 利福段515地號 利福段516地號 利福段517地號 建管建師字第90235號 114/07/17 2025-07-17 uprnmlsjkikgfdg76cg",
     "salesStats": {
       "hasSalesData": true,
       "soldUnits": 4,
@@ -190450,7 +190617,10 @@
       "total": 0,
       "list": []
     },
-    "supersededTx": []
+    "supersededTx": [],
+    "prevNumberCodes": [
+      "TPRNMLSJKIKGFDG66CG"
+    ]
   },
   {
     "id": 519,
@@ -190676,23 +190846,35 @@
     "searchTokens": "羅東鎮 美澍家10 月眉路 北岳建設股份有限公司 特定農業區甲種建築用地 住家用、集合住宅 鋼筋混凝土造 建管建師字第90353號 新群一段1515地號 自售:無;代銷:1141231~1171231; qppnmllkkikgfdg18cg 114/12/11 2025-12-11 114/10/13 2025-10-13 新群一段1515地號 新群一段1515-1地號 新群一段1515-10地號 新群一段1515-2地號 新群一段1515-3地號 新群一段1515-4地號 新群一段1515-5地號 新群一段1515-6地號 新群一段1515-7地號 新群一段1515-8地號 新群一段1515-9地號 建管建師字第90353號 114/10/13 2025-10-13 建管建師字第90354號 114/10/13 2025-10-13 建管建師字第90355號 114/10/13 2025-10-13",
     "salesStats": {
       "hasSalesData": true,
-      "soldUnits": 13,
-      "rawTxCount": 13,
-      "residentialCount": 13,
+      "soldUnits": 14,
+      "rawTxCount": 14,
+      "residentialCount": 14,
       "parkingCount": 0,
-      "presaleCount": 13,
+      "presaleCount": 14,
       "completedCount": 0,
       "totalHouseholds": 38,
-      "salesRate": 34.2,
+      "salesRate": 36.8,
       "isSoldOut": false,
       "avgPricePerPing": 35.8,
       "minPricePerPing": 34.2,
       "maxPricePerPing": 38.1,
-      "avgTotalPrice": 1468.7,
+      "avgTotalPrice": 1462.4,
       "minTotalPrice": 980,
       "maxTotalPrice": 2380,
-      "latestTransactionDate": "115/10/26",
+      "latestTransactionDate": "115/11/19",
       "transactions": [
+        {
+          "source": "預售屋實登",
+          "isParking": false,
+          "dateRoc": "115/11/19",
+          "unit": "宜蘭縣羅東鎮月眉路",
+          "floor": "二層",
+          "areaPing": 41.6,
+          "pricePerPing": 34.6,
+          "totalPrice": 1380,
+          "layout": "3房2廳2衛",
+          "parking": "一樓平面"
+        },
         {
           "source": "預售屋實登",
           "isParking": false,
@@ -191504,7 +191686,7 @@
   },
   {
     "id": 525,
-    "numberCode": "QPPNMLMLKIKGFDG38CG",
+    "numberCode": "UPPNMLMLKIKGFDG78CG",
     "town": "宜蘭市",
     "caseName": "永玥和序",
     "location": "健康路三段",
@@ -191528,7 +191710,7 @@
     "normalizedUse": "純住宅用",
     "mainMaterial": "鋼筋混凝土造",
     "normalizedMaterial": "鋼筋混凝土(RC)",
-    "sellingPeriod": "自售:1150110~1161231;",
+    "sellingPeriod": "自售:1150110~1161231;代銷:1151103~1160312;",
     "mainLand": "坤門二段1037地號",
     "allLands": [
       "坤門二段1037地號",
@@ -191556,7 +191738,7 @@
         "adDate": "2024-10-18"
       }
     ],
-    "searchTokens": "宜蘭市 永玥和序 健康路三段 永玥建設有限公司 住宅區 集合住宅 鋼筋混凝土造 建管建師字第90138號 坤門二段1037地號 自售:1150110~1161231; qppnmlmlkikgfdg38cg 114/12/22 2025-12-22 113/10/18 2024-10-18 坤門二段1037地號 坤門二段1038地號 建管建師字第90138號 113/10/18 2024-10-18",
+    "searchTokens": "宜蘭市 永玥和序 健康路三段 永玥建設有限公司 住宅區 集合住宅 鋼筋混凝土造 建管建師字第90138號 坤門二段1037地號 自售:1150110~1161231; qppnmlmlkikgfdg38cg 114/12/22 2025-12-22 113/10/18 2024-10-18 坤門二段1037地號 坤門二段1038地號 建管建師字第90138號 113/10/18 2024-10-18 自售:1150110~1161231;代銷:1151103~1160312; uppnmlmlkikgfdg78cg",
     "salesStats": {
       "hasSalesData": true,
       "soldUnits": 4,
@@ -191647,11 +191829,14 @@
       "total": 0,
       "list": []
     },
-    "supersededTx": []
+    "supersededTx": [],
+    "prevNumberCodes": [
+      "QPPNMLMLKIKGFDG38CG"
+    ]
   },
   {
     "id": 526,
-    "numberCode": "QPPNMLNLKIKGFDG58DG",
+    "numberCode": "RPPNMLNLKIKGFDG68DG",
     "town": "員山鄉",
     "caseName": "松佑鑫時代",
     "location": "思源路97巷",
@@ -191681,7 +191866,7 @@
     "normalizedUse": "純住宅用",
     "mainMaterial": "鋼筋混擬土造",
     "normalizedMaterial": "鋼筋混凝土(RC)",
-    "sellingPeriod": "自售:無;代銷:1150105~1151231;",
+    "sellingPeriod": "自售:無;代銷:1150105~自完售止;115年1月5日至完銷之日止;",
     "mainLand": "深福段538地號",
     "allLands": [
       "深福段538地號",
@@ -191764,7 +191949,7 @@
         "adDate": "2025-04-07"
       }
     ],
-    "searchTokens": "員山鄉 松佑鑫時代 思源路97巷 松佑建設有限公司 特定農業區甲種建築用地 住宅 ，集合住宅 鋼筋混擬土造 建管建師字第90095號 深福段538地號 自售:無;代銷:1150105~1151231; qppnmlnlkikgfdg58dg 114/12/23 2025-12-23 114/04/07 2025-04-07 深福段538地號 深福段538-3地號 深福段538-12地號 深福段538-13地號 深福段538-14地號 深福段538-15地號 深福段538-16地號 深福段538-4地號 深福段538-5地號 深福段538-6地號 深福段538-7地號 深福段538-8地號 深福段538-9地號 深福段538-10地號 深福段538-11地號 建管建師字第90095號 114/04/07 2025-04-07 建管建師字第90096號 114/04/07 2025-04-07 建管建師字第90097號 114/04/07 2025-04-07 建管建師字第90098號 114/04/07 2025-04-07 建管建師字第90099號 114/04/07 2025-04-07 建管建師字第90100號 114/04/07 2025-04-07 建管建師字第90101號 114/04/07 2025-04-07 建管建師字第90102號 114/04/07 2025-04-07",
+    "searchTokens": "員山鄉 松佑鑫時代 思源路97巷 松佑建設有限公司 特定農業區甲種建築用地 住宅 ，集合住宅 鋼筋混擬土造 建管建師字第90095號 深福段538地號 自售:無;代銷:1150105~1151231; qppnmlnlkikgfdg58dg 114/12/23 2025-12-23 114/04/07 2025-04-07 深福段538地號 深福段538-3地號 深福段538-12地號 深福段538-13地號 深福段538-14地號 深福段538-15地號 深福段538-16地號 深福段538-4地號 深福段538-5地號 深福段538-6地號 深福段538-7地號 深福段538-8地號 深福段538-9地號 深福段538-10地號 深福段538-11地號 建管建師字第90095號 114/04/07 2025-04-07 建管建師字第90096號 114/04/07 2025-04-07 建管建師字第90097號 114/04/07 2025-04-07 建管建師字第90098號 114/04/07 2025-04-07 建管建師字第90099號 114/04/07 2025-04-07 建管建師字第90100號 114/04/07 2025-04-07 建管建師字第90101號 114/04/07 2025-04-07 建管建師字第90102號 114/04/07 2025-04-07 自售:無;代銷:1150105~自完售止;115年1月5日至完銷之日止; rppnmlnlkikgfdg68dg",
     "salesStats": {
       "hasSalesData": true,
       "soldUnits": 10,
@@ -191944,7 +192129,10 @@
       "total": 0,
       "list": []
     },
-    "supersededTx": []
+    "supersededTx": [],
+    "prevNumberCodes": [
+      "QPPNMLNLKIKGFDG58DG"
+    ]
   },
   {
     "id": 527,
@@ -194234,23 +194422,35 @@
     "searchTokens": "冬山鄉 慈心香和合作住宅 香和路 宜泰生活有限公司 住宅區 集合住宅 鋼筋混凝土造 建管建師字第90226號 香和段1191地號 自售:1150310~1160430; 115/03/05 2026-03-05 113/12/20 2024-12-20 香和段1191地號 建管建師字第90226號 113/12/20 2024-12-20",
     "salesStats": {
       "hasSalesData": true,
-      "soldUnits": 8,
-      "rawTxCount": 8,
-      "residentialCount": 8,
+      "soldUnits": 9,
+      "rawTxCount": 9,
+      "residentialCount": 9,
       "parkingCount": 0,
-      "presaleCount": 8,
+      "presaleCount": 9,
       "completedCount": 0,
       "totalHouseholds": 11,
-      "salesRate": 72.7,
+      "salesRate": 81.8,
       "isSoldOut": false,
-      "avgPricePerPing": 25.3,
+      "avgPricePerPing": 25.4,
       "minPricePerPing": 24.6,
-      "maxPricePerPing": 25.7,
-      "avgTotalPrice": 976.8,
+      "maxPricePerPing": 26.9,
+      "avgTotalPrice": 944.7,
       "minTotalPrice": 659,
       "maxTotalPrice": 1142,
-      "latestTransactionDate": "115/04/12",
+      "latestTransactionDate": "115/11/19",
       "transactions": [
+        {
+          "source": "預售屋實登",
+          "isParking": false,
+          "dateRoc": "115/11/19",
+          "unit": "宜蘭縣冬山鄉香和路",
+          "floor": "二層",
+          "areaPing": 26.3,
+          "pricePerPing": 26.9,
+          "totalPrice": 688,
+          "layout": "2房1廳1衛",
+          "parking": "一樓平面"
+        },
         {
           "source": "預售屋實登",
           "isParking": false,
@@ -196533,23 +196733,47 @@
     "searchTokens": "三星鄉 謙藏3 上將路一段439號 旁 美川開發有限公司 特定農業區甲種建築用地 集合住宅 鋼筋混凝土造 建管建師字第90078號 尾塹二段382地號 自售:無;代銷:1150512~1181231; qppnmlojnhlgfdg68cg 115/05/04 2026-05-04 115/03/24 2026-03-24 尾塹二段382地號 尾塹二段383地號 建管建師字第90078號 115/03/24 2026-03-24",
     "salesStats": {
       "hasSalesData": true,
-      "soldUnits": 22,
-      "rawTxCount": 22,
-      "residentialCount": 22,
+      "soldUnits": 24,
+      "rawTxCount": 24,
+      "residentialCount": 24,
       "parkingCount": 0,
-      "presaleCount": 22,
+      "presaleCount": 24,
       "completedCount": 0,
       "totalHouseholds": 24,
-      "salesRate": 91.7,
-      "isSoldOut": false,
-      "avgPricePerPing": 24.3,
+      "salesRate": 100,
+      "isSoldOut": true,
+      "avgPricePerPing": 24.9,
       "minPricePerPing": 21.1,
-      "maxPricePerPing": 26.4,
-      "avgTotalPrice": 426.3,
+      "maxPricePerPing": 32.5,
+      "avgTotalPrice": 435.8,
       "minTotalPrice": 399,
-      "maxTotalPrice": 459,
-      "latestTransactionDate": "115/10/23",
+      "maxTotalPrice": 540,
+      "latestTransactionDate": "115/11/15",
       "transactions": [
+        {
+          "source": "預售屋實登",
+          "isParking": false,
+          "dateRoc": "115/11/15",
+          "unit": "宜蘭縣三星鄉尾塹二段382.383地號",
+          "floor": "三層",
+          "areaPing": 18.9,
+          "pricePerPing": 32.5,
+          "totalPrice": 540,
+          "layout": "2房1廳1衛",
+          "parking": "一樓平面"
+        },
+        {
+          "source": "預售屋實登",
+          "isParking": false,
+          "dateRoc": "115/11/15",
+          "unit": "宜蘭縣三星鄉尾塹二段382.383地號",
+          "floor": "三層",
+          "areaPing": 19.1,
+          "pricePerPing": 32.2,
+          "totalPrice": 540,
+          "layout": "2房1廳1衛",
+          "parking": "一樓平面"
+        },
         {
           "source": "預售屋實登",
           "isParking": false,
@@ -197720,19 +197944,19 @@
     "searchTokens": "五結鄉 嵩禾拾穗 自強東路71號 僑馥建築經理股份有限公司 住宅區 集合住宅 鋼筋混凝土構造 建管建師字第90408號 五結段236地號 自售:無;代銷:間115年4月1日起至完銷; 115/05/14 2026-05-14 114/11/28 2025-11-28 五結段236地號 建管建師字第90408號 114/11/28 2025-11-28",
     "salesStats": {
       "hasSalesData": true,
-      "soldUnits": 13,
-      "rawTxCount": 13,
-      "residentialCount": 13,
+      "soldUnits": 14,
+      "rawTxCount": 14,
+      "residentialCount": 14,
       "parkingCount": 0,
-      "presaleCount": 13,
+      "presaleCount": 14,
       "completedCount": 0,
       "totalHouseholds": 17,
-      "salesRate": 76.5,
+      "salesRate": 82.4,
       "isSoldOut": false,
-      "avgPricePerPing": 33.3,
+      "avgPricePerPing": 33.5,
       "minPricePerPing": 29.2,
       "maxPricePerPing": 36.8,
-      "avgTotalPrice": 906.8,
+      "avgTotalPrice": 902.7,
       "minTotalPrice": 630,
       "maxTotalPrice": 1300,
       "latestTransactionDate": "115/10/14",
@@ -197758,6 +197982,18 @@
           "areaPing": 20.2,
           "pricePerPing": 36.4,
           "totalPrice": 738,
+          "layout": "2房2廳2衛",
+          "parking": "土地1建物1車位0"
+        },
+        {
+          "source": "預售屋實登",
+          "isParking": false,
+          "dateRoc": "115/08/11",
+          "unit": "宜蘭縣五結鄉自強東路",
+          "floor": "一層",
+          "areaPing": 23.4,
+          "pricePerPing": 36.3,
+          "totalPrice": 850,
           "layout": "2房2廳2衛",
           "parking": "土地1建物1車位0"
         },
@@ -198437,23 +198673,35 @@
     "searchTokens": "礁溪鄉 踏踏鹿 踏踏五路96號旁 僑馥建築經理股份有限公司 特定農業區甲種建築用地 集合住宅 鋼筋混凝土造 建管建師字第90109號 實踐一段375地號 自售:1150620~1170619;代銷:1150620~1160619; tppnmlklnhlgfdg78cg 115/05/20 2026-05-20 114/04/17 2025-04-17 實踐一段375地號 實踐一段376地號 實踐一段377地號 實踐一段378地號 建管建師字第90109號 114/04/17 2025-04-17",
     "salesStats": {
       "hasSalesData": true,
-      "soldUnits": 3,
-      "rawTxCount": 3,
-      "residentialCount": 3,
+      "soldUnits": 4,
+      "rawTxCount": 4,
+      "residentialCount": 4,
       "parkingCount": 0,
-      "presaleCount": 3,
+      "presaleCount": 4,
       "completedCount": 0,
       "totalHouseholds": 84,
-      "salesRate": 3.6,
+      "salesRate": 4.8,
       "isSoldOut": false,
-      "avgPricePerPing": 30.7,
+      "avgPricePerPing": 31.7,
       "minPricePerPing": 27.3,
-      "maxPricePerPing": 34.5,
-      "avgTotalPrice": 689.7,
+      "maxPricePerPing": 34.8,
+      "avgTotalPrice": 766.8,
       "minTotalPrice": 543,
-      "maxTotalPrice": 880,
-      "latestTransactionDate": "115/11/09",
+      "maxTotalPrice": 998,
+      "latestTransactionDate": "115/11/20",
       "transactions": [
+        {
+          "source": "預售屋實登",
+          "isParking": false,
+          "dateRoc": "115/11/20",
+          "unit": "宜蘭縣礁溪鄉踏踏五路96號旁",
+          "floor": "四層",
+          "areaPing": 28.7,
+          "pricePerPing": 34.8,
+          "totalPrice": 998,
+          "layout": "3房2廳2衛",
+          "parking": "土地5建物1車位0"
+        },
         {
           "source": "預售屋實登",
           "isParking": false,
@@ -198658,23 +198906,35 @@
     "searchTokens": "冬山鄉 鳳凰愛買26期 美和路二段46巷 以立建設股份有限公司 農業區 住家用 鋼筋混凝土造 建管建師字第90133號 義成七段339地號 自售:1150522~1180522; qppnmlmlnhlgfdg68cg 115/05/22 2026-05-22 115/05/13 2026-05-13 義成七段339地號 義成七段339-1地號 義成七段339-10地號 義成七段339-11地號 義成七段339-12地號 義成七段339-13地號 義成七段339-14地號 義成七段339-15地號 義成七段339-16地號 義成七段339-17地號 義成七段339-18地號 義成七段339-19地號 義成七段339-2地號 義成七段339-20地號 義成七段339-21地號 義成七段339-22地號 義成七段339-23地號 義成七段339-24地號 義成七段339-25地號 義成七段339-26地號 義成七段339-27地號 義成七段339-28地號 義成七段339-29地號 義成七段339-3地號 義成七段339-30地號 義成七段339-31地號 義成七段339-32地號 義成七段339-33地號 義成七段339-34地號 義成七段339-35地號 義成七段339-36地號 義成七段339-37地號 義成七段339-38地號 義成七段339-39地號 義成七段339-4地號 義成七段339-40地號 義成七段339-41地號 義成七段339-42地號 義成七段339-43地號 義成七段339-44地號 義成七段339-45地號 義成七段339-46地號 義成七段339-47地號 義成七段339-48地號 義成七段339-49地號 義成七段339-5地號 義成七段339-50地號 義成七段339-51地號 義成七段339-52地號 義成七段339-53地號 義成七段339-54地號 義成七段339-55地號 義成七段339-56地號 義成七段339-57地號 義成七段339-58地號 義成七段339-59地號 義成七段339-6地號 義成七段339-60地號 義成七段339-61地號 義成七段339-62地號 義成七段339-7地號 義成七段339-8地號 義成七段339-9地號 建管建師字第90133號 115/05/13 2026-05-13",
     "salesStats": {
       "hasSalesData": true,
-      "soldUnits": 13,
-      "rawTxCount": 13,
-      "residentialCount": 13,
+      "soldUnits": 14,
+      "rawTxCount": 14,
+      "residentialCount": 14,
       "parkingCount": 0,
-      "presaleCount": 13,
+      "presaleCount": 14,
       "completedCount": 0,
       "totalHouseholds": 31,
-      "salesRate": 41.9,
+      "salesRate": 45.2,
       "isSoldOut": false,
-      "avgPricePerPing": 23.5,
+      "avgPricePerPing": 23.7,
       "minPricePerPing": 22.3,
-      "maxPricePerPing": 24.7,
-      "avgTotalPrice": 1297.3,
+      "maxPricePerPing": 26,
+      "avgTotalPrice": 1306.8,
       "minTotalPrice": 1230,
-      "maxTotalPrice": 1360,
-      "latestTransactionDate": "115/11/04",
+      "maxTotalPrice": 1430,
+      "latestTransactionDate": "115/11/18",
       "transactions": [
+        {
+          "source": "預售屋實登",
+          "isParking": false,
+          "dateRoc": "115/11/18",
+          "unit": "宜蘭縣冬山鄉美和路二段46巷",
+          "floor": "全",
+          "areaPing": 55.1,
+          "pricePerPing": 26,
+          "totalPrice": 1430,
+          "layout": "4房2廳5衛",
+          "parking": "一樓平面"
+        },
         {
           "source": "預售屋實登",
           "isParking": false,
@@ -199226,23 +199486,35 @@
     "searchTokens": "員山鄉 頤和知序 尚智路 侑松有限公司 住宅區 集合住宅 鋼筋混凝土 建管建字第00157號 外員段729地號 自售:無;代銷:1150701~1151231; 115/05/27 2026-05-27 114/12/19 2025-12-19 外員段729地號 建管建字第00157號 114/12/19 2025-12-19",
     "salesStats": {
       "hasSalesData": true,
-      "soldUnits": 40,
-      "rawTxCount": 40,
-      "residentialCount": 40,
+      "soldUnits": 41,
+      "rawTxCount": 41,
+      "residentialCount": 41,
       "parkingCount": 0,
-      "presaleCount": 40,
+      "presaleCount": 41,
       "completedCount": 0,
       "totalHouseholds": 42,
-      "salesRate": 95.2,
+      "salesRate": 97.6,
       "isSoldOut": false,
       "avgPricePerPing": 29.4,
       "minPricePerPing": 27.7,
       "maxPricePerPing": 32.4,
-      "avgTotalPrice": 849.3,
+      "avgTotalPrice": 846.5,
       "minTotalPrice": 490,
       "maxTotalPrice": 1173,
-      "latestTransactionDate": "115/11/08",
+      "latestTransactionDate": "115/11/11",
       "transactions": [
+        {
+          "source": "預售屋實登",
+          "isParking": false,
+          "dateRoc": "115/11/11",
+          "unit": "宜蘭縣員山鄉尚智路",
+          "floor": "二層",
+          "areaPing": 26,
+          "pricePerPing": 28.3,
+          "totalPrice": 736,
+          "layout": "2房2廳2衛",
+          "parking": "土地1建物1車位0"
+        },
         {
           "source": "預售屋實登",
           "isParking": false,
@@ -200109,23 +200381,35 @@
     "searchTokens": "宜蘭市 圓鼎禾豐 延平一路198巷 圓鼎建設股份有限公司 農業區 集合住宅 鋼筋混凝土造 建管建師字第90128號 延平郡王段1062地號 自售:1150609~1151231; qppnmltjohlgfdg66cg 115/06/09 2026-06-09 115/04/29 2026-04-29 延平郡王段1062地號 延平郡王段1065地號 建管建師字第90128號 115/04/29 2026-04-29",
     "salesStats": {
       "hasSalesData": true,
-      "soldUnits": 5,
-      "rawTxCount": 5,
-      "residentialCount": 5,
+      "soldUnits": 6,
+      "rawTxCount": 6,
+      "residentialCount": 6,
       "parkingCount": 0,
-      "presaleCount": 5,
+      "presaleCount": 6,
       "completedCount": 0,
       "totalHouseholds": 11,
-      "salesRate": 45.5,
+      "salesRate": 54.5,
       "isSoldOut": false,
-      "avgPricePerPing": 35.3,
+      "avgPricePerPing": 36.1,
       "minPricePerPing": 33.6,
       "maxPricePerPing": 40,
-      "avgTotalPrice": 922.4,
+      "avgTotalPrice": 908.3,
       "minTotalPrice": 778,
       "maxTotalPrice": 1050,
-      "latestTransactionDate": "115/09/11",
+      "latestTransactionDate": "115/11/15",
       "transactions": [
+        {
+          "source": "預售屋實登",
+          "isParking": false,
+          "dateRoc": "115/11/15",
+          "unit": "宜蘭縣宜蘭市延平一路198巷",
+          "floor": "一層",
+          "areaPing": 21,
+          "pricePerPing": 39.9,
+          "totalPrice": 838,
+          "layout": "2房1廳1衛",
+          "parking": "土地2建物1車位0"
+        },
         {
           "source": "預售屋實登",
           "isParking": false,
@@ -200490,24 +200774,37 @@
     ],
     "searchTokens": "壯圍鄉 中道森活3 順和路 鼎弘健康生技有限公司 特定農業區甲種建築用地 住家用 鋼筋混凝土造 壯鄉工字第17066號 五權段789地號 自售:1150618~1170531; qppnmlkkohlgfdg48cg 115/06/10 2026-06-10 115/01/26 2026-01-26 五權段789地號 五權段789-1地號 五權段789-11地號 五權段789-12地號 五權段789-13地號 五權段789-14地號 五權段789-15地號 五權段789-16地號 五權段789-17地號 五權段789-18地號 五權段789-20地號 五權段789-21地號 五權段789-2地號 五權段789-22地號 五權段789-23地號 五權段789-24地號 五權段789-25地號 五權段789-26地號 五權段789-27地號 五權段789-28地號 五權段789-29地號 五權段789-30地號 五權段789-31地號 五權段789-3地號 五權段789-32地號 五權段789-33地號 五權段789-34地號 五權段789-35地號 五權段789-36地號 五權段789-37地號 五權段789-38地號 五權段789-39地號 五權段789-40地號 五權段789-41地號 五權段789-4地號 五權段789-42地號 五權段789-43地號 五權段789-44地號 五權段789-45地號 五權段789-46地號 五權段789-47地號 五權段789-48地號 五權段789-49地號 五權段789-50地號 五權段789-51地號 五權段789-5地號 五權段789-52地號 五權段789-53地號 五權段789-54地號 五權段789-55地號 五權段789-56地號 五權段789-57地號 五權段789-58地號 五權段789-59地號 五權段789-60地號 五權段789-61地號 五權段789-6地號 五權段789-62地號 五權段789-9地號 五權段789-19地號 五權段789-7地號 五權段789-8地號 五權段789-10地號 壯鄉工字第17066號 115/01/26 2026-01-26 壯鄉工字第17066-1號 115/01/26 2026-01-26 壯鄉工字第17066-10號 115/01/26 2026-01-26 壯鄉工字第17066-11號 115/01/26 2026-01-26 壯鄉工字第17066-12號 115/01/26 2026-01-26 壯鄉工字第17066-13號 115/01/26 2026-01-26 壯鄉工字第17066-14號 115/01/26 2026-01-26 壯鄉工字第17066-15號 115/01/26 2026-01-26 壯鄉工字第17066-16號 115/01/26 2026-01-26 壯鄉工字第17066-17號 115/01/26 2026-01-26 壯鄉工字第17066-18號 115/01/26 2026-01-26 壯鄉工字第17066-19號 115/01/26 2026-01-26 壯鄉工字第17066-2號 115/01/26 2026-01-26 壯鄉工字第17066-20號 115/01/26 2026-01-26 壯鄉工字第17066-21號 115/01/26 2026-01-26 壯鄉工字第17066-22號 115/01/26 2026-01-26 壯鄉工字第17066-23號 115/01/26 2026-01-26 壯鄉工字第17066-24號 115/01/26 2026-01-26 壯鄉工字第17066-25號 115/01/26 2026-01-26 壯鄉工字第17066-26號 115/01/26 2026-01-26 壯鄉工字第17066-3號 115/01/26 2026-01-26 壯鄉工字第17066-4號 115/01/26 2026-01-26 壯鄉工字第17066-5號 115/01/26 2026-01-26 壯鄉工字第17066-6號 115/01/26 2026-01-26 壯鄉工字第17066-7號 115/01/26 2026-01-26 壯鄉工字第17066-8號 115/01/26 2026-01-26 壯鄉工字第17066-9號 115/01/26 2026-01-26 wppnmlkkohlgfdg09cg 鼎弘在地建設有限公司",
     "salesStats": {
-      "hasSalesData": false,
-      "soldUnits": 0,
-      "rawTxCount": 0,
-      "residentialCount": 0,
+      "hasSalesData": true,
+      "soldUnits": 1,
+      "rawTxCount": 1,
+      "residentialCount": 1,
       "parkingCount": 0,
-      "presaleCount": 0,
+      "presaleCount": 1,
       "completedCount": 0,
       "totalHouseholds": 27,
-      "salesRate": 0,
+      "salesRate": 3.7,
       "isSoldOut": false,
-      "avgPricePerPing": 0,
-      "minPricePerPing": 0,
-      "maxPricePerPing": 0,
-      "avgTotalPrice": 0,
-      "minTotalPrice": 0,
-      "maxTotalPrice": 0,
-      "latestTransactionDate": "",
-      "transactions": []
+      "avgPricePerPing": 23.4,
+      "minPricePerPing": 23.4,
+      "maxPricePerPing": 23.4,
+      "avgTotalPrice": 1060,
+      "minTotalPrice": 1060,
+      "maxTotalPrice": 1060,
+      "latestTransactionDate": "115/11/20",
+      "transactions": [
+        {
+          "source": "預售屋實登",
+          "isParking": false,
+          "dateRoc": "115/11/20",
+          "unit": "宜蘭縣壯圍鄉忠孝二路",
+          "floor": "全",
+          "areaPing": 45.2,
+          "pricePerPing": 23.4,
+          "totalPrice": 1060,
+          "layout": "4房2廳5衛",
+          "parking": "土地2建物1車位0"
+        }
+      ]
     },
     "landStats": {
       "hasLandData": true,
@@ -201654,7 +201951,7 @@
   },
   {
     "id": 572,
-    "numberCode": "QPQNMLQLOHLGFDG76DG",
+    "numberCode": "SPQNMLQLOHLGFDG96DG",
     "town": "員山鄉",
     "caseName": "常青紅6-琢玉",
     "location": "溫泉路",
@@ -201708,7 +202005,7 @@
         "adDate": "2025-07-25"
       }
     ],
-    "searchTokens": "員山鄉 常青紅6-琢玉 溫泉路 亦盛建設有限公司 住宅區 集合住宅 鋼筋混凝土造 建管建字第00105號 員山段138地號 自售:1150626~1170626; qpqnmlqlohlgfdg76dg 115/06/26 2026-06-26 114/07/25 2025-07-25 員山段138地號 員山段143地號 員山段144地號 溫泉段602-2地號 建管建字第00105號 114/07/25 2025-07-25",
+    "searchTokens": "員山鄉 常青紅6-琢玉 溫泉路 亦盛建設有限公司 住宅區 集合住宅 鋼筋混凝土造 建管建字第00105號 員山段138地號 自售:1150626~1170626; qpqnmlqlohlgfdg76dg 115/06/26 2026-06-26 114/07/25 2025-07-25 員山段138地號 員山段143地號 員山段144地號 溫泉段602-2地號 建管建字第00105號 114/07/25 2025-07-25 spqnmlqlohlgfdg96dg",
     "salesStats": {
       "hasSalesData": false,
       "soldUnits": 0,
@@ -201750,7 +202047,10 @@
       "total": 0,
       "list": []
     },
-    "supersededTx": []
+    "supersededTx": [],
+    "prevNumberCodes": [
+      "QPQNMLQLOHLGFDG76DG"
+    ]
   },
   {
     "id": 573,
@@ -202276,19 +202576,19 @@
     "searchTokens": "壯圍鄉 村聲 古亭村古亭路 寶麗金建設有限公司 特定農業區甲種建築用地 集合住宅 鋼筋混凝土造 建管建師字第90130號 壯志段528地號 自售:無;代銷:1150701~1160228; qppnmltjphlgfdg76cg 115/07/09 2026-07-09 115/05/07 2026-05-07 壯志段528地號 壯志段528-1地號 建管建師字第90130號 115/05/07 2026-05-07",
     "salesStats": {
       "hasSalesData": true,
-      "soldUnits": 9,
-      "rawTxCount": 9,
-      "residentialCount": 9,
+      "soldUnits": 10,
+      "rawTxCount": 10,
+      "residentialCount": 10,
       "parkingCount": 0,
-      "presaleCount": 9,
+      "presaleCount": 10,
       "completedCount": 0,
       "totalHouseholds": 22,
-      "salesRate": 40.9,
+      "salesRate": 45.5,
       "isSoldOut": false,
-      "avgPricePerPing": 30.3,
+      "avgPricePerPing": 30.8,
       "minPricePerPing": 29.2,
-      "maxPricePerPing": 31.7,
-      "avgTotalPrice": 733.7,
+      "maxPricePerPing": 35.5,
+      "avgTotalPrice": 760.3,
       "minTotalPrice": 599,
       "maxTotalPrice": 1000,
       "latestTransactionDate": "115/11/08",
@@ -202376,6 +202676,18 @@
           "totalPrice": 655,
           "layout": "2房2廳1衛",
           "parking": "土地3建物1車位0"
+        },
+        {
+          "source": "預售屋實登",
+          "isParking": false,
+          "dateRoc": "115/09/05",
+          "unit": "宜蘭縣壯圍鄉古亭村古亭路",
+          "floor": "一層",
+          "areaPing": 32.1,
+          "pricePerPing": 35.5,
+          "totalPrice": 1000,
+          "layout": "3房2廳1衛",
+          "parking": "一樓平面"
         },
         {
           "source": "預售屋實登",
@@ -202560,23 +202872,35 @@
     "searchTokens": "宜蘭市 宗硯大砌系列20 鎮平一路 宗硯建設有限公司 特定農業區甲種建築用地 住家用 鋼筋混凝土造 建管建師字第90032號 梅洲段573地號 自售:1150725~1170725; qppnmlokphlgfdg98cg 115/07/14 2026-07-14 115/02/10 2026-02-10 梅洲段573地號 梅洲段573-18地號 梅洲段573-19地號 梅洲段573-20地號 梅洲段573-21地號 梅洲段573-26地號 梅洲段573-25地號 梅洲段573-24地號 梅洲段573-23地號 梅洲段573-22地號 建管建師字第90032號 115/02/10 2026-02-10 建管建師字第90033號 115/02/10 2026-02-10 建管建師字第90034號 115/02/10 2026-02-10 建管建師字第90035號 115/02/10 2026-02-10 建管建師字第90036號 115/02/10 2026-02-10 建管建師字第90037號 115/02/10 2026-02-10 建管建師字第90038號 115/02/10 2026-02-10 建管建師字第90039號 115/02/10 2026-02-10 建管建師字第90040號 115/02/10 2026-02-10 建管建師字第90041號 115/02/10 2026-02-10",
     "salesStats": {
       "hasSalesData": true,
-      "soldUnits": 1,
-      "rawTxCount": 1,
-      "residentialCount": 1,
+      "soldUnits": 2,
+      "rawTxCount": 2,
+      "residentialCount": 2,
       "parkingCount": 0,
-      "presaleCount": 1,
+      "presaleCount": 2,
       "completedCount": 0,
       "totalHouseholds": 10,
-      "salesRate": 10,
+      "salesRate": 20,
       "isSoldOut": false,
-      "avgPricePerPing": 30.1,
-      "minPricePerPing": 30.1,
+      "avgPricePerPing": 29.3,
+      "minPricePerPing": 28.5,
       "maxPricePerPing": 30.1,
-      "avgTotalPrice": 1638,
-      "minTotalPrice": 1638,
+      "avgTotalPrice": 1594,
+      "minTotalPrice": 1550,
       "maxTotalPrice": 1638,
-      "latestTransactionDate": "115/09/03",
+      "latestTransactionDate": "115/11/12",
       "transactions": [
+        {
+          "source": "預售屋實登",
+          "isParking": false,
+          "dateRoc": "115/11/12",
+          "unit": "宜蘭縣宜蘭市鎮平一路",
+          "floor": "全",
+          "areaPing": 54.3,
+          "pricePerPing": 28.5,
+          "totalPrice": 1550,
+          "layout": "4房2廳4衛",
+          "parking": "土地1建物1車位0"
+        },
         {
           "source": "預售屋實登",
           "isParking": false,
@@ -203615,20 +203939,20 @@
     "searchTokens": "三星鄉 晴川境 晴川境 星德二路、雙義路交叉路口 騰豐建設股份有限公司 騰豐建設股份有限公司 住宅區 都市計畫內 (都市土地) 住宅區 住宅區 住宅、集合住宅 住宅/住商用 鋼筋混凝土(rc) rc (鋼筋混凝土) 建管建師字第90075號 義德段557地號 自售:1150911~1180910; qppnmllkqhlgfdg78cg 115/08/11 115/03/23 義德段557地號 義德段557-13地號 義德段557-22地號 義德段557-23地號 義德段557-24地號 義德段557-25地號 義德段557-14地號 義德段557-15地號 義德段557-16地號 義德段557-17地號 義德段557-18地號 義德段557-19地號 義德段557-20地號 義德段557-21地號 建管建師字第90075號 115/03/23 1150323 建管建師字第90076號 1150323 建管建師字第90077號 rppnmllkqhlgfdg88cg",
     "salesStats": {
       "hasSalesData": true,
-      "soldUnits": 2,
-      "rawTxCount": 2,
-      "residentialCount": 2,
+      "soldUnits": 6,
+      "rawTxCount": 6,
+      "residentialCount": 6,
       "parkingCount": 0,
-      "presaleCount": 2,
+      "presaleCount": 6,
       "completedCount": 0,
       "totalHouseholds": 24,
-      "salesRate": 8.3,
+      "salesRate": 25,
       "isSoldOut": false,
-      "avgPricePerPing": 24.6,
-      "minPricePerPing": 23.5,
+      "avgPricePerPing": 23.4,
+      "minPricePerPing": 22.5,
       "maxPricePerPing": 25.6,
-      "avgTotalPrice": 1014,
-      "minTotalPrice": 548,
+      "avgTotalPrice": 744,
+      "minTotalPrice": 526,
       "maxTotalPrice": 1480,
       "latestTransactionDate": "115/10/12",
       "transactions": [
@@ -203655,6 +203979,54 @@
           "totalPrice": 1480,
           "layout": "4房1廳5衛",
           "parking": "土地8建物1車位0"
+        },
+        {
+          "source": "預售屋實登",
+          "isParking": false,
+          "dateRoc": "115/10/03",
+          "unit": "宜蘭縣三星鄉義興路",
+          "floor": "四層",
+          "areaPing": 36.9,
+          "pricePerPing": 22.5,
+          "totalPrice": 830,
+          "layout": "3房2廳2衛",
+          "parking": "土地1建物1車位0"
+        },
+        {
+          "source": "預售屋實登",
+          "isParking": false,
+          "dateRoc": "115/09/27",
+          "unit": "宜蘭縣三星鄉義興路",
+          "floor": "四層",
+          "areaPing": 23.3,
+          "pricePerPing": 22.8,
+          "totalPrice": 533,
+          "layout": "2房1廳1衛",
+          "parking": "土地1建物1車位0"
+        },
+        {
+          "source": "預售屋實登",
+          "isParking": false,
+          "dateRoc": "115/09/27",
+          "unit": "宜蘭縣三星鄉義興路",
+          "floor": "三層",
+          "areaPing": 23.3,
+          "pricePerPing": 22.5,
+          "totalPrice": 526,
+          "layout": "2房1廳1衛",
+          "parking": "土地1建物1車位0"
+        },
+        {
+          "source": "預售屋實登",
+          "isParking": false,
+          "dateRoc": "115/09/27",
+          "unit": "宜蘭縣三星鄉義興路",
+          "floor": "五層",
+          "areaPing": 23.3,
+          "pricePerPing": 23.4,
+          "totalPrice": 547,
+          "layout": "2房1廳1衛",
+          "parking": "土地1建物1車位0"
         }
       ]
     },
@@ -203972,23 +204344,35 @@
     "searchTokens": "五結鄉 敘白勻川 敘白勻川 五結中路三段 向泰建設有限公司 向泰建設有限公司 特定農業區甲種建築用地 都市計畫外 (非都市土地) 特定農業區甲種建築用地 特定農業區甲種建築用地 住家用 住宅/住商用 鋼筋混凝土造 rc (鋼筋混凝土) 建管建師字第90169號 三興段1138地號 自售:1150831~1160531; qppnmlrkqhlgfdg76cg 115/08/17 115/07/03 三興段1138地號 三興段1138-2地號 三興段1138-12地號 三興段1138-13地號 三興段1138-14地號 三興段1138-15地號 三興段1138-16地號 三興段1138-17地號 三興段1138-18地號 三興段1138-19地號 三興段1138-20地號 三興段1138-21地號 三興段1138-3地號 三興段1138-22地號 三興段1138-23地號 三興段1138-24地號 三興段1138-25地號 三興段1138-26地號 三興段1138-27地號 三興段1138-4地號 三興段1138-5地號 三興段1138-6地號 三興段1138-8地號 三興段1138-9地號 三興段1138-10地號 三興段1138-11地號 建管建師字第90169號 115/07/03 1150703 建管建師字第90170號 1150703 建管建師字第90179號 1150703 建管建師字第90180號 1150703 建管建師字第90181號 1150703 建管建師字第90171號 1150703 建管建師字第90172號 1150703 建管建師字第90173號 1150703 建管建師字第90174號 1150703 建管建師字第90175號 1150703 建管建師字第90176號 1150703 建管建師字第90177號 1150703 建管建師字第90178號",
     "salesStats": {
       "hasSalesData": true,
-      "soldUnits": 4,
-      "rawTxCount": 4,
-      "residentialCount": 4,
+      "soldUnits": 5,
+      "rawTxCount": 5,
+      "residentialCount": 5,
       "parkingCount": 0,
-      "presaleCount": 4,
+      "presaleCount": 5,
       "completedCount": 0,
       "totalHouseholds": 13,
-      "salesRate": 30.8,
+      "salesRate": 38.5,
       "isSoldOut": false,
-      "avgPricePerPing": 28.4,
-      "minPricePerPing": 27.8,
+      "avgPricePerPing": 28.2,
+      "minPricePerPing": 27.4,
       "maxPricePerPing": 28.9,
-      "avgTotalPrice": 1960,
+      "avgTotalPrice": 1966,
       "minTotalPrice": 1900,
       "maxTotalPrice": 2000,
-      "latestTransactionDate": "115/11/05",
+      "latestTransactionDate": "115/11/14",
       "transactions": [
+        {
+          "source": "預售屋實登",
+          "isParking": false,
+          "dateRoc": "115/11/14",
+          "unit": "宜蘭縣五結鄉五結中路三段",
+          "floor": "全",
+          "areaPing": 72.5,
+          "pricePerPing": 27.4,
+          "totalPrice": 1990,
+          "layout": "4房2廳3衛",
+          "parking": "一樓平面"
+        },
         {
           "source": "預售屋實登",
           "isParking": false,
@@ -204198,23 +204582,35 @@
     "searchTokens": "五結鄉 筑丰 筑丰 孝威路 原和溙開發實業有限公司 原和溙開發實業有限公司 特定農業區甲種建築用地 都市計畫外 (非都市土地) 特定農業區甲種建築用地 特定農業區甲種建築用地 住家用 住宅/住商用 鋼筋混凝土造(rc) rc (鋼筋混凝土) 五鄉建字第09259號 孝威二段176-7地號 自售:1150826~1170826; qprnmlqlqhlgfdg96cg 115/08/26 115/06/16 孝威二段176-7地號 孝威二段176-6地號 孝威二段176-5地號 孝威二段176-4地號 孝威二段176-3地號 孝威二段176-2地號 孝威二段176-1地號 孝威二段176地號 五鄉建字第09259號 115/06/16 1150616 五鄉建字第09259-01號 1150616 五鄉建字第09259-02號 1150616 五鄉建字第09259-03號 1150616 五鄉建字第09259-04號 1150616 五鄉建字第09259-05號 1150616 五鄉建字第09259-06號 1150616 五鄉建字第09259-07號",
     "salesStats": {
       "hasSalesData": true,
-      "soldUnits": 2,
-      "rawTxCount": 2,
-      "residentialCount": 2,
+      "soldUnits": 3,
+      "rawTxCount": 3,
+      "residentialCount": 3,
       "parkingCount": 0,
-      "presaleCount": 2,
+      "presaleCount": 3,
       "completedCount": 0,
       "totalHouseholds": 8,
-      "salesRate": 25,
+      "salesRate": 37.5,
       "isSoldOut": false,
       "avgPricePerPing": 29.6,
       "minPricePerPing": 29.3,
       "maxPricePerPing": 29.9,
-      "avgTotalPrice": 850,
+      "avgTotalPrice": 860,
       "minTotalPrice": 850,
-      "maxTotalPrice": 850,
-      "latestTransactionDate": "115/11/07",
+      "maxTotalPrice": 880,
+      "latestTransactionDate": "115/11/10",
       "transactions": [
+        {
+          "source": "預售屋實登",
+          "isParking": false,
+          "dateRoc": "115/11/10",
+          "unit": "宜蘭縣五結鄉孝威路",
+          "floor": "全",
+          "areaPing": 29.8,
+          "pricePerPing": 29.6,
+          "totalPrice": 880,
+          "layout": "3房2廳3衛",
+          "parking": "土地2建物1車位0"
+        },
         {
           "source": "預售屋實登",
           "isParking": false,
@@ -207388,5 +207784,1421 @@
       "list": []
     },
     "supersededTx": []
+  },
+  {
+    "id": 601,
+    "numberCode": "",
+    "town": "羅東鎮",
+    "caseName": "和境境好",
+    "location": "羅莊街458號旁",
+    "builder": "佳峻建設股份有限公司",
+    "household": 122,
+    "householdRaw": "122",
+    "useZoning": "住宅區",
+    "zoningInfo": {
+      "planType": "都市計畫內 (都市土地)",
+      "planTypeShort": "都市計畫內",
+      "category": "住宅區",
+      "urbanZone": "住宅區",
+      "urbanSubZone": "住宅區",
+      "nonUrbanZone": null,
+      "nonUrbanZones": [],
+      "nonUrbanLandType": null,
+      "nonUrbanLandTypes": [],
+      "normalized": "住宅區",
+      "badgeText": "都市計畫 · 住宅區",
+      "badgeColor": "bg-blue-50 text-blue-800 border-blue-200"
+    },
+    "mainUse": "集合住宅",
+    "normalizedUse": "住宅/住商用",
+    "mainMaterial": "鋼筋混凝土造",
+    "normalizedMaterial": "RC (鋼筋混凝土)",
+    "sellingPeriod": "自售:無;代銷:1151001至全案銷售完畢終止;",
+    "mainLand": "東安段1327地號",
+    "allLands": [
+      "東安段1327地號"
+    ],
+    "permitNo": "建管建字第00044號",
+    "permitDateRaw": "1140324",
+    "permitDate": "114/03/24",
+    "permitDateAd": "2025-03-24",
+    "permitYearRoc": 114,
+    "permitYearAd": 2025,
+    "declareDateRaw": "1151013",
+    "declareDate": "115/10/13",
+    "declareDateAd": "2026-10-13",
+    "declareYearRoc": 115,
+    "declareYearAd": 2026,
+    "firstRegDateRaw": "",
+    "firstRegDate": "",
+    "firstRegDateAd": "",
+    "allPermits": [
+      {
+        "permitNo": "建管建字第00044號",
+        "dateRaw": "1140324",
+        "rocFormatted": "114/03/24",
+        "adDate": "2025-03-24"
+      }
+    ],
+    "searchTokens": "羅東鎮 和境境好 和境境好 羅莊街458號旁 佳峻建設股份有限公司 佳峻建設股份有限公司 住宅區 都市計畫內 (都市土地) 住宅區 住宅區 集合住宅 住宅/住商用 鋼筋混凝土造 rc (鋼筋混凝土) 建管建字第00044號 東安段1327地號 自售:無;代銷:1151001至全案銷售完畢終止; 115/10/13 114/03/24 東安段1327地號 建管建字第00044號 114/03/24",
+    "salesStats": {
+      "hasSalesData": false,
+      "soldUnits": 0,
+      "rawTxCount": 0,
+      "residentialCount": 0,
+      "parkingCount": 0,
+      "presaleCount": 0,
+      "completedCount": 0,
+      "totalHouseholds": 122,
+      "salesRate": 0,
+      "isSoldOut": false,
+      "avgPricePerPing": 0,
+      "minPricePerPing": 0,
+      "maxPricePerPing": 0,
+      "avgTotalPrice": 0,
+      "minTotalPrice": 0,
+      "maxTotalPrice": 0,
+      "latestTransactionDate": "",
+      "transactions": []
+    },
+    "landStats": {
+      "hasLandData": true,
+      "txCount": 1,
+      "latestLandDate": "112/10/14",
+      "avgLandPricePerPing": 32,
+      "minLandPrice": 32,
+      "maxLandPrice": 32,
+      "totalLandCostWan": 9157.3,
+      "totalLandAreaPing": 286.2,
+      "transactions": [
+        {
+          "dateRoc": "112/10/14",
+          "landParcel": "東安段1327地號",
+          "pricePerPing": 32,
+          "totalPrice": 9157.3,
+          "areaPing": 286.2,
+          "note": ""
+        }
+      ]
+    },
+    "_caseNameNorm": "和境境好",
+    "_allNorms": [
+      "和境境好"
+    ],
+    "supersededTx": [],
+    "cancelStats": {
+      "full": 0,
+      "partial": 0,
+      "total": 0,
+      "list": []
+    }
+  },
+  {
+    "id": 602,
+    "numberCode": "RPPNMLRLIILGFDG88CG",
+    "town": "冬山鄉",
+    "caseName": "鳳凰愛買30期",
+    "location": "大埤路",
+    "builder": "晨昇建設股份有限公司",
+    "household": 15,
+    "householdRaw": "15",
+    "useZoning": "農業區",
+    "zoningInfo": {
+      "planType": "都市計畫內 (都市土地)",
+      "planTypeShort": "都市計畫內",
+      "category": "都市農業區/保護區",
+      "urbanZone": "都市農業區",
+      "urbanSubZone": "農業區",
+      "nonUrbanZone": null,
+      "nonUrbanZones": [],
+      "nonUrbanLandType": null,
+      "nonUrbanLandTypes": [],
+      "normalized": "都市農業區/保護區",
+      "badgeText": "都市計畫 · 都市農業區",
+      "badgeColor": "bg-purple-50 text-purple-800 border-purple-200"
+    },
+    "mainUse": "住家用",
+    "normalizedUse": "住宅/住商用",
+    "mainMaterial": "鋼筋混凝土造",
+    "normalizedMaterial": "RC (鋼筋混凝土)",
+    "sellingPeriod": "自售:1151027~1181027;",
+    "mainLand": "大埤段350地號",
+    "allLands": [
+      "大埤段350地號",
+      "大埤段350-1地號",
+      "大埤段350-10地號",
+      "大埤段350-11地號",
+      "大埤段350-12地號",
+      "大埤段350-13地號",
+      "大埤段350-14地號",
+      "大埤段350-15地號",
+      "大埤段350-16地號",
+      "大埤段350-17地號",
+      "大埤段350-18地號",
+      "大埤段350-19地號",
+      "大埤段350-2地號",
+      "大埤段350-20地號",
+      "大埤段350-21地號",
+      "大埤段350-22地號",
+      "大埤段350-23地號",
+      "大埤段350-24地號",
+      "大埤段350-25地號",
+      "大埤段350-26地號",
+      "大埤段350-27地號",
+      "大埤段350-28地號",
+      "大埤段350-29地號",
+      "大埤段350-3地號",
+      "大埤段350-30地號",
+      "大埤段350-31地號",
+      "大埤段350-4地號",
+      "大埤段350-5地號",
+      "大埤段350-6地號",
+      "大埤段350-7地號",
+      "大埤段350-8地號",
+      "大埤段350-9地號"
+    ],
+    "permitNo": "建管建字第00089號",
+    "permitDateRaw": "1151005",
+    "permitDate": "115/10/05",
+    "permitDateAd": "2026-10-05",
+    "permitYearRoc": 115,
+    "permitYearAd": 2026,
+    "declareDateRaw": "1151027",
+    "declareDate": "115/10/27",
+    "declareDateAd": "2026-10-27",
+    "declareYearRoc": 115,
+    "declareYearAd": 2026,
+    "firstRegDateRaw": "",
+    "firstRegDate": "",
+    "firstRegDateAd": "",
+    "allPermits": [
+      {
+        "permitNo": "建管建字第00089號",
+        "dateRaw": "1151005",
+        "rocFormatted": "115/10/05",
+        "adDate": "2026-10-05"
+      },
+      {
+        "permitNo": "1151005",
+        "dateRaw": "建管建字第00090號",
+        "rocFormatted": "建管建字第00090號",
+        "adDate": ""
+      }
+    ],
+    "searchTokens": "冬山鄉 鳳凰愛買30期 鳳凰愛買30期 鳳凰愛買第30期 鳳凰愛買第三十期 鳳凰愛買三十期 鳳凰愛買30 大埤路 晨昇建設股份有限公司 晨昇建設股份有限公司 農業區 都市計畫內 (都市土地) 都市農業區/保護區 都市農業區/保護區 住家用 住宅/住商用 鋼筋混凝土造 rc (鋼筋混凝土) 建管建字第00089號 大埤段350地號 自售:1151027~1181027; rppnmlrliilgfdg88cg 115/10/27 115/10/05 大埤段350地號 大埤段350-1地號 大埤段350-10地號 大埤段350-11地號 大埤段350-12地號 大埤段350-13地號 大埤段350-14地號 大埤段350-15地號 大埤段350-16地號 大埤段350-17地號 大埤段350-18地號 大埤段350-19地號 大埤段350-2地號 大埤段350-20地號 大埤段350-21地號 大埤段350-22地號 大埤段350-23地號 大埤段350-24地號 大埤段350-25地號 大埤段350-26地號 大埤段350-27地號 大埤段350-28地號 大埤段350-29地號 大埤段350-3地號 大埤段350-30地號 大埤段350-31地號 大埤段350-4地號 大埤段350-5地號 大埤段350-6地號 大埤段350-7地號 大埤段350-8地號 大埤段350-9地號 建管建字第00089號 115/10/05 1151005 建管建字第00090號",
+    "salesStats": {
+      "hasSalesData": false,
+      "soldUnits": 0,
+      "rawTxCount": 0,
+      "residentialCount": 0,
+      "parkingCount": 0,
+      "presaleCount": 0,
+      "completedCount": 0,
+      "totalHouseholds": 15,
+      "salesRate": 0,
+      "isSoldOut": false,
+      "avgPricePerPing": 0,
+      "minPricePerPing": 0,
+      "maxPricePerPing": 0,
+      "avgTotalPrice": 0,
+      "minTotalPrice": 0,
+      "maxTotalPrice": 0,
+      "latestTransactionDate": "",
+      "transactions": []
+    },
+    "landStats": {
+      "hasLandData": false,
+      "txCount": 0,
+      "latestLandDate": "",
+      "avgLandPricePerPing": 0,
+      "minLandPrice": 0,
+      "maxLandPrice": 0,
+      "totalLandCostWan": 0,
+      "totalLandAreaPing": 0,
+      "transactions": []
+    },
+    "_caseNameNorm": "鳳凰愛買30期",
+    "_allNorms": [
+      "鳳凰愛買30期"
+    ],
+    "supersededTx": [],
+    "cancelStats": {
+      "full": 0,
+      "partial": 0,
+      "total": 0,
+      "list": []
+    }
+  },
+  {
+    "id": 603,
+    "numberCode": "",
+    "town": "礁溪鄉",
+    "caseName": "十里稻香湖與松",
+    "location": "茅埔一路155號旁",
+    "builder": "暉達國際開發股份有限公司",
+    "household": 77,
+    "householdRaw": "77",
+    "useZoning": "特定農業區甲種建築用地",
+    "zoningInfo": {
+      "planType": "都市計畫外 (非都市土地)",
+      "planTypeShort": "都市計畫外",
+      "category": "特定農業區甲種建築用地",
+      "urbanZone": null,
+      "urbanSubZone": null,
+      "nonUrbanZone": "特定農業區",
+      "nonUrbanZones": [
+        "特定農業區"
+      ],
+      "nonUrbanLandType": "甲種建築用地",
+      "nonUrbanLandTypes": [
+        "甲種建築用地"
+      ],
+      "normalized": "特定農業區甲種建築用地",
+      "badgeText": "非都 · 特定農業區 · 甲種建",
+      "badgeColor": "bg-amber-50 text-amber-800 border-amber-200"
+    },
+    "mainUse": "集合住宅",
+    "normalizedUse": "住宅/住商用",
+    "mainMaterial": "鋼筋混凝土造",
+    "normalizedMaterial": "RC (鋼筋混凝土)",
+    "sellingPeriod": "自售:1160101~1170630;",
+    "mainLand": "玉田一段601地號",
+    "allLands": [
+      "玉田一段601地號"
+    ],
+    "permitNo": "建管建師字第90203號",
+    "permitDateRaw": "1150730",
+    "permitDate": "115/07/30",
+    "permitDateAd": "2026-07-30",
+    "permitYearRoc": 115,
+    "permitYearAd": 2026,
+    "declareDateRaw": "1151102",
+    "declareDate": "115/11/02",
+    "declareDateAd": "2026-11-02",
+    "declareYearRoc": 115,
+    "declareYearAd": 2026,
+    "firstRegDateRaw": "",
+    "firstRegDate": "",
+    "firstRegDateAd": "",
+    "allPermits": [
+      {
+        "permitNo": "建管建師字第90203號",
+        "dateRaw": "1150730",
+        "rocFormatted": "115/07/30",
+        "adDate": "2026-07-30"
+      }
+    ],
+    "searchTokens": "礁溪鄉 十里稻香湖與松 十里稻香湖與松 茅埔一路155號旁 暉達國際開發股份有限公司 暉達國際開發股份有限公司 特定農業區甲種建築用地 都市計畫外 (非都市土地) 特定農業區甲種建築用地 特定農業區甲種建築用地 集合住宅 住宅/住商用 鋼筋混凝土造 rc (鋼筋混凝土) 建管建師字第90203號 玉田一段601地號 自售:1160101~1170630; 115/11/02 115/07/30 玉田一段601地號 建管建師字第90203號 115/07/30",
+    "salesStats": {
+      "hasSalesData": false,
+      "soldUnits": 0,
+      "rawTxCount": 0,
+      "residentialCount": 0,
+      "parkingCount": 0,
+      "presaleCount": 0,
+      "completedCount": 0,
+      "totalHouseholds": 77,
+      "salesRate": 0,
+      "isSoldOut": false,
+      "avgPricePerPing": 0,
+      "minPricePerPing": 0,
+      "maxPricePerPing": 0,
+      "avgTotalPrice": 0,
+      "minTotalPrice": 0,
+      "maxTotalPrice": 0,
+      "latestTransactionDate": "",
+      "transactions": []
+    },
+    "landStats": {
+      "hasLandData": true,
+      "txCount": 1,
+      "latestLandDate": "114/06/08",
+      "avgLandPricePerPing": 8.7,
+      "minLandPrice": 8.7,
+      "maxLandPrice": 8.7,
+      "totalLandCostWan": 5400,
+      "totalLandAreaPing": 622.4,
+      "transactions": [
+        {
+          "dateRoc": "114/06/08",
+          "landParcel": "玉田一段601地號",
+          "pricePerPing": 8.7,
+          "totalPrice": 5400,
+          "areaPing": 622.4,
+          "note": ""
+        }
+      ]
+    },
+    "_caseNameNorm": "十里稻香湖與松",
+    "_allNorms": [
+      "十里稻香湖與松"
+    ],
+    "supersededTx": [],
+    "cancelStats": {
+      "full": 0,
+      "partial": 0,
+      "total": 0,
+      "list": []
+    }
+  },
+  {
+    "id": 604,
+    "numberCode": "QPPNMLKKJILGFDG08CG",
+    "town": "冬山鄉",
+    "caseName": "晏京ALPHA",
+    "location": "義成路三段36巷",
+    "builder": "晏京國際開發股份有限公司",
+    "household": 138,
+    "householdRaw": "138",
+    "useZoning": "住宅區",
+    "zoningInfo": {
+      "planType": "都市計畫內 (都市土地)",
+      "planTypeShort": "都市計畫內",
+      "category": "住宅區",
+      "urbanZone": "住宅區",
+      "urbanSubZone": "住宅區",
+      "nonUrbanZone": null,
+      "nonUrbanZones": [],
+      "nonUrbanLandType": null,
+      "nonUrbanLandTypes": [],
+      "normalized": "住宅區",
+      "badgeText": "都市計畫 · 住宅區",
+      "badgeColor": "bg-blue-50 text-blue-800 border-blue-200"
+    },
+    "mainUse": "集合住宅、辦公室、停車空間",
+    "normalizedUse": "住宅/住商用",
+    "mainMaterial": "鋼筋混凝土造",
+    "normalizedMaterial": "RC (鋼筋混凝土)",
+    "sellingPeriod": "自售:無;代銷:1151101~1180430;",
+    "mainLand": "義成七段649地號",
+    "allLands": [
+      "義成七段649地號",
+      "義成七段655地號"
+    ],
+    "permitNo": "建管建字第00094號",
+    "permitDateRaw": "1140619",
+    "permitDate": "114/06/19",
+    "permitDateAd": "2025-06-19",
+    "permitYearRoc": 114,
+    "permitYearAd": 2025,
+    "declareDateRaw": "1151110",
+    "declareDate": "115/11/10",
+    "declareDateAd": "2026-11-10",
+    "declareYearRoc": 115,
+    "declareYearAd": 2026,
+    "firstRegDateRaw": "",
+    "firstRegDate": "",
+    "firstRegDateAd": "",
+    "allPermits": [
+      {
+        "permitNo": "建管建字第00094號",
+        "dateRaw": "1140619",
+        "rocFormatted": "114/06/19",
+        "adDate": "2025-06-19"
+      }
+    ],
+    "searchTokens": "冬山鄉 晏京alpha 晏京alpha 義成路三段36巷 晏京國際開發股份有限公司 晏京國際開發股份有限公司 住宅區 都市計畫內 (都市土地) 住宅區 住宅區 集合住宅、辦公室、停車空間 住宅/住商用 鋼筋混凝土造 rc (鋼筋混凝土) 建管建字第00094號 義成七段649地號 自售:無;代銷:1151101~1180430; qppnmlkkjilgfdg08cg 115/11/10 114/06/19 義成七段649地號 義成七段655地號 建管建字第00094號 114/06/19",
+    "salesStats": {
+      "hasSalesData": false,
+      "soldUnits": 0,
+      "rawTxCount": 0,
+      "residentialCount": 0,
+      "parkingCount": 0,
+      "presaleCount": 0,
+      "completedCount": 0,
+      "totalHouseholds": 138,
+      "salesRate": 0,
+      "isSoldOut": false,
+      "avgPricePerPing": 0,
+      "minPricePerPing": 0,
+      "maxPricePerPing": 0,
+      "avgTotalPrice": 0,
+      "minTotalPrice": 0,
+      "maxTotalPrice": 0,
+      "latestTransactionDate": "",
+      "transactions": []
+    },
+    "landStats": {
+      "hasLandData": true,
+      "txCount": 1,
+      "latestLandDate": "109/05/17",
+      "avgLandPricePerPing": 8.6,
+      "minLandPrice": 8.6,
+      "maxLandPrice": 8.6,
+      "totalLandCostWan": 2686.5,
+      "totalLandAreaPing": 312.4,
+      "transactions": [
+        {
+          "dateRoc": "109/05/17",
+          "landParcel": "義成七段655地號",
+          "pricePerPing": 8.6,
+          "totalPrice": 2686.5,
+          "areaPing": 312.4,
+          "note": ""
+        }
+      ]
+    },
+    "_caseNameNorm": "晏京alpha",
+    "_allNorms": [
+      "晏京alpha"
+    ],
+    "supersededTx": [],
+    "cancelStats": {
+      "full": 0,
+      "partial": 0,
+      "total": 0,
+      "list": []
+    }
+  },
+  {
+    "id": 605,
+    "numberCode": "QPQNMLKKJILGFDG18CG",
+    "town": "冬山鄉",
+    "caseName": "昕禾苑",
+    "location": "港尾路",
+    "builder": "曜宏建設有限公司",
+    "household": 3,
+    "householdRaw": "3",
+    "useZoning": "鄉村區乙種建築用地",
+    "zoningInfo": {
+      "planType": "都市計畫外 (非都市土地)",
+      "planTypeShort": "都市計畫外",
+      "category": "鄉村區乙種建築用地",
+      "urbanZone": null,
+      "urbanSubZone": null,
+      "nonUrbanZone": "鄉村區",
+      "nonUrbanZones": [
+        "鄉村區"
+      ],
+      "nonUrbanLandType": "乙種建築用地",
+      "nonUrbanLandTypes": [
+        "乙種建築用地"
+      ],
+      "normalized": "鄉村區乙種建築用地",
+      "badgeText": "非都 · 鄉村區 · 乙種建",
+      "badgeColor": "bg-emerald-50 text-emerald-800 border-emerald-200"
+    },
+    "mainUse": "住家用",
+    "normalizedUse": "住宅/住商用",
+    "mainMaterial": "鋼筋混凝土造",
+    "normalizedMaterial": "RC (鋼筋混凝土)",
+    "sellingPeriod": "自售:無;代銷:1151110~1160430;",
+    "mainLand": "福丸段40-2地號",
+    "allLands": [
+      "福丸段40-2地號",
+      "福丸段40-7地號",
+      "福丸段40-6地號"
+    ],
+    "permitNo": "建管建字第00041號",
+    "permitDateRaw": "1150518",
+    "permitDate": "115/05/18",
+    "permitDateAd": "2026-05-18",
+    "permitYearRoc": 115,
+    "permitYearAd": 2026,
+    "declareDateRaw": "1151110",
+    "declareDate": "115/11/10",
+    "declareDateAd": "2026-11-10",
+    "declareYearRoc": 115,
+    "declareYearAd": 2026,
+    "firstRegDateRaw": "",
+    "firstRegDate": "",
+    "firstRegDateAd": "",
+    "allPermits": [
+      {
+        "permitNo": "建管建字第00041號",
+        "dateRaw": "1150518",
+        "rocFormatted": "115/05/18",
+        "adDate": "2026-05-18"
+      },
+      {
+        "permitNo": "1150518",
+        "dateRaw": "建管建字第00042號",
+        "rocFormatted": "建管建字第00042號",
+        "adDate": ""
+      },
+      {
+        "permitNo": "1150518",
+        "dateRaw": "建管建字第00043號",
+        "rocFormatted": "建管建字第00043號",
+        "adDate": ""
+      }
+    ],
+    "searchTokens": "冬山鄉 昕禾苑 昕禾苑 港尾路 曜宏建設有限公司 曜宏建設有限公司 鄉村區乙種建築用地 都市計畫外 (非都市土地) 鄉村區乙種建築用地 鄉村區乙種建築用地 住家用 住宅/住商用 鋼筋混凝土造 rc (鋼筋混凝土) 建管建字第00041號 福丸段40-2地號 自售:無;代銷:1151110~1160430; qpqnmlkkjilgfdg18cg 115/11/10 115/05/18 福丸段40-2地號 福丸段40-7地號 福丸段40-6地號 建管建字第00041號 115/05/18 1150518 建管建字第00042號 1150518 建管建字第00043號",
+    "salesStats": {
+      "hasSalesData": false,
+      "soldUnits": 0,
+      "rawTxCount": 0,
+      "residentialCount": 0,
+      "parkingCount": 0,
+      "presaleCount": 0,
+      "completedCount": 0,
+      "totalHouseholds": 3,
+      "salesRate": 0,
+      "isSoldOut": false,
+      "avgPricePerPing": 0,
+      "minPricePerPing": 0,
+      "maxPricePerPing": 0,
+      "avgTotalPrice": 0,
+      "minTotalPrice": 0,
+      "maxTotalPrice": 0,
+      "latestTransactionDate": "",
+      "transactions": []
+    },
+    "landStats": {
+      "hasLandData": true,
+      "txCount": 3,
+      "latestLandDate": "114/07/31",
+      "avgLandPricePerPing": 8.9,
+      "minLandPrice": 8.8,
+      "maxLandPrice": 9.1,
+      "totalLandCostWan": 1773.3,
+      "totalLandAreaPing": 198.4,
+      "transactions": [
+        {
+          "dateRoc": "114/07/31",
+          "landParcel": "福丸段40地號",
+          "pricePerPing": 9.1,
+          "totalPrice": 900,
+          "areaPing": 99.2,
+          "note": "親友、員工、共有人或其他特殊關係間之交易；"
+        },
+        {
+          "dateRoc": "114/02/26",
+          "landParcel": "福丸段40地號",
+          "pricePerPing": 8.8,
+          "totalPrice": 349.3,
+          "areaPing": 39.7,
+          "note": ""
+        },
+        {
+          "dateRoc": "114/02/24",
+          "landParcel": "福丸段40地號",
+          "pricePerPing": 8.8,
+          "totalPrice": 524,
+          "areaPing": 59.5,
+          "note": "含土地增值稅或其他稅費149726元；"
+        }
+      ]
+    },
+    "_caseNameNorm": "昕禾苑",
+    "_allNorms": [
+      "昕禾苑"
+    ],
+    "supersededTx": [],
+    "cancelStats": {
+      "full": 0,
+      "partial": 0,
+      "total": 0,
+      "list": []
+    }
+  },
+  {
+    "id": 606,
+    "numberCode": "",
+    "town": "宜蘭市",
+    "caseName": "嵐天",
+    "location": "嵐峰路一段",
+    "builder": "發奇建設有限公司",
+    "household": 109,
+    "householdRaw": "109",
+    "useZoning": "第三種住宅區",
+    "zoningInfo": {
+      "planType": "都市計畫內 (都市土地)",
+      "planTypeShort": "都市計畫內",
+      "category": "住宅區",
+      "urbanZone": "住宅區",
+      "urbanSubZone": "第三種住宅區",
+      "nonUrbanZone": null,
+      "nonUrbanZones": [],
+      "nonUrbanLandType": null,
+      "nonUrbanLandTypes": [],
+      "normalized": "住宅區",
+      "badgeText": "都市計畫 · 住宅區",
+      "badgeColor": "bg-blue-50 text-blue-800 border-blue-200"
+    },
+    "mainUse": "集合住宅、店舖、管委會使用空間",
+    "normalizedUse": "住宅/住商用",
+    "mainMaterial": "鋼筋混凝土造",
+    "normalizedMaterial": "RC (鋼筋混凝土)",
+    "sellingPeriod": "自售:1151111~1200630;",
+    "mainLand": "進士段340地號",
+    "allLands": [
+      "進士段340地號"
+    ],
+    "permitNo": "建管字第00086號",
+    "permitDateRaw": "1150922",
+    "permitDate": "115/09/22",
+    "permitDateAd": "2026-09-22",
+    "permitYearRoc": 115,
+    "permitYearAd": 2026,
+    "declareDateRaw": "1151111",
+    "declareDate": "115/11/11",
+    "declareDateAd": "2026-11-11",
+    "declareYearRoc": 115,
+    "declareYearAd": 2026,
+    "firstRegDateRaw": "",
+    "firstRegDate": "",
+    "firstRegDateAd": "",
+    "allPermits": [
+      {
+        "permitNo": "建管字第00086號",
+        "dateRaw": "1150922",
+        "rocFormatted": "115/09/22",
+        "adDate": "2026-09-22"
+      }
+    ],
+    "searchTokens": "宜蘭市 嵐天 嵐天 嵐峰路一段 發奇建設有限公司 發奇建設有限公司 第三種住宅區 都市計畫內 (都市土地) 住宅區 住宅區 集合住宅、店舖、管委會使用空間 住宅/住商用 鋼筋混凝土造 rc (鋼筋混凝土) 建管字第00086號 進士段340地號 自售:1151111~1200630; 115/11/11 115/09/22 進士段340地號 建管字第00086號 115/09/22",
+    "salesStats": {
+      "hasSalesData": false,
+      "soldUnits": 0,
+      "rawTxCount": 0,
+      "residentialCount": 0,
+      "parkingCount": 0,
+      "presaleCount": 0,
+      "completedCount": 0,
+      "totalHouseholds": 109,
+      "salesRate": 0,
+      "isSoldOut": false,
+      "avgPricePerPing": 0,
+      "minPricePerPing": 0,
+      "maxPricePerPing": 0,
+      "avgTotalPrice": 0,
+      "minTotalPrice": 0,
+      "maxTotalPrice": 0,
+      "latestTransactionDate": "",
+      "transactions": []
+    },
+    "landStats": {
+      "hasLandData": true,
+      "txCount": 2,
+      "latestLandDate": "113/04/08",
+      "avgLandPricePerPing": 36.8,
+      "minLandPrice": 33.5,
+      "maxLandPrice": 40,
+      "totalLandCostWan": 34042.3,
+      "totalLandAreaPing": 926.4,
+      "transactions": [
+        {
+          "dateRoc": "113/04/08",
+          "landParcel": "進士段340地號",
+          "pricePerPing": 40,
+          "totalPrice": 18526.4,
+          "areaPing": 463.2,
+          "note": ""
+        },
+        {
+          "dateRoc": "105/11/08",
+          "landParcel": "進士段340地號",
+          "pricePerPing": 33.5,
+          "totalPrice": 15515.9,
+          "areaPing": 463.2,
+          "note": ""
+        }
+      ]
+    },
+    "_caseNameNorm": "嵐天",
+    "_allNorms": [
+      "嵐天"
+    ],
+    "supersededTx": [],
+    "cancelStats": {
+      "full": 0,
+      "partial": 0,
+      "total": 0,
+      "list": []
+    }
+  },
+  {
+    "id": 607,
+    "numberCode": "QPPNMLRKJILGFDG88DG",
+    "town": "羅東鎮",
+    "caseName": "雙榮匯",
+    "location": "光榮路",
+    "builder": "東亞建築經理股份有限公司",
+    "household": 31,
+    "householdRaw": "31",
+    "useZoning": "第一種產業專用區、第二種產業專用區",
+    "zoningInfo": {
+      "planType": "都市計畫內 (都市土地)",
+      "planTypeShort": "都市計畫內",
+      "category": "工業區/產業專用區",
+      "urbanZone": "都市計畫工業區",
+      "urbanSubZone": "第一種產業專用區第二種產業專用區",
+      "nonUrbanZone": null,
+      "nonUrbanZones": [],
+      "nonUrbanLandType": null,
+      "nonUrbanLandTypes": [],
+      "normalized": "工業區/產業專用區",
+      "badgeText": "都市計畫 · 都市計畫工業區",
+      "badgeColor": "bg-purple-50 text-purple-800 border-purple-200"
+    },
+    "mainUse": "一般零售場、一般事務所、集合住宅",
+    "normalizedUse": "住宅/住商用",
+    "mainMaterial": "鋼筋混凝土(RC)",
+    "normalizedMaterial": "RC (鋼筋混凝土)",
+    "sellingPeriod": "自售:無;代銷:1151201~1170930;1151201-1170930;",
+    "mainLand": "東榮二段10-1地號",
+    "allLands": [
+      "東榮二段10-1地號",
+      "東榮二段10-2地號",
+      "東榮二段10-3地號",
+      "東榮二段10-4地號",
+      "東榮二段11地號",
+      "東榮二段11-1地號",
+      "東榮二段11-2地號",
+      "東榮二段12地號",
+      "東榮二段12-1地號",
+      "東榮二段180地號"
+    ],
+    "permitNo": "建管建字第00668號",
+    "permitDateRaw": "1121124",
+    "permitDate": "112/11/24",
+    "permitDateAd": "2023-11-24",
+    "permitYearRoc": 112,
+    "permitYearAd": 2023,
+    "declareDateRaw": "1151117",
+    "declareDate": "115/11/17",
+    "declareDateAd": "2026-11-17",
+    "declareYearRoc": 115,
+    "declareYearAd": 2026,
+    "firstRegDateRaw": "",
+    "firstRegDate": "",
+    "firstRegDateAd": "",
+    "allPermits": [
+      {
+        "permitNo": "建管建字第00668號",
+        "dateRaw": "1121124",
+        "rocFormatted": "112/11/24",
+        "adDate": "2023-11-24"
+      }
+    ],
+    "searchTokens": "羅東鎮 雙榮匯 雙榮匯 光榮路 東亞建築經理股份有限公司 東亞建築經理股份有限公司 第一種產業專用區、第二種產業專用區 都市計畫內 (都市土地) 工業區/產業專用區 工業區/產業專用區 一般零售場、一般事務所、集合住宅 住宅/住商用 鋼筋混凝土(rc) rc (鋼筋混凝土) 建管建字第00668號 東榮二段10-1地號 自售:無;代銷:1151201~1170930;1151201-1170930; qppnmlrkjilgfdg88dg 115/11/17 112/11/24 東榮二段10-1地號 東榮二段10-2地號 東榮二段10-3地號 東榮二段10-4地號 東榮二段11地號 東榮二段11-1地號 東榮二段11-2地號 東榮二段12地號 東榮二段12-1地號 東榮二段180地號 建管建字第00668號 112/11/24",
+    "salesStats": {
+      "hasSalesData": false,
+      "soldUnits": 0,
+      "rawTxCount": 0,
+      "residentialCount": 0,
+      "parkingCount": 0,
+      "presaleCount": 0,
+      "completedCount": 0,
+      "totalHouseholds": 31,
+      "salesRate": 0,
+      "isSoldOut": false,
+      "avgPricePerPing": 0,
+      "minPricePerPing": 0,
+      "maxPricePerPing": 0,
+      "avgTotalPrice": 0,
+      "minTotalPrice": 0,
+      "maxTotalPrice": 0,
+      "latestTransactionDate": "",
+      "transactions": []
+    },
+    "landStats": {
+      "hasLandData": false,
+      "txCount": 0,
+      "latestLandDate": "",
+      "avgLandPricePerPing": 0,
+      "minLandPrice": 0,
+      "maxLandPrice": 0,
+      "totalLandCostWan": 0,
+      "totalLandAreaPing": 0,
+      "transactions": []
+    },
+    "_caseNameNorm": "雙榮匯",
+    "_allNorms": [
+      "雙榮匯"
+    ],
+    "supersededTx": [],
+    "cancelStats": {
+      "full": 0,
+      "partial": 0,
+      "total": 0,
+      "list": []
+    }
+  },
+  {
+    "id": 608,
+    "numberCode": "RPPNMLKLJILGFDG28CG",
+    "town": "三星鄉",
+    "caseName": "三星靜苑",
+    "location": "人和中路8巷",
+    "builder": "懿德建設有限公司",
+    "household": 24,
+    "householdRaw": "24",
+    "useZoning": "特定農業區甲種建築用地",
+    "zoningInfo": {
+      "planType": "都市計畫外 (非都市土地)",
+      "planTypeShort": "都市計畫外",
+      "category": "特定農業區甲種建築用地",
+      "urbanZone": null,
+      "urbanSubZone": null,
+      "nonUrbanZone": "特定農業區",
+      "nonUrbanZones": [
+        "特定農業區"
+      ],
+      "nonUrbanLandType": "甲種建築用地",
+      "nonUrbanLandTypes": [
+        "甲種建築用地"
+      ],
+      "normalized": "特定農業區甲種建築用地",
+      "badgeText": "非都 · 特定農業區 · 甲種建",
+      "badgeColor": "bg-amber-50 text-amber-800 border-amber-200"
+    },
+    "mainUse": "住家用",
+    "normalizedUse": "住宅/住商用",
+    "mainMaterial": "鋼筋混凝土造",
+    "normalizedMaterial": "RC (鋼筋混凝土)",
+    "sellingPeriod": "自售:1151201~1180630;",
+    "mainLand": "人和一段89地號",
+    "allLands": [
+      "人和一段89地號",
+      "人和一段89-1地號"
+    ],
+    "permitNo": "三鄉建字第14528號",
+    "permitDateRaw": "1150824",
+    "permitDate": "115/08/24",
+    "permitDateAd": "2026-08-24",
+    "permitYearRoc": 115,
+    "permitYearAd": 2026,
+    "declareDateRaw": "1151120",
+    "declareDate": "115/11/20",
+    "declareDateAd": "2026-11-20",
+    "declareYearRoc": 115,
+    "declareYearAd": 2026,
+    "firstRegDateRaw": "",
+    "firstRegDate": "",
+    "firstRegDateAd": "",
+    "allPermits": [
+      {
+        "permitNo": "三鄉建字第14528號",
+        "dateRaw": "1150824",
+        "rocFormatted": "115/08/24",
+        "adDate": "2026-08-24"
+      }
+    ],
+    "searchTokens": "三星鄉 三星靜苑 三星靜苑 人和中路8巷 懿德建設有限公司 懿德建設有限公司 特定農業區甲種建築用地 都市計畫外 (非都市土地) 特定農業區甲種建築用地 特定農業區甲種建築用地 住家用 住宅/住商用 鋼筋混凝土造 rc (鋼筋混凝土) 三鄉建字第14528號 人和一段89地號 自售:1151201~1180630; rppnmlkljilgfdg28cg 115/11/20 115/08/24 人和一段89地號 人和一段89-1地號 三鄉建字第14528號 115/08/24",
+    "salesStats": {
+      "hasSalesData": false,
+      "soldUnits": 0,
+      "rawTxCount": 0,
+      "residentialCount": 0,
+      "parkingCount": 0,
+      "presaleCount": 0,
+      "completedCount": 0,
+      "totalHouseholds": 24,
+      "salesRate": 0,
+      "isSoldOut": false,
+      "avgPricePerPing": 0,
+      "minPricePerPing": 0,
+      "maxPricePerPing": 0,
+      "avgTotalPrice": 0,
+      "minTotalPrice": 0,
+      "maxTotalPrice": 0,
+      "latestTransactionDate": "",
+      "transactions": []
+    },
+    "landStats": {
+      "hasLandData": true,
+      "txCount": 2,
+      "latestLandDate": "115/06/09",
+      "avgLandPricePerPing": 7.3,
+      "minLandPrice": 7,
+      "maxLandPrice": 7.5,
+      "totalLandCostWan": 9812,
+      "totalLandAreaPing": 1352.2,
+      "transactions": [
+        {
+          "dateRoc": "115/06/09",
+          "landParcel": "人和一段89地號",
+          "pricePerPing": 7.5,
+          "totalPrice": 5080,
+          "areaPing": 676.1,
+          "note": ""
+        },
+        {
+          "dateRoc": "113/02/22",
+          "landParcel": "人和一段89地號",
+          "pricePerPing": 7,
+          "totalPrice": 4732,
+          "areaPing": 676.1,
+          "note": ""
+        }
+      ]
+    },
+    "_caseNameNorm": "三星靜苑",
+    "_allNorms": [
+      "三星靜苑"
+    ],
+    "supersededTx": [],
+    "cancelStats": {
+      "full": 0,
+      "partial": 0,
+      "total": 0,
+      "list": []
+    }
+  },
+  {
+    "id": 609,
+    "numberCode": "QPRNMLPLJILGFDG88CG",
+    "town": "冬山鄉",
+    "caseName": "北岳。雙城",
+    "location": "光明路",
+    "builder": "北岳建設股份有限公司",
+    "household": 30,
+    "householdRaw": "30",
+    "useZoning": "住宅區",
+    "zoningInfo": {
+      "planType": "都市計畫內 (都市土地)",
+      "planTypeShort": "都市計畫內",
+      "category": "住宅區",
+      "urbanZone": "住宅區",
+      "urbanSubZone": "住宅區",
+      "nonUrbanZone": null,
+      "nonUrbanZones": [],
+      "nonUrbanLandType": null,
+      "nonUrbanLandTypes": [],
+      "normalized": "住宅區",
+      "badgeText": "都市計畫 · 住宅區",
+      "badgeColor": "bg-blue-50 text-blue-800 border-blue-200"
+    },
+    "mainUse": "集合住宅",
+    "normalizedUse": "住宅/住商用",
+    "mainMaterial": "鋼筋混凝土造",
+    "normalizedMaterial": "RC (鋼筋混凝土)",
+    "sellingPeriod": "自售:無;代銷:1151201~1181201;",
+    "mainLand": "義成二段119地號",
+    "allLands": [
+      "義成二段119地號",
+      "義成二段120地號"
+    ],
+    "permitNo": "建管建字第00045號",
+    "permitDateRaw": "1150529",
+    "permitDate": "115/05/29",
+    "permitDateAd": "2026-05-29",
+    "permitYearRoc": 115,
+    "permitYearAd": 2026,
+    "declareDateRaw": "1151125",
+    "declareDate": "115/11/25",
+    "declareDateAd": "2026-11-25",
+    "declareYearRoc": 115,
+    "declareYearAd": 2026,
+    "firstRegDateRaw": "",
+    "firstRegDate": "",
+    "firstRegDateAd": "",
+    "allPermits": [
+      {
+        "permitNo": "建管建字第00045號",
+        "dateRaw": "1150529",
+        "rocFormatted": "115/05/29",
+        "adDate": "2026-05-29"
+      }
+    ],
+    "searchTokens": "冬山鄉 北岳。雙城 北岳。雙城 光明路 北岳建設股份有限公司 北岳建設股份有限公司 住宅區 都市計畫內 (都市土地) 住宅區 住宅區 集合住宅 住宅/住商用 鋼筋混凝土造 rc (鋼筋混凝土) 建管建字第00045號 義成二段119地號 自售:無;代銷:1151201~1181201; qprnmlpljilgfdg88cg 115/11/25 115/05/29 義成二段119地號 義成二段120地號 建管建字第00045號 115/05/29",
+    "salesStats": {
+      "hasSalesData": false,
+      "soldUnits": 0,
+      "rawTxCount": 0,
+      "residentialCount": 0,
+      "parkingCount": 0,
+      "presaleCount": 0,
+      "completedCount": 0,
+      "totalHouseholds": 30,
+      "salesRate": 0,
+      "isSoldOut": false,
+      "avgPricePerPing": 0,
+      "minPricePerPing": 0,
+      "maxPricePerPing": 0,
+      "avgTotalPrice": 0,
+      "minTotalPrice": 0,
+      "maxTotalPrice": 0,
+      "latestTransactionDate": "",
+      "transactions": []
+    },
+    "landStats": {
+      "hasLandData": true,
+      "txCount": 1,
+      "latestLandDate": "111/04/30",
+      "avgLandPricePerPing": 9.5,
+      "minLandPrice": 9.5,
+      "maxLandPrice": 9.5,
+      "totalLandCostWan": 5514,
+      "totalLandAreaPing": 580.5,
+      "transactions": [
+        {
+          "dateRoc": "111/04/30",
+          "landParcel": "義成二段120地號",
+          "pricePerPing": 9.5,
+          "totalPrice": 5514,
+          "areaPing": 580.5,
+          "note": ""
+        }
+      ]
+    },
+    "_caseNameNorm": "北岳。雙城",
+    "_allNorms": [
+      "北岳。雙城"
+    ],
+    "supersededTx": [],
+    "cancelStats": {
+      "full": 0,
+      "partial": 0,
+      "total": 0,
+      "list": []
+    }
+  },
+  {
+    "id": 610,
+    "numberCode": "QPSNMLPLJILGFDG98CG",
+    "town": "冬山鄉",
+    "caseName": "北岳。織澍",
+    "location": "永安路",
+    "builder": "北岳建設股份有限公司",
+    "household": 10,
+    "householdRaw": "10",
+    "useZoning": "住宅區",
+    "zoningInfo": {
+      "planType": "都市計畫內 (都市土地)",
+      "planTypeShort": "都市計畫內",
+      "category": "住宅區",
+      "urbanZone": "住宅區",
+      "urbanSubZone": "住宅區",
+      "nonUrbanZone": null,
+      "nonUrbanZones": [],
+      "nonUrbanLandType": null,
+      "nonUrbanLandTypes": [],
+      "normalized": "住宅區",
+      "badgeText": "都市計畫 · 住宅區",
+      "badgeColor": "bg-blue-50 text-blue-800 border-blue-200"
+    },
+    "mainUse": "住家用",
+    "normalizedUse": "住宅/住商用",
+    "mainMaterial": "鋼筋混凝土造",
+    "normalizedMaterial": "RC (鋼筋混凝土)",
+    "sellingPeriod": "自售:無;代銷:1151201~1181201;",
+    "mainLand": "義成五段468-22地號",
+    "allLands": [
+      "義成五段468-22地號",
+      "義成五段468-23地號",
+      "義成五段468-13地號",
+      "義成五段468-12地號",
+      "義成五段468-10地號",
+      "義成五段468-11地號",
+      "義成五段468-9地號",
+      "義成五段468-8地號",
+      "義成五段468-6地號",
+      "義成五段468-7地號",
+      "義成五段468-5地號",
+      "義成五段468-1地號",
+      "義成五段468-21地號",
+      "義成五段468-20地號",
+      "義成五段468-18地號",
+      "義成五段468-19地號",
+      "義成五段468-17地號",
+      "義成五段468-16地號",
+      "義成五段468-14地號",
+      "義成五段468-15地號"
+    ],
+    "permitNo": "建管建字第00050號",
+    "permitDateRaw": "1150611",
+    "permitDate": "115/06/11",
+    "permitDateAd": "2026-06-11",
+    "permitYearRoc": 115,
+    "permitYearAd": 2026,
+    "declareDateRaw": "1151125",
+    "declareDate": "115/11/25",
+    "declareDateAd": "2026-11-25",
+    "declareYearRoc": 115,
+    "declareYearAd": 2026,
+    "firstRegDateRaw": "",
+    "firstRegDate": "",
+    "firstRegDateAd": "",
+    "allPermits": [
+      {
+        "permitNo": "建管建字第00050號",
+        "dateRaw": "1150611",
+        "rocFormatted": "115/06/11",
+        "adDate": "2026-06-11"
+      },
+      {
+        "permitNo": "1150611",
+        "dateRaw": "建管建字第00051號",
+        "rocFormatted": "建管建字第00051號",
+        "adDate": ""
+      },
+      {
+        "permitNo": "1150611",
+        "dateRaw": "建管建字第00052號",
+        "rocFormatted": "建管建字第00052號",
+        "adDate": ""
+      },
+      {
+        "permitNo": "1150611",
+        "dateRaw": "建管建字第00053號",
+        "rocFormatted": "建管建字第00053號",
+        "adDate": ""
+      },
+      {
+        "permitNo": "1150611",
+        "dateRaw": "建管建字第00054號",
+        "rocFormatted": "建管建字第00054號",
+        "adDate": ""
+      },
+      {
+        "permitNo": "1150611",
+        "dateRaw": "建管建字第00055號",
+        "rocFormatted": "建管建字第00055號",
+        "adDate": ""
+      },
+      {
+        "permitNo": "1150611",
+        "dateRaw": "建管建字第00056號",
+        "rocFormatted": "建管建字第00056號",
+        "adDate": ""
+      },
+      {
+        "permitNo": "1150611",
+        "dateRaw": "建管建字第00057號",
+        "rocFormatted": "建管建字第00057號",
+        "adDate": ""
+      },
+      {
+        "permitNo": "1150611",
+        "dateRaw": "建管建字第00058號",
+        "rocFormatted": "建管建字第00058號",
+        "adDate": ""
+      },
+      {
+        "permitNo": "1150611",
+        "dateRaw": "建管建字第00059號",
+        "rocFormatted": "建管建字第00059號",
+        "adDate": ""
+      }
+    ],
+    "searchTokens": "冬山鄉 北岳。織澍 北岳。織澍 永安路 北岳建設股份有限公司 北岳建設股份有限公司 住宅區 都市計畫內 (都市土地) 住宅區 住宅區 住家用 住宅/住商用 鋼筋混凝土造 rc (鋼筋混凝土) 建管建字第00050號 義成五段468-22地號 自售:無;代銷:1151201~1181201; qpsnmlpljilgfdg98cg 115/11/25 115/06/11 義成五段468-22地號 義成五段468-23地號 義成五段468-13地號 義成五段468-12地號 義成五段468-10地號 義成五段468-11地號 義成五段468-9地號 義成五段468-8地號 義成五段468-6地號 義成五段468-7地號 義成五段468-5地號 義成五段468-1地號 義成五段468-21地號 義成五段468-20地號 義成五段468-18地號 義成五段468-19地號 義成五段468-17地號 義成五段468-16地號 義成五段468-14地號 義成五段468-15地號 建管建字第00050號 115/06/11 1150611 建管建字第00051號 1150611 建管建字第00052號 1150611 建管建字第00053號 1150611 建管建字第00054號 1150611 建管建字第00055號 1150611 建管建字第00056號 1150611 建管建字第00057號 1150611 建管建字第00058號 1150611 建管建字第00059號",
+    "salesStats": {
+      "hasSalesData": false,
+      "soldUnits": 0,
+      "rawTxCount": 0,
+      "residentialCount": 0,
+      "parkingCount": 0,
+      "presaleCount": 0,
+      "completedCount": 0,
+      "totalHouseholds": 10,
+      "salesRate": 0,
+      "isSoldOut": false,
+      "avgPricePerPing": 0,
+      "minPricePerPing": 0,
+      "maxPricePerPing": 0,
+      "avgTotalPrice": 0,
+      "minTotalPrice": 0,
+      "maxTotalPrice": 0,
+      "latestTransactionDate": "",
+      "transactions": []
+    },
+    "landStats": {
+      "hasLandData": true,
+      "txCount": 1,
+      "latestLandDate": "111/04/08",
+      "avgLandPricePerPing": 9.4,
+      "minLandPrice": 9.4,
+      "maxLandPrice": 9.4,
+      "totalLandCostWan": 6868,
+      "totalLandAreaPing": 730.6,
+      "transactions": [
+        {
+          "dateRoc": "111/04/08",
+          "landParcel": "義成五段468地號",
+          "pricePerPing": 9.4,
+          "totalPrice": 6868,
+          "areaPing": 730.6,
+          "note": ""
+        }
+      ]
+    },
+    "_caseNameNorm": "北岳。織澍",
+    "_allNorms": [
+      "北岳。織澍"
+    ],
+    "supersededTx": [],
+    "cancelStats": {
+      "full": 0,
+      "partial": 0,
+      "total": 0,
+      "list": []
+    }
+  },
+  {
+    "id": 611,
+    "numberCode": "QPPNMLNJKILGFDG38CG",
+    "town": "三星鄉",
+    "caseName": "大隱觀邑",
+    "location": "農義路一段",
+    "builder": "仲和建築經理股份有限公司",
+    "household": 11,
+    "householdRaw": "11",
+    "useZoning": "特定農業區甲種建築用地",
+    "zoningInfo": {
+      "planType": "都市計畫外 (非都市土地)",
+      "planTypeShort": "都市計畫外",
+      "category": "特定農業區甲種建築用地",
+      "urbanZone": null,
+      "urbanSubZone": null,
+      "nonUrbanZone": "特定農業區",
+      "nonUrbanZones": [
+        "特定農業區"
+      ],
+      "nonUrbanLandType": "甲種建築用地",
+      "nonUrbanLandTypes": [
+        "甲種建築用地"
+      ],
+      "normalized": "特定農業區甲種建築用地",
+      "badgeText": "非都 · 特定農業區 · 甲種建",
+      "badgeColor": "bg-amber-50 text-amber-800 border-amber-200"
+    },
+    "mainUse": "住家用",
+    "normalizedUse": "住宅/住商用",
+    "mainMaterial": "鋼筋混凝土造",
+    "normalizedMaterial": "RC (鋼筋混凝土)",
+    "sellingPeriod": "自售:1151203~1180603;",
+    "mainLand": "大隱一段552地號",
+    "allLands": [
+      "大隱一段552地號",
+      "大隱一段552-1地號",
+      "大隱一段552-10地號",
+      "大隱一段552-11地號",
+      "大隱一段552-2地號",
+      "大隱一段552-3地號",
+      "大隱一段552-4地號",
+      "大隱一段552-5地號",
+      "大隱一段552-6地號",
+      "大隱一段552-7地號",
+      "大隱一段552-8地號",
+      "大隱一段552-9地號"
+    ],
+    "permitNo": "三鄉建字第03338-02號",
+    "permitDateRaw": "1140227",
+    "permitDate": "114/02/27",
+    "permitDateAd": "2025-02-27",
+    "permitYearRoc": 114,
+    "permitYearAd": 2025,
+    "declareDateRaw": "1151203",
+    "declareDate": "115/12/03",
+    "declareDateAd": "2026-12-03",
+    "declareYearRoc": 115,
+    "declareYearAd": 2026,
+    "firstRegDateRaw": "",
+    "firstRegDate": "",
+    "firstRegDateAd": "",
+    "allPermits": [
+      {
+        "permitNo": "三鄉建字第03338-02號",
+        "dateRaw": "1140227",
+        "rocFormatted": "114/02/27",
+        "adDate": "2025-02-27"
+      },
+      {
+        "permitNo": "1140227",
+        "dateRaw": "三鄉建字第03338-03號",
+        "rocFormatted": "三鄉建字第03338-03號",
+        "adDate": ""
+      },
+      {
+        "permitNo": "1140227",
+        "dateRaw": "三鄉建字第03338-06號",
+        "rocFormatted": "三鄉建字第03338-06號",
+        "adDate": ""
+      },
+      {
+        "permitNo": "1140227",
+        "dateRaw": "三鄉建字第03338-05號",
+        "rocFormatted": "三鄉建字第03338-05號",
+        "adDate": ""
+      },
+      {
+        "permitNo": "1140227",
+        "dateRaw": "三鄉建字第03338-08號",
+        "rocFormatted": "三鄉建字第03338-08號",
+        "adDate": ""
+      },
+      {
+        "permitNo": "1140227",
+        "dateRaw": "三鄉建字第03338-09號",
+        "rocFormatted": "三鄉建字第03338-09號",
+        "adDate": ""
+      },
+      {
+        "permitNo": "1140227",
+        "dateRaw": "三鄉建字第03338-10號",
+        "rocFormatted": "三鄉建字第03338-10號",
+        "adDate": ""
+      },
+      {
+        "permitNo": "1140227",
+        "dateRaw": "三鄉建字第03338-11號",
+        "rocFormatted": "三鄉建字第03338-11號",
+        "adDate": ""
+      },
+      {
+        "permitNo": "1140227",
+        "dateRaw": "三鄉建字第03338-12號",
+        "rocFormatted": "三鄉建字第03338-12號",
+        "adDate": ""
+      },
+      {
+        "permitNo": "1140227",
+        "dateRaw": "三鄉建字第03338-13號",
+        "rocFormatted": "三鄉建字第03338-13號",
+        "adDate": ""
+      },
+      {
+        "permitNo": "1140227",
+        "dateRaw": "三鄉建字第03338-07號",
+        "rocFormatted": "三鄉建字第03338-07號",
+        "adDate": ""
+      }
+    ],
+    "searchTokens": "三星鄉 大隱觀邑 大隱觀邑 農義路一段 仲和建築經理股份有限公司 仲和建築經理股份有限公司 特定農業區甲種建築用地 都市計畫外 (非都市土地) 特定農業區甲種建築用地 特定農業區甲種建築用地 住家用 住宅/住商用 鋼筋混凝土造 rc (鋼筋混凝土) 三鄉建字第03338-02號 大隱一段552地號 自售:1151203~1180603; qppnmlnjkilgfdg38cg 115/12/03 114/02/27 大隱一段552地號 大隱一段552-1地號 大隱一段552-10地號 大隱一段552-11地號 大隱一段552-2地號 大隱一段552-3地號 大隱一段552-4地號 大隱一段552-5地號 大隱一段552-6地號 大隱一段552-7地號 大隱一段552-8地號 大隱一段552-9地號 三鄉建字第03338-02號 114/02/27 1140227 三鄉建字第03338-03號 1140227 三鄉建字第03338-06號 1140227 三鄉建字第03338-05號 1140227 三鄉建字第03338-08號 1140227 三鄉建字第03338-09號 1140227 三鄉建字第03338-10號 1140227 三鄉建字第03338-11號 1140227 三鄉建字第03338-12號 1140227 三鄉建字第03338-13號 1140227 三鄉建字第03338-07號",
+    "salesStats": {
+      "hasSalesData": false,
+      "soldUnits": 0,
+      "rawTxCount": 0,
+      "residentialCount": 0,
+      "parkingCount": 0,
+      "presaleCount": 0,
+      "completedCount": 0,
+      "totalHouseholds": 11,
+      "salesRate": 0,
+      "isSoldOut": false,
+      "avgPricePerPing": 0,
+      "minPricePerPing": 0,
+      "maxPricePerPing": 0,
+      "avgTotalPrice": 0,
+      "minTotalPrice": 0,
+      "maxTotalPrice": 0,
+      "latestTransactionDate": "",
+      "transactions": []
+    },
+    "landStats": {
+      "hasLandData": false,
+      "txCount": 0,
+      "latestLandDate": "",
+      "avgLandPricePerPing": 0,
+      "minLandPrice": 0,
+      "maxLandPrice": 0,
+      "totalLandCostWan": 0,
+      "totalLandAreaPing": 0,
+      "transactions": []
+    },
+    "_caseNameNorm": "大隱觀邑",
+    "_allNorms": [
+      "大隱觀邑"
+    ],
+    "supersededTx": [],
+    "cancelStats": {
+      "full": 0,
+      "partial": 0,
+      "total": 0,
+      "list": []
+    }
   }
 ]
