@@ -251289,7 +251289,7 @@
                     <div class="flex items-center justify-between gap-2 pt-2 border-t border-[#EBE5DA] text-[11px] sm:text-xs">
                         <span class="text-[#6E675B] font-mono truncate">備查: ${p.declareDate || '--'}</span>
                         <div class="flex items-center gap-2 shrink-0">
-                            ${p.mainParno ? `<a class="nlsc-pin-btn" href="${buildNlscMapUrl(p.mainParno)}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation(); copyParcelAsync('${escapeHtml(p.mainLand || '').replace(/'/g, '&#39;')}')" title="開啟國土測繪雲地籍圖（${escapeHtml(p.mainLand || '')}）">📍 地籍圖</a>` : ''}
+                            ${p.mainParno ? `<a class="nlsc-pin-btn" href="${buildNlscMapUrl(p.mainParno)}" target="_blank" rel="noopener noreferrer" data-copy="${escapeHtml(p.mainLand || '')}" onclick="event.stopPropagation(); copyParcelAsync(this.dataset.copy)" title="開啟國土測繪雲地籍圖（${escapeHtml(p.mainLand || '')}）">📍 地籍圖</a>` : ''}
                             <span class="text-[#7A5338] font-bold flex items-center gap-0.5">
                                 實登詳情 ➔
                             </span>
@@ -251373,7 +251373,7 @@
                     <td class="py-2.5 px-3 text-[#423E37] max-w-xs text-xs" title="${escapeHtml(p.location || p.mainLand || '')}">
                         <div class="flex items-center gap-1.5 min-w-0">
                             <span class="truncate">${escapeHtml(p.location || p.mainLand || '--')}</span>
-                            ${p.mainParno ? `<a class="nlsc-pin-icon shrink-0" href="${buildNlscMapUrl(p.mainParno)}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation(); copyParcelAsync('${escapeHtml(p.mainLand || '').replace(/'/g, '&#39;')}')" title="開啟國土測繪雲地籍圖（${escapeHtml(p.mainLand || '')}）">📍</a>` : ''}
+                            ${p.mainParno ? `<a class="nlsc-pin-icon shrink-0" href="${buildNlscMapUrl(p.mainParno)}" target="_blank" rel="noopener noreferrer" data-copy="${escapeHtml(p.mainLand || '')}" onclick="event.stopPropagation(); copyParcelAsync(this.dataset.copy)" title="開啟國土測繪雲地籍圖（${escapeHtml(p.mainLand || '')}）">📍</a>` : ''}
                         </div>
                     </td>
                     <!-- 建照核發日 -->
@@ -252900,13 +252900,13 @@
                 if (l.p && l.p.length === 12) {
                     const url = buildNlscMapUrl(l.p);
                     const copyText = (p.town || '') + (l.m || l.r || '');
-                    const safeCopy = escapeHtml(copyText).replace(/'/g, '&#39;');
+                    const safeCopy = escapeHtml(copyText);
                     if (l.m) {
                         const newShort = shortLotLabel(l.m);
-                        return '<a class="nlsc-lot-link nlsc-lot-mapped" href="' + url + '" target="_blank" rel="noopener noreferrer" onclick="copyParcelAsync('' + safeCopy + '')" title="舊段重測對照：' + escapeHtml(l.r) + ' → ' + escapeHtml(l.m) + '">' +
+                        return '<a class="nlsc-lot-link nlsc-lot-mapped" href="' + url + '" target="_blank" rel="noopener noreferrer" data-copy="' + safeCopy + '" onclick="copyParcelAsync(this.dataset.copy)" title="舊段重測對照：' + escapeHtml(l.r) + ' → ' + escapeHtml(l.m) + '">' +
                             '<span>📍</span><span>' + escapeHtml(rawShort) + ' → ' + escapeHtml(newShort) + '</span><span class="nlsc-remap-tag">重測</span></a>';
                     }
-                    return '<a class="nlsc-lot-link" href="' + url + '" target="_blank" rel="noopener noreferrer" onclick="copyParcelAsync('' + safeCopy + '')" title="開啟國土測繪雲定位：' + escapeHtml(l.r) + '">' +
+                    return '<a class="nlsc-lot-link" href="' + url + '" target="_blank" rel="noopener noreferrer" data-copy="' + safeCopy + '" onclick="copyParcelAsync(this.dataset.copy)" title="開啟國土測繪雲定位：' + escapeHtml(l.r) + '">' +
                         '<span>📍</span><span>' + escapeHtml(rawShort) + '</span></a>';
                 }
                 return '<span class="nlsc-lot-unresolved" title="此筆為重測前舊段且查無官方一對一對照，請至宜蘭地政查詢確認">舊段待確認：' + escapeHtml(rawShort) +
