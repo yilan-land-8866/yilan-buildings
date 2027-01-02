@@ -1,4 +1,5 @@
 const fs = require('fs');
+const { responsiveCss, responsiveJs } = require('./responsive_tables');
 const path = require('path');
 
 const rootDir = path.resolve(__dirname, '..');
@@ -1358,6 +1359,7 @@ const htmlTemplate = `<!DOCTYPE html>
             #tabSearchBtn svg, #tabBuildersBtn svg, #tabStatsBtn svg, #tabUpdateBtn svg { display: none; }
         }
     </style>
+    ${responsiveCss}
 </head>
 <body class="antialiased min-h-screen flex flex-col selection:bg-[#DCD3C3] selection:text-[#1C1B18]${CHRISTMAS_THEME ? ' xmas' : ''}${CNY_THEME ? ' cny' : ''}">
 
@@ -1883,20 +1885,20 @@ const htmlTemplate = `<!DOCTYPE html>
             <div class="bg-gradient-to-r from-[#241E19] via-[#352B23] to-[#241E19] rounded-3xl p-6 sm:p-8 text-[#FAF8F5] shadow-md border border-[#4A3D31]">
                 <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
                     <div class="space-y-3 max-w-4xl">
-                        <div class="flex items-center gap-2">
+                        <div class="flex items-center gap-2 rt-stats-meta">
                             <span class="px-3 py-1 rounded-full text-xs font-bold font-mono bg-[#E5C392] text-[#241E19]">實證大數據經驗模型</span>
-                            <span class="text-xs text-[#D5C7B5]">全縣 581 建案 · 367 筆基地實價勾稽 · 295 筆雙向成交驗證</span>
+                            <span class="text-xs text-[#D5C7B5]"><span class="rt-phrase">全縣 581 建案</span> · <span class="rt-phrase">367 筆基地實價勾稽</span> · <span class="rt-phrase">295 筆雙向成交驗證</span></span>
                         </div>
                         <h2 class="text-xl sm:text-2xl lg:text-3xl font-serif-tc font-black tracking-wide text-[#FFFFFF] flex items-center gap-2">
-                            <span>📐 宜蘭建案「基地地價 ➔ 預售成交價」定價回歸公式</span>
+                            <span><span class="rt-phrase">📐 宜蘭建案</span> <span class="rt-phrase">「基地地價 ➔ 預售成交價」</span><span class="rt-phrase">定價回歸公式</span></span>
                         </h2>
                         
                         <!-- Formula Display Box -->
                         <div class="bg-[#1C1713]/80 border border-[#524436] rounded-2xl p-4 sm:p-5 mt-2">
                             <div class="text-center sm:text-left">
                                 <span class="text-xs sm:text-sm font-semibold text-[#D5C7B5] block mb-1">精確線性回歸經驗公式：</span>
-                                <div class="text-xl sm:text-2xl md:text-3xl font-serif-tc font-bold text-[#F4DCB9] tracking-wider">
-                                    建案成交均價 <span class="text-xs font-normal text-[#D5C7B5]">(萬/坪)</span> ＝ 0.595 × 基地成交單價 ＋ 18.42 萬/坪
+                                <div class="text-xl sm:text-2xl md:text-3xl font-serif-tc font-bold text-[#F4DCB9] tracking-wider rt-stats-formula">
+                                    <span class="rt-phrase">建案成交均價 <span class="text-xs font-normal text-[#D5C7B5]">(萬/坪)</span></span> <span class="rt-phrase">＝ 0.595 × 基地成交單價</span> <span class="rt-phrase">＋ 18.42 萬/坪</span>
                                 </div>
                             </div>
                         </div>
@@ -2150,7 +2152,7 @@ const htmlTemplate = `<!DOCTYPE html>
                 </div>
 
                 <!-- Table Footer Info -->
-                <div class="flex items-center justify-between text-xs text-[#6E675B] pt-1">
+                <div class="flex items-center justify-between text-xs text-[#6E675B] pt-1 rt-table-footer">
                     <span id="rTableCountDisplay">顯示 367 筆建案</span>
                     <span class="text-[11px] text-[#9E9689]">公式：預估售價 ＝ 0.595 × 基地單價 ＋ 18.42 萬/坪 · 點擊建案名稱可展開實登成交明細</span>
                 </div>
@@ -2412,14 +2414,14 @@ const htmlTemplate = `<!DOCTYPE html>
         ${CHRISTMAS_THEME ? XMAS_FOOTER_SCENE : ''}
         ${CNY_THEME ? CNY_FOOTER_SCENE_V2 : ''}
         <p class="font-serif-tc font-bold text-[#38342D] tracking-wide">宜蘭縣建案備查與實價登錄銷售檢索系統</p>
-        <p class="text-xs text-[#7A7366]">資料來源：內政部不動產交易實價查詢服務網 ＆ 經濟部商工登記資料庫 · <span class="whitespace-nowrap">最新更新日期：<b class="text-[#2C4A24] font-mono font-bold">${updateDateStr}</b></span></p>
+        <p class="text-xs text-[#7A7366]"><span class="rt-footer-part">資料來源：內政部不動產交易實價查詢服務網</span> ＆ <span class="rt-footer-part">經濟部商工登記資料庫</span> · <span class="whitespace-nowrap">最新更新日期：<b class="text-[#2C4A24] font-mono font-bold">${updateDateStr}</b></span></p>
     </footer>
 
     <!-- DETAIL MODAL -->
     <div id="detailModal" class="hidden fixed inset-0 z-50 overflow-y-auto bg-[#1C1B18]/70 backdrop-blur-sm flex items-center justify-center p-3.5 sm:p-5">
         <div class="bg-[#FFFFFF] rounded-2xl sm:rounded-3xl shadow-2xl border border-[#C5BCAD] max-w-4xl w-full max-h-[92vh] flex flex-col overflow-hidden animate-in fade-in zoom-in-95 duration-200">
             <!-- Modal Header -->
-            <div class="px-6 sm:px-8 py-4.5 sm:py-5 bg-[#1C1B18] text-[#FAF8F5] flex items-start justify-between border-b border-[#38342D]">
+            <div class="px-6 sm:px-8 py-4 sm:py-5 bg-[#1C1B18] text-[#FAF8F5] flex items-start justify-between border-b border-[#38342D]">
                 <div>
                     <div class="flex items-center gap-2 mb-1.5 flex-wrap">
                         <span id="modalTownBadge" class="px-2.5 py-0.5 text-xs font-bold rounded-full bg-[#38342D] text-[#E5C392] border border-[#544F45]"></span>
@@ -2440,7 +2442,7 @@ const htmlTemplate = `<!DOCTYPE html>
                 <!-- 1. 實價登錄銷售成效與單價行情 -->
                 <div class="bg-[#F4EFE6] p-4 sm:p-5 rounded-2xl border border-[#D5C7B5] shadow-xs space-y-3">
                     <div class="flex items-center justify-between flex-wrap gap-2">
-                        <span class="text-sm font-serif-tc font-black text-[#1C1B18] tracking-wide flex items-center gap-1.5">
+                        <span class="text-sm font-serif-tc font-black text-[#1C1B18] tracking-wide flex items-center gap-1.5 rt-title">
                             <svg class="w-4 h-4 text-[#4A5D44]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 3v11.25A2.25 2.25 0 006 16.5h2.25M3.75 3h-1.5m1.5 0h16.5m0 0h1.5m-1.5 0v11.25A2.25 2.25 0 0118 16.5h-2.25m-7.5 0h7.5m-7.5 0l-1 3m8.5-3l1 3m0 0l.5 1.5m-.5-1.5h-9.5m0 0l-.5 1.5M9 11.25l3-3m0 0l3 3m-3-3v7.5"/></svg>
                             <span>實價登錄銷售進度與成交行情</span>
                         </span>
@@ -2481,8 +2483,8 @@ const htmlTemplate = `<!DOCTYPE html>
 
                 <!-- 2. 各戶實價登錄成交明細表 -->
                 <div class="bg-[#FFFFFF] p-4 sm:p-5 rounded-2xl border border-[#DCD4C5] shadow-xs">
-                    <div class="flex items-center justify-between mb-2.5 flex-wrap gap-2">
-                        <span class="text-sm font-serif-tc font-bold text-[#1C1B18] tracking-wide flex items-center gap-1.5">
+                    <div class="flex items-center justify-between mb-2.5 flex-wrap gap-2 rt-title-row">
+                        <span class="text-sm font-serif-tc font-bold text-[#1C1B18] tracking-wide flex items-center gap-1.5 rt-title">
                             <svg class="w-4 h-4 text-[#7A5338]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 12h16.5m-16.5 3.75h16.5M3.75 19.5h16.5M5.625 4.5h12.75a1.875 1.875 0 010 3.75H5.625a1.875 1.875 0 010-3.75z"/></svg>
                             <span>各戶實價登錄成交明細清冊</span>
                             <span id="modalTransCountBadge" class="bg-[#EFEAE1] text-[#5C564C] px-2 py-0.2 rounded-full text-xs font-mono font-bold">0 筆交易</span>
@@ -2512,8 +2514,8 @@ const htmlTemplate = `<!DOCTYPE html>
 
                 <!-- 2.2 解約明細 -->
                 <div id="modalCancelSection" class="bg-[#FFFFFF] p-4 sm:p-5 rounded-2xl border border-[#E8CFCB] shadow-xs">
-                    <div class="flex items-center justify-between mb-2.5 flex-wrap gap-2">
-                        <span class="text-sm font-serif-tc font-bold text-[#1C1B18] tracking-wide flex items-center gap-1.5">
+                    <div class="flex items-center justify-between mb-2.5 flex-wrap gap-2 rt-title-row">
+                        <span class="text-sm font-serif-tc font-bold text-[#1C1B18] tracking-wide flex items-center gap-1.5 rt-title">
                             <span>解約明細</span>
                             <span id="modalCancelBadge" class="bg-[#FBEDEA] text-[#9B3B2F] px-2 py-0.2 rounded-full text-xs font-mono font-bold">0 戶</span>
                         </span>
@@ -2541,12 +2543,12 @@ const htmlTemplate = `<!DOCTYPE html>
 
                 <!-- 2.5 基地原始購地實價紀錄 (建商購地成本參考 - 獨立呈現) -->
                 <div class="bg-[#FFFFFF] p-4 sm:p-5 rounded-2xl border border-[#DCD4C5] shadow-xs">
-                    <div class="flex items-center justify-between mb-2.5 flex-wrap gap-2">
-                        <span class="text-sm font-serif-tc font-bold text-[#1C1B18] tracking-wide flex items-center gap-1.5">
+                    <div class="flex items-center justify-between mb-2.5 flex-wrap gap-2 rt-title-row">
+                        <span class="text-sm font-serif-tc font-bold text-[#1C1B18] tracking-wide flex items-center gap-1.5 rt-title">
                             <span class="text-base">🌱</span>
-                            <span>基地原始購地實價紀錄 (建商購地成本參考)</span>
-                            <span id="modalLandTxCountBadge" class="bg-[#EEF4EC] text-[#2C4A24] px-2 py-0.2 rounded-full text-xs font-mono font-bold">0 筆購地</span>
+                            <span class="rt-land-title"><span class="rt-phrase">基地原始購地實價紀錄</span> <span class="rt-phrase rt-land-sub">(建商購地成本參考)</span></span>
                         </span>
+                        <span id="modalLandTxCountBadge" class="bg-[#EEF4EC] text-[#2C4A24] px-2 py-0.5 rounded-full text-xs font-mono font-bold whitespace-nowrap shrink-0">0 筆購地</span>
                     </div>
 
                     <!-- Land KPI Overview Grid -->
@@ -2590,11 +2592,11 @@ const htmlTemplate = `<!DOCTYPE html>
 
                 <!-- 3. 起造建商商工檔案 -->
                 <div class="bg-[#FAF8F5] p-4 sm:p-5 rounded-2xl border border-[#DCD4C5] shadow-xs">
-                    <span class="text-sm font-serif-tc font-bold text-[#1C1B18] tracking-wide flex items-center gap-1.5 mb-2.5">
+                    <span class="text-sm font-serif-tc font-bold text-[#1C1B18] tracking-wide flex items-center gap-1.5 mb-2.5 rt-title">
                         <svg class="w-4 h-4 text-[#7A5338]" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
                         <span>起造公司與負責人商工檔案</span>
                     </span>
-                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs rt-builder-grid">
                         <div class="bg-[#FFFFFF] p-3 rounded-xl border border-[#DCD4C5]">
                             <span class="text-[#6E675B] block font-medium">負責人 / 代表人</span>
                             <span id="modalBuilderRep" class="text-sm font-serif-tc font-black text-[#7A5338] mt-0.5 block"></span>
@@ -5045,7 +5047,7 @@ const htmlTemplate = `<!DOCTYPE html>
             box.innerHTML =
                 '<div class="flex flex-wrap items-center justify-between gap-1.5 mb-2">' +
                     '<span class="text-xs font-bold text-[#1F4B38] flex items-center gap-1">🗺️ 地籍圖精準定位（國土測繪雲）</span>' +
-                    '<span class="text-[11px] text-[#6E675B]">' + summaryParts.join('・') + '</span>' +
+                    '<span class="text-[11px] text-[#6E675B]">' + summaryParts.map(function(v){return '<span class="rt-lots-summary">' + v + '</span>';}).join('・') + '</span>' +
                 '</div>' +
                 '<div class="flex flex-wrap gap-1.5' + (expanded && lots.length > 24 ? ' max-h-56 overflow-y-auto pr-1' : '') + '">' + pillsHtml + '</div>' +
                 toggleBtn;
@@ -5316,6 +5318,7 @@ const htmlTemplate = `<!DOCTYPE html>
         })();
     </script>
     <style>html:not(.vc-on) .visit-counter { display: none !important; }</style>
+    ${responsiveJs}
     <!-- 瀏覽人數計數器（abacus.jasoncameron.dev，免費免註冊） -->
     <script>
     (function () {
