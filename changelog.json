@@ -9,48 +9,6 @@
       "totalCases": 611,
       "addedCases": [
         {
-          "caseName": "水硯",
-          "town": "宜蘭市",
-          "builder": "昇築建設有限公司",
-          "household": 43
-        },
-        {
-          "caseName": "五集誠臻",
-          "town": "冬山鄉",
-          "builder": "五集建設有限公司",
-          "household": 65
-        },
-        {
-          "caseName": "鳳凰愛買31期",
-          "town": "冬山鄉",
-          "builder": "千水建設股份有限公司",
-          "household": 32
-        },
-        {
-          "caseName": "謙羽3",
-          "town": "五結鄉",
-          "builder": "唐承開發建設有限公司",
-          "household": 23
-        },
-        {
-          "caseName": "永玥和序",
-          "town": "宜蘭市",
-          "builder": "永玥建設有限公司",
-          "household": 6
-        },
-        {
-          "caseName": "松佑鑫時代",
-          "town": "員山鄉",
-          "builder": "松佑建設有限公司",
-          "household": 22
-        },
-        {
-          "caseName": "常青紅6-琢玉",
-          "town": "員山鄉",
-          "builder": "亦盛建設有限公司",
-          "household": 12
-        },
-        {
           "caseName": "和境境好",
           "town": "羅東鎮",
           "builder": "佳峻建設股份有限公司",
@@ -117,107 +75,29 @@
           "household": 11
         }
       ],
-      "removedCases": [
-        {
-          "caseName": "水硯",
-          "town": "宜蘭市",
-          "builder": "昇築建設有限公司",
-          "household": 42
-        },
-        {
-          "caseName": "五集誠臻",
-          "town": "冬山鄉",
-          "builder": "五集建設有限公司",
-          "household": 65
-        },
-        {
-          "caseName": "鳳凰愛買19期",
-          "town": "冬山鄉",
-          "builder": "千水建設股份有限公司",
-          "household": 42
-        },
-        {
-          "caseName": "謙羽3",
-          "town": "五結鄉",
-          "builder": "唐承開發建設有限公司",
-          "household": 23
-        },
-        {
-          "caseName": "永玥和序",
-          "town": "宜蘭市",
-          "builder": "永玥建設有限公司",
-          "household": 6
-        },
-        {
-          "caseName": "松佑鑫時代",
-          "town": "員山鄉",
-          "builder": "松佑建設有限公司",
-          "household": 22
-        },
-        {
-          "caseName": "常青紅6-琢玉",
-          "town": "員山鄉",
-          "builder": "亦盛建設有限公司",
-          "household": 12
-        }
-      ],
+      "removedCases": [],
       "presaleTx": {
-        "total": 156,
-        "caseCount": 28,
-        "tradeDateFrom": "111/06/28",
+        "total": 32,
+        "caseCount": 23,
+        "tradeDateFrom": "115/08/11",
         "tradeDateTo": "115/11/20",
         "byTown": {
-          "冬山鄉": 65,
-          "宜蘭市": 57,
-          "員山鄉": 11,
           "三星鄉": 9,
-          "五結鄉": 9,
+          "冬山鄉": 7,
+          "宜蘭市": 5,
+          "五結鄉": 5,
           "壯圍鄉": 3,
+          "員山鄉": 1,
           "礁溪鄉": 1,
           "羅東鎮": 1
         },
         "byCase": [
-          {
-            "caseName": "五集誠臻",
-            "town": "冬山鄉",
-            "count": 58,
-            "minPricePerPing": 22.4,
-            "maxPricePerPing": 32
-          },
-          {
-            "caseName": "水硯",
-            "town": "宜蘭市",
-            "count": 48,
-            "minPricePerPing": 25.2,
-            "maxPricePerPing": 40.6
-          },
-          {
-            "caseName": "松佑鑫時代",
-            "town": "員山鄉",
-            "count": 10,
-            "minPricePerPing": 20.7,
-            "maxPricePerPing": 24.8
-          },
           {
             "caseName": "晴川境",
             "town": "三星鄉",
             "count": 4,
             "minPricePerPing": 22.5,
             "maxPricePerPing": 23.4
-          },
-          {
-            "caseName": "謙羽3",
-            "town": "五結鄉",
-            "count": 4,
-            "minPricePerPing": 24.5,
-            "maxPricePerPing": 25.2
-          },
-          {
-            "caseName": "永玥和序",
-            "town": "宜蘭市",
-            "count": 4,
-            "minPricePerPing": 38.6,
-            "maxPricePerPing": 43.2
           },
           {
             "caseName": "丰野．哲隱五期",

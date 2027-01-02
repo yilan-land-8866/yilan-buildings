@@ -12,25 +12,142 @@ function txKey(t) {
 function rocToNum(s) { return Number(String(s || '').replace(/\D/g, '')) || 0; }
 
 function computeDiff(oldProjects, newProjects) {
-    const oldByCode = new Map(oldProjects.map(p => [p.numberCode || p.caseName, p]));
-    const newByCode = new Map(newProjects.map(p => [p.numberCode || p.caseName, p]));
+    const keyOf = p => p.numberCode || p.caseName;
+    const oldByCode = new Map(oldProjects.map(p => [keyOf(p), p]));
+    const newByCode = new Map(newProjects.map(p => [keyOf(p), p]));
+
+    // 內政部可能變更既有建案的備查編號或更名；沿用刷新時記錄的舊編號／舊名稱。
+    const previousFor = new Map();
+    const matchedOld = new Set();
+    for (const code of newByCode.keys()) {
+        if (oldByCode.has(code)) {
+            previousFor.set(code, oldByCode.get(code));
+            matchedOld.add(code);
+        }
+    }
+    for (const [code, p] of newByCode) {
+        if (previousFor.has(code)) continue;
+        let matches = [...new Set(p.prevNumberCodes || [])].filter(k => {
+            const o = oldByCode.get(k);
+            return o && !matchedOld.has(k) && o.town === p.town;
+        });
+        if (!matches.length) {
+            const former = new Set(p.formerNames || []);
+            matches = [...oldByCode.keys()].filter(k => {
+                if (matchedOld.has(k)) return false;
+                const o = oldByCode.get(k);
+                if (o.town !== p.town) return false;
+                // 舊案原本沒有備查編號，後來補上編號。
+                const sameIdentity = !!o.permitNo && o.permitNo === p.permitNo
+                    && !!o.permitDate && o.permitDate === p.permitDate
+                    && !!o.mainLand && o.mainLand === p.mainLand;
+                if (!sameIdentity) return false;
+                return former.has(o.caseName) || ((!o.numberCode || !p.numberCode) && o.caseName === p.caseName);
+            });
+        }
+        if (matches.length === 1) {
+            // 若多個新案都指向同一舊案，維持原本的新增／移除紀錄，避免誤配。
+            const k = matches[0];
+            const o = oldByCode.get(k);
+            const competitors = [...newByCode].filter(([otherCode, other]) => {
+                if (otherCode === code || previousFor.has(otherCode) || oldByCode.has(otherCode)) return false;
+                if (other.town !== o.town) return false;
+                return (other.prevNumberCodes || []).includes(k)
+                    || (!!o.permitNo && o.permitNo === other.permitNo
+                        && !!o.permitDate && o.permitDate === other.permitDate
+                        && !!o.mainLand && o.mainLand === other.mainLand
+                        && ((other.formerNames || []).includes(o.caseName)
+                            || ((!o.numberCode || !other.numberCode) && o.caseName === other.caseName)));
+            });
+            if (!competitors.length) {
+                previousFor.set(code, o);
+                matchedOld.add(k);
+            }
+        }
+    }
+
+    // 備查編號改變但未留下舊編號時，直接以同鄉鎮的案名、建照及基地／坐落辨識。
+    const ignored = new Set(['_', '-', '－', '—', '·', '•', '．', '・', '.']);
+    const norm = v => Array.from(String(v == null ? '' : v).normalize('NFKC'))
+        .filter(c => c.trim() && !ignored.has(c)).join('')
+        .replace(/臺/g, '台').replace(/褔/g, '福').toLowerCase();
+    const same = (a, b) => !!norm(a) && norm(a) === norm(b);
+    const stableMatch = (o, p) => {
+        if (o.town !== p.town) return false;
+        const samePermit = same(o.permitNo, p.permitNo)
+            && same(o.permitDate || o.permitDateRaw, p.permitDate || p.permitDateRaw);
+        const sameLand = same(o.mainLand, p.mainLand);
+        const sameLocation = same(o.location, p.location);
+        const sameName = same(o.caseName, p.caseName)
+            || (p.formerNames || []).some(n => same(n, o.caseName));
+        if (sameName) {
+            if (samePermit) return true;
+            // 建照資料補齊或變更時，仍須有相同基地與坐落，且案名一致。
+            if (sameLand && sameLocation && same(o.builder, p.builder)) return true;
+            if (!o.permitNo && !p.permitNo && (sameLand || sameLocation)) return true;
+            return false;
+        }
+        // 更名：同建照、同基地、同起造人。
+        return samePermit && sameLand && same(o.builder, p.builder);
+    };
+    {
+        const unmatchedNew = [...newByCode].filter(([code]) => !previousFor.has(code));
+        const unmatchedOld = [...oldByCode].filter(([code]) => !matchedOld.has(code));
+        const candidates = new Map(unmatchedNew.map(([code, p]) => [
+            code, unmatchedOld.filter(([, o]) => stableMatch(o, p)).map(([k]) => k)
+        ]));
+        for (const [code, matches] of candidates) {
+            if (matches.length !== 1) continue;
+            const k = matches[0];
+            const competitors = [...candidates].filter(([, ms]) => ms.includes(k));
+            if (competitors.length !== 1) continue;
+            previousFor.set(code, oldByCode.get(k));
+            matchedOld.add(k);
+        }
+    }
+
     const brief = p => ({ caseName: p.caseName, town: p.town, builder: p.builder || '', household: p.household || 0 });
-    const addedCases = [...newByCode.keys()].filter(k => !oldByCode.has(k)).map(k => brief(newByCode.get(k)));
-    const removedCases = [...oldByCode.keys()].filter(k => !newByCode.has(k)).map(k => brief(oldByCode.get(k)));
+    const addedCases = [...newByCode.keys()].filter(k => !previousFor.has(k)).map(k => brief(newByCode.get(k)));
+    const removedCases = [...oldByCode.keys()].filter(k => !matchedOld.has(k)).map(k => brief(oldByCode.get(k)));
 
     const byCase = [];
     let minD = null, maxD = null, total = 0;
-    for (const [code, p] of newByCode) {
-        const oldP = oldByCode.get(code);
-        const count = new Map();
-        ((oldP && oldP.salesStats && oldP.salesStats.transactions) || []).forEach(t => {
-            const k = txKey(t); count.set(k, (count.get(k) || 0) + 1);
-        });
-        const added = [];
-        ((p.salesStats && p.salesStats.transactions) || []).forEach(t => {
+    // 成交以交易本身的內容辨識，不受建案備查編號或成交歸屬改變影響。
+    // 內容完全相同但實際有多筆的成交，依原有筆數保留。
+    const txOf = p => (p && p.salesStats && p.salesStats.transactions) || [];
+    const oldTx = new Map();
+    const oldTxByProject = new Map();
+    const addTo = (map, k, entry) => {
+        if (!map.has(k)) map.set(k, []);
+        map.get(k).push(entry);
+    };
+    for (const o of oldProjects) {
+        const local = new Map();
+        for (const t of txOf(o)) {
             const k = txKey(t);
-            if (count.get(k) > 0) count.set(k, count.get(k) - 1); else added.push(t);
-        });
+            const entry = { used: false };
+            addTo(oldTx, k, entry);
+            addTo(local, k, entry);
+        }
+        oldTxByProject.set(o, local);
+    }
+    const take = (map, t) => {
+        const list = map && map.get(txKey(t));
+        if (!list) return false;
+        while (list.length) {
+            const entry = list.pop();
+            if (!entry.used) { entry.used = true; return true; }
+        }
+        return false;
+    };
+    const addedByCode = new Map();
+    // 先對應同一建案的成交，再全站比對轉移到其他建案的既有成交。
+    for (const [code, p] of newByCode) {
+        const local = oldTxByProject.get(previousFor.get(code));
+        addedByCode.set(code, txOf(p).filter(t => !take(local, t)));
+    }
+    for (const [code, p] of newByCode) {
+        const added = addedByCode.get(code).filter(t => !take(oldTx, t));
         const presale = added.filter(t => t.source === '預售屋實登' && !t.isParking);
         if (!presale.length) continue;
         presale.forEach(t => {
