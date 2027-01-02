@@ -191,6 +191,14 @@ main h2 svg,main h3 svg,#detailModal .rt-title svg{flex-shrink:0}
  #updateView table.rk-table > tbody > tr > td{min-width:0!important;box-sizing:border-box}
  #updateView table.rk-table td .rt-cell{width:auto!important}
 }
+
+#updateView table.rk-table td.rk-date .rk-value{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:14px;font-weight:800;white-space:nowrap;font-variant-numeric:tabular-nums}
+@media(max-width:639px){
+ #updateView table.rk-date-only td.rk-date .rk-value{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px;font-weight:800;letter-spacing:-.02em}
+ #updateView table.rk-date-only > thead th.rk-metric{font-size:11px}
+ #updateView table.rk-date-only > thead > tr > th.rk-metric{width:82px!important}
+ #updateView table.rk-date-only > thead > tr > th.rk-case{width:calc(100vw - 122px)!important}
+}
 `;
 const js = `
 (function(){
@@ -296,8 +304,8 @@ const js = `
   }
   var cw=wrap.clientWidth;if(!cw)return;
   var cfg=rankBoards[entry.id];
-  var rank=cfg.rank>=0?34:0;
-  var metric=cfg.date?88:92;
+  var rank=cfg.rank>=0&&!cfg.date?34:0;
+  var metric=cfg.date?82:92;
   var caseWidth=Math.max(110,cw-rank-metric);
   var total=0;
   heads.forEach(function(h){
@@ -343,7 +351,7 @@ const js = `
  Object.keys(rankBoards).forEach(function(id){
   var cfg=rankBoards[id],body=document.getElementById(id);if(!body)return;
   var table=body.closest('table'),hr=table.tHead.rows[0],heads=Array.from(hr.cells);
-  var first=[cfg.rank,2,cfg.metric].filter(function(i){return i>=0;});
+  var first=(cfg.date?[cfg.metric,2]:[cfg.rank,2,cfg.metric]).filter(function(i){return i>=0;});
   cfg.order=first.concat(heads.map(function(_,i){return i;}).filter(function(i){return first.indexOf(i)<0;}));
   cfg.count=heads.length;
   cfg.order.forEach(function(i){hr.appendChild(heads[i]);});
@@ -353,12 +361,16 @@ const js = `
   heads[3].classList.add('rk-secondary','rk-builder-head');
   var mh=heads[cfg.metric];mh.classList.add('rk-metric');
   cfg.originalHeader=mh.textContent.trim();
+  // 最新備查只依日期排序，移除不具排名意義的序號欄。
+  if(cfg.date&&cfg.rank>=0){heads[cfg.rank].remove();cfg.order=cfg.order.filter(function(i){return i!==cfg.rank;});}
   var old=specs[id][1],mapped={};
   cfg.order.forEach(function(orig,idx){if(old[orig+1])mapped[idx+1]=old[orig+1];});
   specs[id][1]=mapped;
   cfg.builder=cfg.order.indexOf(3);
   table.classList.add('rk-table');
-  if(cfg.date)table.classList.add(cfg.rank<0?'rk-date-only':'rk-date-table');
+  if(cfg.date){
+   table.classList.add('rk-date-only');
+  }
  });
 
  prepareRankRow=function(entry,tr){
@@ -382,7 +394,10 @@ const js = `
   sub.title=town+' · '+allBuilder;
   inner.appendChild(name);inner.appendChild(sub);caseCell.appendChild(inner);
 
-  if(cfg.rank>=0)cells[cfg.rank].classList.add('rk-rank');
+  if(cfg.rank>=0){
+   if(cfg.date)cells[cfg.rank].remove();
+   else cells[cfg.rank].classList.add('rk-rank');
+  }
   cells[1].classList.add('rk-secondary');
   cells[3].classList.add('rk-secondary','rk-builder');
 

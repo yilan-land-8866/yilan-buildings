@@ -863,6 +863,8 @@ const CNY_HEADER_PARADE = `<span class="cny-parade" aria-hidden="true"><span cla
 const CNY_WM_LANTERN = `<div class="cny-watermark" aria-hidden="true">` + cnyLanternSvg('cnyWM1') + `</div>`;
 const CNY_WM_INGOT = `<div class="cny-watermark" aria-hidden="true" style="width:64px;height:42px">` + CNY_INGOT + `</div>`;
 
+const CNY_HANDDRAWN = require('./cny_handdrawn');
+
 function buildHTML(updateDate) {
     console.log('📄 [Step 3/4] 編譯產生 index.html 與 宜蘭建案檢索系統.html...');
     const jsonData = fs.readFileSync(jsonPath, 'utf-8');
@@ -1333,7 +1335,7 @@ const htmlTemplate = `<!DOCTYPE html>
         }
     </style>
     ${CHRISTMAS_THEME ? XMAS_CSS + XMAS_CSS2 : ''}
-    ${CNY_THEME ? CNY_CSS : ''}
+    ${CNY_THEME ? CNY_CSS + CNY_HANDDRAWN.css : ''}
     <style id="layoutPolishCss">
         /* 版面與字級比例優化：分頁鈕、數據卡、排行榜說明避免不美觀的換行 */
         #tabSearchBtn, #tabBuildersBtn, #tabStatsBtn, #tabUpdateBtn { white-space: nowrap; }
@@ -1366,19 +1368,18 @@ const htmlTemplate = `<!DOCTYPE html>
     <!-- Top Navigation / Header -->
     <header class="bg-[#FFFFFF]/95 backdrop-blur-md border-b border-[#DCD4C5] sticky top-0 z-30 shadow-xs">
         ${CHRISTMAS_THEME ? XMAS_SVG_DEFS + XMAS_ORNAMENTS : ''}
-        ${CNY_THEME ? CNY_HEADER_LANTERNS : ''}
         <div class="fluid-container">
             <!-- Mobile: 2 rows (Row 1: Title/Badge/Export, Row 2: 4 Tabs) | Desktop: 1 row -->
             <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between py-2 sm:py-2.5 gap-2 sm:gap-4 sm:min-h-[4.5rem]">
                 
                 <!-- Row 1 on mobile / Left on desktop -->
-                <div class="flex items-center justify-between min-w-0 flex-1">
-                    <div class="min-w-0">
-                        <div class="flex items-center gap-2 flex-wrap">
+                <div class="flex items-center justify-between min-w-0 flex-1 hd-mrow">
+                    <div class="min-w-0 hd-mwrap">
+                        <div class="flex items-center gap-2 flex-wrap hd-minner">
                             <h1 class="text-base sm:text-2xl md:text-3xl font-serif-tc font-black tracking-tight sm:tracking-wide text-[#1C1B18] leading-tight truncate${CHRISTMAS_THEME ? ' pl-2 sm:pl-3 pt-1' : ''}">
-                                ${CHRISTMAS_THEME ? '<span class="xmas-title-wrap">' + XMAS_HAT_SVG + '宜蘭縣建案備查與實價登錄檢索</span>' : CNY_THEME ? '<span class="cny-title-wrap">' + CNY_PLUM_SVG + '宜蘭縣建案備查與實價登錄檢索</span>' : '宜蘭縣建案備查與實價登錄檢索'}
+                                ${CHRISTMAS_THEME ? '<span class="xmas-title-wrap">' + XMAS_HAT_SVG + '宜蘭縣建案備查與實價登錄檢索</span>' : CNY_THEME ? '<span class="cny-title-wrap">' + CNY_HANDDRAWN.title + '宜蘭縣建案備查與實價登錄檢索</span>' : '宜蘭縣建案備查與實價登錄檢索'}
                             </h1>
-                            ${CHRISTMAS_THEME ? '<span class="xmas-greet hidden sm:inline-flex" title="祝您聖誕快樂、新年如意">🎄 聖誕快樂</span><span class="xg-header-tree" aria-hidden="true">' + XMAS_TREE_SVG + '</span>' : ''}${CNY_THEME ? CNY_HEADER_PARADE : ''}
+                            ${CHRISTMAS_THEME ? '<span class="xmas-greet hidden sm:inline-flex" title="祝您聖誕快樂、新年如意">🎄 聖誕快樂</span><span class="xg-header-tree" aria-hidden="true">' + XMAS_TREE_SVG + '</span>' : ''}${CNY_THEME ? CNY_HANDDRAWN.parade : ''}
                             <button type="button" onclick="openChangelog()" title="查看每期更新日誌" class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[10.5px] sm:text-xs font-mono font-semibold bg-[#EEF4EC] text-[#2C4A24] border border-[#C5D9C0] hover:bg-[#DDEBD8] shrink-0">
                                 <span class="w-1.5 h-1.5 rounded-full bg-[#4A5D44] animate-pulse"></span>
                                 更新：${updateDateStr}
@@ -1451,14 +1452,13 @@ const htmlTemplate = `<!DOCTYPE html>
     <!-- Main Content Container -->
     <main class="fluid-container py-6 flex-1 w-full">
 
+        ${CNY_THEME ? CNY_HANDDRAWN.hero : ''}
         <!-- KPI Metrics Banner (簡潔流體卡片 - 隨篩選條件動態連動) -->
         ${CHRISTMAS_THEME ? XMAS_SKY : ''}
         <section id="kpiMetricsSection" class="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4.5 mb-6">
             
             <!-- 1. 建案備查總數 -->
             <div class="kpi-sparse bg-[#FFFFFF] p-4 sm:p-5 rounded-2xl border border-[#DCD4C5] shadow-xs flex items-center justify-between transition-all duration-200">
-                ${CNY_THEME ? CNY_ACCENTS[0] : ''}
-                ${CNY_THEME ? CNY_WM_LANTERN : ''}
                 ${CHRISTMAS_THEME ? XMAS_PEEK_DEER : ''}
                 <div>
                     <p id="kpiLabelTotalCases" class="text-xs font-semibold text-[#6E675B] uppercase tracking-wider truncate max-w-[140px] sm:max-w-none">建案備查總數</p>
@@ -1472,7 +1472,6 @@ const htmlTemplate = `<!DOCTYPE html>
 
             <!-- 2. 實登已售總戶數 -->
             <div class="bg-[#FFFFFF] p-4 sm:p-5 rounded-2xl border border-[#DCD4C5] shadow-xs flex items-center justify-between transition-all duration-200">
-                ${CNY_THEME ? CNY_ACCENTS[1] : ''}
                 <div>
                     <p class="kpi-sold-label text-xs font-semibold text-[#6E675B] uppercase tracking-wider flex items-center gap-1">
                         <span id="kpiLabelSoldUnits">實登已售總戶數</span>
@@ -1487,8 +1486,6 @@ const htmlTemplate = `<!DOCTYPE html>
 
             <!-- 3. 實登平均單價 -->
             <div class="kpi-sparse bg-[#FFFFFF] p-4 sm:p-5 rounded-2xl border border-[#DCD4C5] shadow-xs flex items-center justify-between transition-all duration-200">
-                ${CNY_THEME ? CNY_ACCENTS[2] : ''}
-                ${CNY_THEME ? CNY_WM_INGOT : ''}
                 <div>
                     <p id="kpiLabelAvgPrice" class="text-xs font-semibold text-[#6E675B] uppercase tracking-wider truncate max-w-[140px] sm:max-w-none">實登平均單價</p>
                     <h3 id="kpiAvgUnitPrice" class="text-2xl sm:text-3xl font-serif-tc font-bold text-[#7A5338] mt-0.5">--</h3>
@@ -1501,7 +1498,6 @@ const htmlTemplate = `<!DOCTYPE html>
 
             <!-- 4. 申報總戶數 -->
             <div class="bg-[#FFFFFF] p-4 sm:p-5 rounded-2xl border border-[#DCD4C5] shadow-xs flex items-center justify-between transition-all duration-200">
-                ${CNY_THEME ? CNY_ACCENTS[3] : ''}
                 ${CHRISTMAS_THEME ? XMAS_PEEK_SANTA : ''}
                 <div>
                     <p id="kpiLabelTotalHouseholds" class="text-xs font-semibold text-[#6E675B] uppercase tracking-wider truncate max-w-[140px] sm:max-w-none">申報總戶數</p>
@@ -2412,7 +2408,7 @@ const htmlTemplate = `<!DOCTYPE html>
     <!-- Footer -->
     <footer class="bg-[#FFFFFF] border-t border-[#DCD4C5] py-6 mt-12 text-center text-xs text-[#6E675B] no-print space-y-1">
         ${CHRISTMAS_THEME ? XMAS_FOOTER_SCENE : ''}
-        ${CNY_THEME ? CNY_FOOTER_SCENE_V2 : ''}
+        ${CNY_THEME ? CNY_HANDDRAWN.footer : ''}
         <p class="font-serif-tc font-bold text-[#38342D] tracking-wide">宜蘭縣建案備查與實價登錄銷售檢索系統</p>
         <p class="text-xs text-[#7A7366]"><span class="rt-footer-part">資料來源：內政部不動產交易實價查詢服務網</span> ＆ <span class="rt-footer-part">經濟部商工登記資料庫</span> · <span class="whitespace-nowrap">最新更新日期：<b class="text-[#2C4A24] font-mono font-bold">${updateDateStr}</b></span></p>
     </footer>
@@ -5165,8 +5161,8 @@ const htmlTemplate = `<!DOCTYPE html>
                     const sortedByDeclare = [...allProjects].filter(p => p.declareDateRaw || p.declareDate);
                     sortedByDeclare.sort((a, b) => String(b.declareDateRaw || b.declareDate || '').localeCompare(String(a.declareDateRaw || a.declareDate || '')));
                     const top5 = sortedByDeclare.slice(0, 5).map(p => ({
-                        '建案名稱': p.caseName,
                         '申報備查日': p.declareDate,
+                        '建案名稱': p.caseName,
                         '鄉鎮市': p.town,
                         '建設公司': p.builder,
                         '建照核准日': p.permitDate,
@@ -5178,8 +5174,8 @@ const htmlTemplate = `<!DOCTYPE html>
 
                     const allTx = [];
                     allProjects.forEach(p => (p.salesStats?.transactions || []).forEach(t => allTx.push({
-                        '建案名稱': p.caseName,
                         '成交日期': t.dateRoc,
+                        '建案名稱': p.caseName,
                         '鄉鎮市': p.town,
                         '起造建商': p.builder,
                         '交易戶別/樓層': t.unit,
