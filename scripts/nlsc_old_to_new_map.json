@@ -1,0 +1,2310 @@
+{
+  "generatedAt": "2027-01-02T06:46:05.529Z",
+  "count": 288,
+  "mappings": {
+    "礁溪鄉|玉田段|08660001": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "15020000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "宜蘭市|金六結段金結小段|00600008": {
+      "oldCode": "0307",
+      "newCode": "0696",
+      "newLand": "05850000",
+      "newTown": "宜蘭市",
+      "newName": "泰山段",
+      "source": "opendata"
+    },
+    "礁溪鄉|實踐段|03330001": {
+      "oldCode": "0383",
+      "newCode": "1003",
+      "newLand": "04420000",
+      "newTown": "礁溪鄉",
+      "newName": "實踐一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|實踐段|03330008": {
+      "oldCode": "0383",
+      "newCode": "1003",
+      "newLand": "04390000",
+      "newTown": "礁溪鄉",
+      "newName": "實踐一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|實踐段|03330000": {
+      "oldCode": "0383",
+      "newCode": "1003",
+      "newLand": "04410000",
+      "newTown": "礁溪鄉",
+      "newName": "實踐一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|實踐段|03330006": {
+      "oldCode": "0383",
+      "newCode": "1003",
+      "newLand": "12820000",
+      "newTown": "礁溪鄉",
+      "newName": "實踐一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|實踐段|03330007": {
+      "oldCode": "0383",
+      "newCode": "1003",
+      "newLand": "04400000",
+      "newTown": "礁溪鄉",
+      "newName": "實踐一段",
+      "source": "opendata"
+    },
+    "三星鄉|行健段|01580000": {
+      "oldCode": "0221",
+      "newCode": "0921",
+      "newLand": "01720000",
+      "newTown": "三星鄉",
+      "newName": "新行健段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780000": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10810000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780001": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10750000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780010": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10480000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780011": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10390000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780012": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10400000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780025": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10820000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780026": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10780000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780027": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10770000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780028": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10720000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780029": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10710000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780030": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10640000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780031": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10630000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780002": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10760000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780032": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10580000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780033": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10570000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780034": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10500000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780035": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10490000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780036": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10420000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780037": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10410000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780049": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10870000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780050": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10830000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780051": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10840000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780052": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10790000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780003": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10690000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780053": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10800000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780054": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10730000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780055": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10740000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780056": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10650000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780057": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10660000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780058": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10590000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780059": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10600000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780060": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10510000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780061": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10520000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780062": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10430000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780004": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10700000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780063": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10440000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780075": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10860000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780076": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10850000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780077": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10670000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780078": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10680000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780079": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10530000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780080": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10540000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780081": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10450000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780082": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10460000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780083": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10370000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780005": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10610000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780084": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10380000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780085": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10340000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780086": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10350000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780087": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10260000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780088": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10270000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780089": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10180000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780090": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10190000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780091": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10100000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780092": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10110000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780093": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10020000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780006": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10620000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780094": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10030000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780095": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "09950000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780014": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10280000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780015": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10290000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780016": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10200000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780017": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10210000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780018": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10120000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780019": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10130000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780020": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10040000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780021": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10050000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780007": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10550000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780022": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "09960000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780023": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "09970000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780024": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "09920000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780038": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10310000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780039": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10300000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780040": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10230000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780041": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10220000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780042": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10150000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780043": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10140000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780044": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10070000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780008": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10560000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780045": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10060000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780046": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "09990000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780047": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "09980000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780048": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "09930000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780064": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10320000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780065": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10330000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780066": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10240000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780067": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10250000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780068": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10160000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780069": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10170000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780009": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10470000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780070": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10080000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780071": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10090000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780072": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10000000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780073": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "10010000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|04780074": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "09940000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "五結鄉|孝威段|05780000": {
+      "oldCode": "0054",
+      "newCode": "0916",
+      "newLand": "00720000",
+      "newTown": "五結鄉",
+      "newName": "協孝一段",
+      "source": "opendata"
+    },
+    "宜蘭市|金六結段金結小段|00030023": {
+      "oldCode": "0307",
+      "newCode": "1002",
+      "newLand": "08190000",
+      "newTown": "宜蘭市",
+      "newName": "金六結五段",
+      "source": "opendata"
+    },
+    "五結鄉|大眾段|10670000": {
+      "oldCode": "0055",
+      "newCode": "0917",
+      "newLand": "03480000",
+      "newTown": "五結鄉",
+      "newName": "大眾一段",
+      "source": "opendata"
+    },
+    "五結鄉|大眾段|10680000": {
+      "oldCode": "0055",
+      "newCode": "0917",
+      "newLand": "03490000",
+      "newTown": "五結鄉",
+      "newName": "大眾一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|13940000": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "23570000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|13940001": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "23580000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|13940010": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "23690000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|13940011": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "23680000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|13940012": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "23710000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|13940013": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "23700000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|13940014": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "23730000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|13940015": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "23720000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|13940016": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "23750000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|13940017": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "23760000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|13940018": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "23770000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|13940019": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "23780000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|13940002": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "23590000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|13940020": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "23790000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|13940021": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "23800000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|13940022": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "23810000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|13940023": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "23820000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|13940024": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "23830000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|13940025": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "23850000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|13940026": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "23860000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|13940027": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "23870000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|13940028": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "23880000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|13940029": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "23890000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|13940003": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "23600000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|13940030": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "23900000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|13940031": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "23910000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|13940032": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "23920000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|13940033": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "23930000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|13940034": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "23960000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|13940035": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "23950000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|13940036": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "23980000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|13940037": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "23970000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|13940038": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "24000000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|13940039": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "23990000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|13940004": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "23610000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|13940040": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "24020000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|13940041": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "24010000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|13940042": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "24050000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|13940043": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "24030000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|13940044": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "24070000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|13940045": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "24060000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|13940046": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "24080000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|13940047": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "24090000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|13940048": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "24100000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|13940049": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "24110000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|13940005": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "23620000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|13940050": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "24120000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|13940051": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "24130000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|13940052": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "24150000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|13940053": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "24160000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|13940054": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "24170000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|13940055": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "24180000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|13940056": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "24190000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|13940057": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "24200000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|13940058": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "24210000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|13940059": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "24220000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|13940006": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "23630000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|13940007": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "23650000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|13940008": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "23660000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|13940009": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "23670000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "宜蘭市|振興段|04400000": {
+      "oldCode": "0310",
+      "newCode": "1007",
+      "newLand": "06300000",
+      "newTown": "宜蘭市",
+      "newName": "振興一段",
+      "source": "opendata"
+    },
+    "宜蘭市|振興段|04400001": {
+      "oldCode": "0310",
+      "newCode": "1007",
+      "newLand": "06310000",
+      "newTown": "宜蘭市",
+      "newName": "振興一段",
+      "source": "opendata"
+    },
+    "宜蘭市|振興段|04400010": {
+      "oldCode": "0310",
+      "newCode": "1007",
+      "newLand": "06400000",
+      "newTown": "宜蘭市",
+      "newName": "振興一段",
+      "source": "opendata"
+    },
+    "宜蘭市|振興段|04400002": {
+      "oldCode": "0310",
+      "newCode": "1007",
+      "newLand": "06320000",
+      "newTown": "宜蘭市",
+      "newName": "振興一段",
+      "source": "opendata"
+    },
+    "宜蘭市|振興段|04400003": {
+      "oldCode": "0310",
+      "newCode": "1007",
+      "newLand": "06330000",
+      "newTown": "宜蘭市",
+      "newName": "振興一段",
+      "source": "opendata"
+    },
+    "宜蘭市|振興段|04400032": {
+      "oldCode": "0310",
+      "newCode": "1007",
+      "newLand": "05900000",
+      "newTown": "宜蘭市",
+      "newName": "振興一段",
+      "source": "opendata"
+    },
+    "宜蘭市|振興段|04400033": {
+      "oldCode": "0310",
+      "newCode": "1007",
+      "newLand": "05910000",
+      "newTown": "宜蘭市",
+      "newName": "振興一段",
+      "source": "opendata"
+    },
+    "宜蘭市|振興段|04400034": {
+      "oldCode": "0310",
+      "newCode": "1007",
+      "newLand": "05940000",
+      "newTown": "宜蘭市",
+      "newName": "振興一段",
+      "source": "opendata"
+    },
+    "宜蘭市|振興段|04400035": {
+      "oldCode": "0310",
+      "newCode": "1007",
+      "newLand": "05950000",
+      "newTown": "宜蘭市",
+      "newName": "振興一段",
+      "source": "opendata"
+    },
+    "宜蘭市|振興段|04400036": {
+      "oldCode": "0310",
+      "newCode": "1007",
+      "newLand": "05980000",
+      "newTown": "宜蘭市",
+      "newName": "振興一段",
+      "source": "opendata"
+    },
+    "宜蘭市|振興段|04400037": {
+      "oldCode": "0310",
+      "newCode": "1007",
+      "newLand": "05990000",
+      "newTown": "宜蘭市",
+      "newName": "振興一段",
+      "source": "opendata"
+    },
+    "宜蘭市|振興段|04400038": {
+      "oldCode": "0310",
+      "newCode": "1007",
+      "newLand": "06020000",
+      "newTown": "宜蘭市",
+      "newName": "振興一段",
+      "source": "opendata"
+    },
+    "宜蘭市|振興段|04400039": {
+      "oldCode": "0310",
+      "newCode": "1007",
+      "newLand": "06030000",
+      "newTown": "宜蘭市",
+      "newName": "振興一段",
+      "source": "opendata"
+    },
+    "宜蘭市|振興段|04400004": {
+      "oldCode": "0310",
+      "newCode": "1007",
+      "newLand": "06340000",
+      "newTown": "宜蘭市",
+      "newName": "振興一段",
+      "source": "opendata"
+    },
+    "宜蘭市|振興段|04400040": {
+      "oldCode": "0310",
+      "newCode": "1007",
+      "newLand": "06060000",
+      "newTown": "宜蘭市",
+      "newName": "振興一段",
+      "source": "opendata"
+    },
+    "宜蘭市|振興段|04400041": {
+      "oldCode": "0310",
+      "newCode": "1007",
+      "newLand": "06070000",
+      "newTown": "宜蘭市",
+      "newName": "振興一段",
+      "source": "opendata"
+    },
+    "宜蘭市|振興段|04400042": {
+      "oldCode": "0310",
+      "newCode": "1007",
+      "newLand": "06080000",
+      "newTown": "宜蘭市",
+      "newName": "振興一段",
+      "source": "opendata"
+    },
+    "宜蘭市|振興段|04400005": {
+      "oldCode": "0310",
+      "newCode": "1007",
+      "newLand": "06350000",
+      "newTown": "宜蘭市",
+      "newName": "振興一段",
+      "source": "opendata"
+    },
+    "宜蘭市|振興段|04400006": {
+      "oldCode": "0310",
+      "newCode": "1007",
+      "newLand": "06360000",
+      "newTown": "宜蘭市",
+      "newName": "振興一段",
+      "source": "opendata"
+    },
+    "宜蘭市|振興段|04400007": {
+      "oldCode": "0310",
+      "newCode": "1007",
+      "newLand": "06370000",
+      "newTown": "宜蘭市",
+      "newName": "振興一段",
+      "source": "opendata"
+    },
+    "宜蘭市|振興段|04400008": {
+      "oldCode": "0310",
+      "newCode": "1007",
+      "newLand": "06380000",
+      "newTown": "宜蘭市",
+      "newName": "振興一段",
+      "source": "opendata"
+    },
+    "宜蘭市|振興段|04400009": {
+      "oldCode": "0310",
+      "newCode": "1007",
+      "newLand": "06390000",
+      "newTown": "宜蘭市",
+      "newName": "振興一段",
+      "source": "opendata"
+    },
+    "宜蘭市|振興段|15460000": {
+      "oldCode": "0310",
+      "newCode": "1009",
+      "newLand": "07050000",
+      "newTown": "宜蘭市",
+      "newName": "振興三段",
+      "source": "opendata"
+    },
+    "三星鄉|頂義段|04100000": {
+      "oldCode": "0220",
+      "newCode": "0920",
+      "newLand": "03680000",
+      "newTown": "三星鄉",
+      "newName": "新頂義段",
+      "source": "opendata"
+    },
+    "三星鄉|頂義段|04100002": {
+      "oldCode": "0220",
+      "newCode": "0920",
+      "newLand": "03690000",
+      "newTown": "三星鄉",
+      "newName": "新頂義段",
+      "source": "opendata"
+    },
+    "三星鄉|頂義段|04100003": {
+      "oldCode": "0220",
+      "newCode": "0920",
+      "newLand": "03700000",
+      "newTown": "三星鄉",
+      "newName": "新頂義段",
+      "source": "opendata"
+    },
+    "宜蘭市|振興段|09770000": {
+      "oldCode": "0310",
+      "newCode": "1008",
+      "newLand": "11760000",
+      "newTown": "宜蘭市",
+      "newName": "振興二段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|10790000": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "19090000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|10810000": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "19110000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|12840000": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "21650000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "宜蘭市|振興段|14180000": {
+      "oldCode": "0310",
+      "newCode": "1008",
+      "newLand": "07950000",
+      "newTown": "宜蘭市",
+      "newName": "振興二段",
+      "source": "opendata"
+    },
+    "宜蘭市|振興段|14180001": {
+      "oldCode": "0310",
+      "newCode": "1008",
+      "newLand": "07960000",
+      "newTown": "宜蘭市",
+      "newName": "振興二段",
+      "source": "opendata"
+    },
+    "宜蘭市|振興段|14180010": {
+      "oldCode": "0310",
+      "newCode": "1008",
+      "newLand": "08090000",
+      "newTown": "宜蘭市",
+      "newName": "振興二段",
+      "source": "opendata"
+    },
+    "宜蘭市|振興段|14180011": {
+      "oldCode": "0310",
+      "newCode": "1008",
+      "newLand": "08100000",
+      "newTown": "宜蘭市",
+      "newName": "振興二段",
+      "source": "opendata"
+    },
+    "宜蘭市|振興段|14180012": {
+      "oldCode": "0310",
+      "newCode": "1008",
+      "newLand": "08070000",
+      "newTown": "宜蘭市",
+      "newName": "振興二段",
+      "source": "opendata"
+    },
+    "宜蘭市|振興段|14180013": {
+      "oldCode": "0310",
+      "newCode": "1008",
+      "newLand": "08080000",
+      "newTown": "宜蘭市",
+      "newName": "振興二段",
+      "source": "opendata"
+    },
+    "宜蘭市|振興段|14180014": {
+      "oldCode": "0310",
+      "newCode": "1008",
+      "newLand": "08010000",
+      "newTown": "宜蘭市",
+      "newName": "振興二段",
+      "source": "opendata"
+    },
+    "宜蘭市|振興段|14180015": {
+      "oldCode": "0310",
+      "newCode": "1008",
+      "newLand": "08020000",
+      "newTown": "宜蘭市",
+      "newName": "振興二段",
+      "source": "opendata"
+    },
+    "宜蘭市|振興段|14180016": {
+      "oldCode": "0310",
+      "newCode": "1008",
+      "newLand": "08030000",
+      "newTown": "宜蘭市",
+      "newName": "振興二段",
+      "source": "opendata"
+    },
+    "宜蘭市|振興段|14180017": {
+      "oldCode": "0310",
+      "newCode": "1008",
+      "newLand": "08040000",
+      "newTown": "宜蘭市",
+      "newName": "振興二段",
+      "source": "opendata"
+    },
+    "宜蘭市|振興段|14180018": {
+      "oldCode": "0310",
+      "newCode": "1008",
+      "newLand": "08050000",
+      "newTown": "宜蘭市",
+      "newName": "振興二段",
+      "source": "opendata"
+    },
+    "宜蘭市|振興段|14180019": {
+      "oldCode": "0310",
+      "newCode": "1008",
+      "newLand": "08060000",
+      "newTown": "宜蘭市",
+      "newName": "振興二段",
+      "source": "opendata"
+    },
+    "宜蘭市|振興段|14180002": {
+      "oldCode": "0310",
+      "newCode": "1008",
+      "newLand": "08130000",
+      "newTown": "宜蘭市",
+      "newName": "振興二段",
+      "source": "opendata"
+    },
+    "宜蘭市|振興段|14170005": {
+      "oldCode": "0310",
+      "newCode": "1008",
+      "newLand": "07930000",
+      "newTown": "宜蘭市",
+      "newName": "振興二段",
+      "source": "opendata"
+    },
+    "宜蘭市|振興段|14180003": {
+      "oldCode": "0310",
+      "newCode": "1008",
+      "newLand": "08140000",
+      "newTown": "宜蘭市",
+      "newName": "振興二段",
+      "source": "opendata"
+    },
+    "宜蘭市|振興段|14180004": {
+      "oldCode": "0310",
+      "newCode": "1008",
+      "newLand": "08110000",
+      "newTown": "宜蘭市",
+      "newName": "振興二段",
+      "source": "opendata"
+    },
+    "宜蘭市|振興段|14180005": {
+      "oldCode": "0310",
+      "newCode": "1008",
+      "newLand": "08120000",
+      "newTown": "宜蘭市",
+      "newName": "振興二段",
+      "source": "opendata"
+    },
+    "宜蘭市|振興段|14180006": {
+      "oldCode": "0310",
+      "newCode": "1008",
+      "newLand": "07970000",
+      "newTown": "宜蘭市",
+      "newName": "振興二段",
+      "source": "opendata"
+    },
+    "宜蘭市|振興段|14180007": {
+      "oldCode": "0310",
+      "newCode": "1008",
+      "newLand": "07980000",
+      "newTown": "宜蘭市",
+      "newName": "振興二段",
+      "source": "opendata"
+    },
+    "宜蘭市|振興段|14180008": {
+      "oldCode": "0310",
+      "newCode": "1008",
+      "newLand": "07990000",
+      "newTown": "宜蘭市",
+      "newName": "振興二段",
+      "source": "opendata"
+    },
+    "宜蘭市|振興段|14180009": {
+      "oldCode": "0310",
+      "newCode": "1008",
+      "newLand": "08000000",
+      "newTown": "宜蘭市",
+      "newName": "振興二段",
+      "source": "opendata"
+    },
+    "礁溪鄉|玉田段|14770000": {
+      "oldCode": "0377",
+      "newCode": "1012",
+      "newLand": "25420000",
+      "newTown": "礁溪鄉",
+      "newName": "玉田一段",
+      "source": "opendata"
+    },
+    "宜蘭市|金六結段金結小段|00600000": {
+      "oldCode": "0307",
+      "newCode": "0696",
+      "newLand": "05870000",
+      "newTown": "宜蘭市",
+      "newName": "泰山段",
+      "source": "drivethru"
+    },
+    "五結鄉|錦草段|03580001": {
+      "oldCode": "0053",
+      "newCode": "0930",
+      "newLand": "10070000",
+      "newTown": "五結鄉",
+      "newName": "新錦草段",
+      "source": "drivethru"
+    },
+    "宜蘭市|金六結段金結小段|00600011": {
+      "oldCode": "0307",
+      "newCode": "0696",
+      "newLand": "05860000",
+      "newTown": "宜蘭市",
+      "newName": "泰山段",
+      "source": "drivethru"
+    },
+    "五結鄉|錦草段|03580005": {
+      "oldCode": "0053",
+      "newCode": "0930",
+      "newLand": "10150000",
+      "newTown": "五結鄉",
+      "newName": "新錦草段",
+      "source": "drivethru"
+    },
+    "五結鄉|錦草段|00640000": {
+      "oldCode": "0053",
+      "newCode": "0930",
+      "newLand": "00920000",
+      "newTown": "五結鄉",
+      "newName": "新錦草段",
+      "source": "drivethru"
+    },
+    "五結鄉|錦草段|03580004": {
+      "oldCode": "0053",
+      "newCode": "0930",
+      "newLand": "10130000",
+      "newTown": "五結鄉",
+      "newName": "新錦草段",
+      "source": "drivethru"
+    },
+    "五結鄉|錦草段|00640006": {
+      "oldCode": "0053",
+      "newCode": "0930",
+      "newLand": "00930000",
+      "newTown": "五結鄉",
+      "newName": "新錦草段",
+      "source": "drivethru"
+    },
+    "五結鄉|錦草段|03580002": {
+      "oldCode": "0053",
+      "newCode": "0930",
+      "newLand": "10090000",
+      "newTown": "五結鄉",
+      "newName": "新錦草段",
+      "source": "drivethru"
+    },
+    "五結鄉|錦草段|03580003": {
+      "oldCode": "0053",
+      "newCode": "0930",
+      "newLand": "10110000",
+      "newTown": "五結鄉",
+      "newName": "新錦草段",
+      "source": "drivethru"
+    },
+    "五結鄉|錦草段|00640015": {
+      "oldCode": "0053",
+      "newCode": "0930",
+      "newLand": "00840000",
+      "newTown": "五結鄉",
+      "newName": "新錦草段",
+      "source": "drivethru"
+    },
+    "五結鄉|錦草段|00640007": {
+      "oldCode": "0053",
+      "newCode": "0930",
+      "newLand": "00940000",
+      "newTown": "五結鄉",
+      "newName": "新錦草段",
+      "source": "drivethru"
+    },
+    "五結鄉|錦草段|00640018": {
+      "oldCode": "0053",
+      "newCode": "0930",
+      "newLand": "00910000",
+      "newTown": "五結鄉",
+      "newName": "新錦草段",
+      "source": "drivethru"
+    },
+    "五結鄉|錦草段|00640008": {
+      "oldCode": "0053",
+      "newCode": "0930",
+      "newLand": "00950000",
+      "newTown": "五結鄉",
+      "newName": "新錦草段",
+      "source": "drivethru"
+    },
+    "五結鄉|錦草段|00640017": {
+      "oldCode": "0053",
+      "newCode": "0930",
+      "newLand": "00900000",
+      "newTown": "五結鄉",
+      "newName": "新錦草段",
+      "source": "drivethru"
+    },
+    "五結鄉|錦草段|00640016": {
+      "oldCode": "0053",
+      "newCode": "0930",
+      "newLand": "00830000",
+      "newTown": "五結鄉",
+      "newName": "新錦草段",
+      "source": "drivethru"
+    },
+    "五結鄉|錦草段|00640011": {
+      "oldCode": "0053",
+      "newCode": "0930",
+      "newLand": "00880000",
+      "newTown": "五結鄉",
+      "newName": "新錦草段",
+      "source": "drivethru"
+    },
+    "五結鄉|錦草段|00640009": {
+      "oldCode": "0053",
+      "newCode": "0930",
+      "newLand": "00960000",
+      "newTown": "五結鄉",
+      "newName": "新錦草段",
+      "source": "drivethru"
+    },
+    "五結鄉|錦草段|00640012": {
+      "oldCode": "0053",
+      "newCode": "0930",
+      "newLand": "00870000",
+      "newTown": "五結鄉",
+      "newName": "新錦草段",
+      "source": "drivethru"
+    },
+    "五結鄉|錦草段|00640013": {
+      "oldCode": "0053",
+      "newCode": "0930",
+      "newLand": "00860000",
+      "newTown": "五結鄉",
+      "newName": "新錦草段",
+      "source": "drivethru"
+    },
+    "五結鄉|錦草段|00640014": {
+      "oldCode": "0053",
+      "newCode": "0930",
+      "newLand": "00850000",
+      "newTown": "五結鄉",
+      "newName": "新錦草段",
+      "source": "drivethru"
+    },
+    "五結鄉|錦草段|00640010": {
+      "oldCode": "0053",
+      "newCode": "0930",
+      "newLand": "00890000",
+      "newTown": "五結鄉",
+      "newName": "新錦草段",
+      "source": "drivethru"
+    },
+    "五結鄉|錦草段|07000000": {
+      "oldCode": "0053",
+      "newCode": "0930",
+      "newLand": "14610000",
+      "newTown": "五結鄉",
+      "newName": "新錦草段",
+      "source": "drivethru"
+    },
+    "五結鄉|錦草段|02260019": {
+      "oldCode": "0053",
+      "newCode": "0930",
+      "newLand": "08600000",
+      "newTown": "五結鄉",
+      "newName": "新錦草段",
+      "source": "drivethru"
+    },
+    "五結鄉|錦草段|02260014": {
+      "oldCode": "0053",
+      "newCode": "0930",
+      "newLand": "08550000",
+      "newTown": "五結鄉",
+      "newName": "新錦草段",
+      "source": "drivethru"
+    },
+    "五結鄉|錦草段|02260025": {
+      "oldCode": "0053",
+      "newCode": "0930",
+      "newLand": "08660000",
+      "newTown": "五結鄉",
+      "newName": "新錦草段",
+      "source": "drivethru"
+    },
+    "五結鄉|錦草段|02260020": {
+      "oldCode": "0053",
+      "newCode": "0930",
+      "newLand": "08710000",
+      "newTown": "五結鄉",
+      "newName": "新錦草段",
+      "source": "drivethru"
+    },
+    "五結鄉|錦草段|02260015": {
+      "oldCode": "0053",
+      "newCode": "0930",
+      "newLand": "08560000",
+      "newTown": "五結鄉",
+      "newName": "新錦草段",
+      "source": "drivethru"
+    },
+    "五結鄉|錦草段|02260024": {
+      "oldCode": "0053",
+      "newCode": "0930",
+      "newLand": "08670000",
+      "newTown": "五結鄉",
+      "newName": "新錦草段",
+      "source": "drivethru"
+    },
+    "五結鄉|錦草段|02260018": {
+      "oldCode": "0053",
+      "newCode": "0930",
+      "newLand": "08590000",
+      "newTown": "五結鄉",
+      "newName": "新錦草段",
+      "source": "drivethru"
+    },
+    "五結鄉|錦草段|02260023": {
+      "oldCode": "0053",
+      "newCode": "0930",
+      "newLand": "08680000",
+      "newTown": "五結鄉",
+      "newName": "新錦草段",
+      "source": "drivethru"
+    },
+    "五結鄉|錦草段|02260022": {
+      "oldCode": "0053",
+      "newCode": "0930",
+      "newLand": "08690000",
+      "newTown": "五結鄉",
+      "newName": "新錦草段",
+      "source": "drivethru"
+    },
+    "五結鄉|錦草段|02260017": {
+      "oldCode": "0053",
+      "newCode": "0930",
+      "newLand": "08580000",
+      "newTown": "五結鄉",
+      "newName": "新錦草段",
+      "source": "drivethru"
+    },
+    "五結鄉|錦草段|02260026": {
+      "oldCode": "0053",
+      "newCode": "0930",
+      "newLand": "08650000",
+      "newTown": "五結鄉",
+      "newName": "新錦草段",
+      "source": "drivethru"
+    },
+    "五結鄉|錦草段|02260021": {
+      "oldCode": "0053",
+      "newCode": "0930",
+      "newLand": "08700000",
+      "newTown": "五結鄉",
+      "newName": "新錦草段",
+      "source": "drivethru"
+    },
+    "宜蘭市|振興段|04400013": {
+      "oldCode": "0310",
+      "newCode": "1007",
+      "newLand": "06210000",
+      "newTown": "宜蘭市",
+      "newName": "振興一段",
+      "source": "drivethru"
+    },
+    "五結鄉|錦草段|02260001": {
+      "oldCode": "0053",
+      "newCode": "0930",
+      "newLand": "08540000",
+      "newTown": "五結鄉",
+      "newName": "新錦草段",
+      "source": "drivethru"
+    },
+    "宜蘭市|振興段|04400011": {
+      "oldCode": "0310",
+      "newCode": "1007",
+      "newLand": "06190000",
+      "newTown": "宜蘭市",
+      "newName": "振興一段",
+      "source": "drivethru"
+    },
+    "宜蘭市|振興段|04400012": {
+      "oldCode": "0310",
+      "newCode": "1007",
+      "newLand": "06200000",
+      "newTown": "宜蘭市",
+      "newName": "振興一段",
+      "source": "drivethru"
+    },
+    "宜蘭市|振興段|04400018": {
+      "oldCode": "0310",
+      "newCode": "1007",
+      "newLand": "06260000",
+      "newTown": "宜蘭市",
+      "newName": "振興一段",
+      "source": "drivethru"
+    },
+    "宜蘭市|振興段|04400017": {
+      "oldCode": "0310",
+      "newCode": "1007",
+      "newLand": "06250000",
+      "newTown": "宜蘭市",
+      "newName": "振興一段",
+      "source": "drivethru"
+    },
+    "宜蘭市|振興段|04400016": {
+      "oldCode": "0310",
+      "newCode": "1007",
+      "newLand": "06240000",
+      "newTown": "宜蘭市",
+      "newName": "振興一段",
+      "source": "drivethru"
+    },
+    "宜蘭市|振興段|04400019": {
+      "oldCode": "0310",
+      "newCode": "1007",
+      "newLand": "06270000",
+      "newTown": "宜蘭市",
+      "newName": "振興一段",
+      "source": "drivethru"
+    },
+    "宜蘭市|振興段|04400014": {
+      "oldCode": "0310",
+      "newCode": "1007",
+      "newLand": "06220000",
+      "newTown": "宜蘭市",
+      "newName": "振興一段",
+      "source": "drivethru"
+    },
+    "宜蘭市|振興段|04400015": {
+      "oldCode": "0310",
+      "newCode": "1007",
+      "newLand": "06230000",
+      "newTown": "宜蘭市",
+      "newName": "振興一段",
+      "source": "drivethru"
+    },
+    "宜蘭市|振興段|04400025": {
+      "oldCode": "0310",
+      "newCode": "1007",
+      "newLand": "06120000",
+      "newTown": "宜蘭市",
+      "newName": "振興一段",
+      "source": "drivethru"
+    },
+    "宜蘭市|振興段|04400024": {
+      "oldCode": "0310",
+      "newCode": "1007",
+      "newLand": "06110000",
+      "newTown": "宜蘭市",
+      "newName": "振興一段",
+      "source": "drivethru"
+    },
+    "宜蘭市|振興段|04400021": {
+      "oldCode": "0310",
+      "newCode": "1007",
+      "newLand": "06290000",
+      "newTown": "宜蘭市",
+      "newName": "振興一段",
+      "source": "drivethru"
+    },
+    "宜蘭市|振興段|04400023": {
+      "oldCode": "0310",
+      "newCode": "1007",
+      "newLand": "06100000",
+      "newTown": "宜蘭市",
+      "newName": "振興一段",
+      "source": "drivethru"
+    },
+    "宜蘭市|振興段|04400022": {
+      "oldCode": "0310",
+      "newCode": "1007",
+      "newLand": "06090000",
+      "newTown": "宜蘭市",
+      "newName": "振興一段",
+      "source": "drivethru"
+    },
+    "宜蘭市|振興段|04400029": {
+      "oldCode": "0310",
+      "newCode": "1007",
+      "newLand": "06160000",
+      "newTown": "宜蘭市",
+      "newName": "振興一段",
+      "source": "drivethru"
+    },
+    "宜蘭市|振興段|04400027": {
+      "oldCode": "0310",
+      "newCode": "1007",
+      "newLand": "06140000",
+      "newTown": "宜蘭市",
+      "newName": "振興一段",
+      "source": "drivethru"
+    },
+    "宜蘭市|振興段|04400026": {
+      "oldCode": "0310",
+      "newCode": "1007",
+      "newLand": "06130000",
+      "newTown": "宜蘭市",
+      "newName": "振興一段",
+      "source": "drivethru"
+    },
+    "宜蘭市|振興段|04400031": {
+      "oldCode": "0310",
+      "newCode": "1007",
+      "newLand": "06180000",
+      "newTown": "宜蘭市",
+      "newName": "振興一段",
+      "source": "drivethru"
+    },
+    "宜蘭市|振興段|04400028": {
+      "oldCode": "0310",
+      "newCode": "1007",
+      "newLand": "06150000",
+      "newTown": "宜蘭市",
+      "newName": "振興一段",
+      "source": "drivethru"
+    },
+    "宜蘭市|振興段|04400030": {
+      "oldCode": "0310",
+      "newCode": "1007",
+      "newLand": "06170000",
+      "newTown": "宜蘭市",
+      "newName": "振興一段",
+      "source": "drivethru"
+    },
+    "宜蘭市|新張段|07190000": {
+      "oldCode": "0311",
+      "newCode": "1018",
+      "newLand": "00500000",
+      "newTown": "宜蘭市",
+      "newName": "開興段",
+      "source": "drivethru"
+    },
+    "宜蘭市|新張段|00750012": {
+      "oldCode": "0311",
+      "newCode": "1018",
+      "newLand": "07700000",
+      "newTown": "宜蘭市",
+      "newName": "開興段",
+      "source": "drivethru"
+    },
+    "冬山鄉|東興段|01210000": {
+      "oldCode": "0109",
+      "newCode": "0931",
+      "newLand": "01290000",
+      "newTown": "冬山鄉",
+      "newName": "大興段",
+      "source": "drivethru"
+    },
+    "冬山鄉|東興段|01220000": {
+      "oldCode": "0109",
+      "newCode": "0931",
+      "newLand": "01280000",
+      "newTown": "冬山鄉",
+      "newName": "大興段",
+      "source": "drivethru"
+    },
+    "礁溪鄉|協民段|02060000": {
+      "oldCode": "0485",
+      "newCode": "1016",
+      "newLand": "03990000",
+      "newTown": "礁溪鄉",
+      "newName": "協民二段",
+      "source": "drivethru"
+    },
+    "礁溪鄉|協民段|02400000": {
+      "oldCode": "0485",
+      "newCode": "1016",
+      "newLand": "04200000",
+      "newTown": "礁溪鄉",
+      "newName": "協民二段",
+      "source": "drivethru"
+    },
+    "礁溪鄉|協民段|02080000": {
+      "oldCode": "0485",
+      "newCode": "1016",
+      "newLand": "04000000",
+      "newTown": "礁溪鄉",
+      "newName": "協民二段",
+      "source": "drivethru"
+    },
+    "蘇澳鎮|龍德段|03730000": {
+      "oldCode": "0134",
+      "newCode": "0932",
+      "newLand": "00490000",
+      "newTown": "蘇澳鎮",
+      "newName": "龍恩段",
+      "source": "drivethru"
+    },
+    "蘇澳鎮|龍德段|02020000": {
+      "oldCode": "0134",
+      "newCode": "0932",
+      "newLand": "03550000",
+      "newTown": "蘇澳鎮",
+      "newName": "龍恩段",
+      "source": "drivethru"
+    },
+    "蘇澳鎮|龍德段|02010000": {
+      "oldCode": "0134",
+      "newCode": "0932",
+      "newLand": "03560000",
+      "newTown": "蘇澳鎮",
+      "newName": "龍恩段",
+      "source": "drivethru"
+    },
+    "冬山鄉|東興段|02460000": {
+      "oldCode": "0109",
+      "newCode": "0931",
+      "newLand": "00740000",
+      "newTown": "冬山鄉",
+      "newName": "大興段",
+      "source": "drivethru"
+    },
+    "五結鄉|錦草段|02260016": {
+      "oldCode": "0053",
+      "newCode": "0930",
+      "newLand": "08570000",
+      "newTown": "五結鄉",
+      "newName": "新錦草段",
+      "source": "drivethru"
+    },
+    "宜蘭市|振興段|04400020": {
+      "oldCode": "0310",
+      "newCode": "1007",
+      "newLand": "06280000",
+      "newTown": "宜蘭市",
+      "newName": "振興一段",
+      "source": "drivethru"
+    },
+    "礁溪鄉|協民段|02070000": {
+      "oldCode": "0485",
+      "newCode": "1016",
+      "newLand": "04050000",
+      "newTown": "礁溪鄉",
+      "newName": "協民二段",
+      "source": "drivethru"
+    }
+  }
+}

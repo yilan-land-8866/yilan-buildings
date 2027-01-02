@@ -1243,6 +1243,93 @@ const htmlTemplate = `<!DOCTYPE html>
             .print-only { display: block !important; }
             body { background: white; }
         }
+        /* NLSC 地籍圖精準直連定位按鈕與標籤（嚴格遵循 iOS Safari 防雙擊規範） */
+        .nlsc-lot-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.3rem;
+            padding: 0.32rem 0.62rem;
+            border-radius: 0.6rem;
+            font-size: 0.75rem;
+            line-height: 1.25;
+            font-weight: 600;
+            color: #1F4B38;
+            background: #EFF6F1;
+            border: 1px solid #C6DEC9;
+            text-decoration: none;
+            transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .nlsc-lot-link.nlsc-lot-mapped {
+            color: #5B3E1B;
+            background: #FBF4E7;
+            border-color: #E4CFA8;
+        }
+        .nlsc-remap-tag {
+            font-size: 0.625rem;
+            font-weight: 700;
+            padding: 0.05rem 0.3rem;
+            border-radius: 0.35rem;
+            background: #EAD4A8;
+            color: #5B3E1B;
+        }
+        .nlsc-lot-unresolved {
+            display: inline-flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 0.35rem;
+            padding: 0.32rem 0.62rem;
+            border-radius: 0.6rem;
+            font-size: 0.75rem;
+            line-height: 1.25;
+            font-weight: 500;
+            color: #6E675B;
+            background: #F4F1EB;
+            border: 1px dashed #CBC2B2;
+        }
+        .nlsc-fallback-link {
+            font-size: 0.7rem;
+            font-weight: 700;
+            color: #7A5338;
+            text-decoration: underline;
+            text-underline-offset: 2px;
+        }
+        .nlsc-pin-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.2rem;
+            padding: 0.15rem 0.48rem;
+            border-radius: 0.45rem;
+            font-size: 0.7rem;
+            font-weight: 700;
+            color: #1F4B38;
+            background: #EFF6F1;
+            border: 1px solid #C6DEC9;
+            text-decoration: none;
+            white-space: nowrap;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .nlsc-pin-icon {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 1.45rem;
+            height: 1.45rem;
+            border-radius: 0.4rem;
+            font-size: 0.75rem;
+            background: #EFF6F1;
+            border: 1px solid #C6DEC9;
+            text-decoration: none;
+            -webkit-tap-highlight-color: transparent;
+        }
+        @media (hover: hover) and (pointer: fine) {
+            .nlsc-lot-link:hover { background: #1F4B38; color: #FFFFFF; border-color: #1F4B38; }
+            .nlsc-lot-link.nlsc-lot-mapped:hover { background: #7A5338; color: #FFFFFF; border-color: #7A5338; }
+            .nlsc-lot-link.nlsc-lot-mapped:hover .nlsc-remap-tag { background: rgba(255,255,255,0.22); color: #FFFFFF; }
+            .nlsc-fallback-link:hover { color: #4A2F1C; }
+            .nlsc-pin-btn:hover { background: #1F4B38; color: #FFFFFF; border-color: #1F4B38; }
+            .nlsc-pin-icon:hover { background: #1F4B38; border-color: #1F4B38; }
+        }
     </style>
     ${CHRISTMAS_THEME ? XMAS_CSS + XMAS_CSS2 : ''}
     ${CNY_THEME ? CNY_CSS : ''}
@@ -2566,6 +2653,7 @@ const htmlTemplate = `<!DOCTYPE html>
                     </div>
                     <div class="text-xs sm:text-sm font-semibold text-[#1C1B18]" id="modalStreetLocation"></div>
                     <div class="text-xs text-[#5C564C] font-mono mt-0.5" id="modalMainLand"></div>
+                    <div id="modalNlscLotsSection" class="mt-3 pt-3 border-t border-[#EAE4D8]"></div>
                 </div>
             </div>
 
@@ -3318,11 +3406,14 @@ const htmlTemplate = `<!DOCTYPE html>
                     </div>
 
                     <!-- Card Footer Actions -->
-                    <div class="flex items-center justify-between pt-2 border-t border-[#EBE5DA] text-[11px] sm:text-xs">
-                        <span class="text-[#6E675B] font-mono">備查: \${p.declareDate || '--'}</span>
-                        <span class="text-[#7A5338] font-bold hover:text-[#4A2F1C] flex items-center gap-0.5">
-                            實登詳情 ➔
-                        </span>
+                    <div class="flex items-center justify-between gap-2 pt-2 border-t border-[#EBE5DA] text-[11px] sm:text-xs">
+                        <span class="text-[#6E675B] font-mono truncate">備查: \${p.declareDate || '--'}</span>
+                        <div class="flex items-center gap-2 shrink-0">
+                            \${p.mainParno ? \`<a class="nlsc-pin-btn" href="\${buildNlscMapUrl(p.mainParno)}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation(); copyParcelAsync('\${escapeHtml(p.mainLand || '').replace(/'/g, '&#39;')}')" title="開啟國土測繪雲地籍圖（\${escapeHtml(p.mainLand || '')}）">📍 地籍圖</a>\` : ''}
+                            <span class="text-[#7A5338] font-bold flex items-center gap-0.5">
+                                實登詳情 ➔
+                            </span>
+                        </div>
                     </div>
                 \`;
                 container.appendChild(card);
@@ -3399,8 +3490,11 @@ const htmlTemplate = `<!DOCTYPE html>
                         \` : \`<span class="text-xs text-[#7A7366]">--</span>\`}
                     </td>
                     <!-- 坐落街道 -->
-                    <td class="py-2.5 px-3 text-[#423E37] max-w-xs truncate text-xs" title="\${escapeHtml(p.location || p.mainLand || '')}">
-                        \${escapeHtml(p.location || p.mainLand || '--')}
+                    <td class="py-2.5 px-3 text-[#423E37] max-w-xs text-xs" title="\${escapeHtml(p.location || p.mainLand || '')}">
+                        <div class="flex items-center gap-1.5 min-w-0">
+                            <span class="truncate">\${escapeHtml(p.location || p.mainLand || '--')}</span>
+                            \${p.mainParno ? \`<a class="nlsc-pin-icon shrink-0" href="\${buildNlscMapUrl(p.mainParno)}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation(); copyParcelAsync('\${escapeHtml(p.mainLand || '').replace(/'/g, '&#39;')}')" title="開啟國土測繪雲地籍圖（\${escapeHtml(p.mainLand || '')}）">📍</a>\` : ''}
+                        </div>
                     </td>
                     <!-- 建照核發日 -->
                     <td class="py-2.5 px-3 text-[#1C1B18] font-mono font-medium whitespace-nowrap text-xs">
@@ -4879,8 +4973,82 @@ const htmlTemplate = `<!DOCTYPE html>
                 mapLink.href = 'https://www.google.com/maps/search/?api=1&query=' + mapQuery;
             }
 
+            renderModalNlscLots(p, false);
+
             const modal = document.getElementById('detailModal');
             if (modal) modal.classList.remove('hidden');
+        }
+
+        const NLSC_FALLBACK_QUERY_URL = 'https://drivethru.e-land.gov.tw/query/oldnew.jsp?menu=true&type=R';
+
+        function buildNlscMapUrl(parno) {
+            const clean = String(parno || '').replace(/\\D/g, '');
+            if (clean.length !== 12) return 'https://maps.nlsc.gov.tw/';
+            return 'https://maps.nlsc.gov.tw/T09/mapshow.action?county=G&parno=' + clean + '&layers=EMAP_B&overlay=DMAPS';
+        }
+
+        function copyParcelAsync(label) {
+            if (!label) return;
+            setTimeout(() => {
+                if (navigator.clipboard && navigator.clipboard.writeText) {
+                    navigator.clipboard.writeText(label).catch(() => {});
+                }
+            }, 180);
+        }
+
+        function shortLotLabel(raw) {
+            return String(raw || '').replace(/地號$/, '');
+        }
+
+        function renderModalNlscLots(p, expanded) {
+            const box = document.getElementById('modalNlscLotsSection');
+            if (!box) return;
+            const lots = Array.isArray(p && p.nlscLots) ? p.nlscLots : [];
+            if (!lots.length) {
+                box.innerHTML = '<div class="text-xs text-[#7A7366]">尚無可定位之地籍地號資料</div>';
+                return;
+            }
+
+            const LIMIT = 12;
+            const resolvedCount = lots.filter(l => l.p && l.p.length === 12).length;
+            const mappedCount = lots.filter(l => l.p && l.m).length;
+            const unresolvedCount = lots.length - resolvedCount;
+            const visibleLots = expanded ? lots : lots.slice(0, LIMIT);
+
+            const pillsHtml = visibleLots.map(l => {
+                const rawShort = shortLotLabel(l.r);
+                if (l.p && l.p.length === 12) {
+                    const url = buildNlscMapUrl(l.p);
+                    const copyText = (p.town || '') + (l.m || l.r || '');
+                    const safeCopy = escapeHtml(copyText).replace(/'/g, '&#39;');
+                    if (l.m) {
+                        const newShort = shortLotLabel(l.m);
+                        return '<a class="nlsc-lot-link nlsc-lot-mapped" href="' + url + '" target="_blank" rel="noopener noreferrer" onclick="copyParcelAsync(\'' + safeCopy + '\')" title="舊段重測對照：' + escapeHtml(l.r) + ' → ' + escapeHtml(l.m) + '">' +
+                            '<span>📍</span><span>' + escapeHtml(rawShort) + ' → ' + escapeHtml(newShort) + '</span><span class="nlsc-remap-tag">重測</span></a>';
+                    }
+                    return '<a class="nlsc-lot-link" href="' + url + '" target="_blank" rel="noopener noreferrer" onclick="copyParcelAsync(\'' + safeCopy + '\')" title="開啟國土測繪雲定位：' + escapeHtml(l.r) + '">' +
+                        '<span>📍</span><span>' + escapeHtml(rawShort) + '</span></a>';
+                }
+                return '<span class="nlsc-lot-unresolved" title="此筆為重測前舊段且查無官方一對一對照，請至宜蘭地政查詢確認">舊段待確認：' + escapeHtml(rawShort) +
+                    ' <a class="nlsc-fallback-link" href="' + NLSC_FALLBACK_QUERY_URL + '" target="_blank" rel="noopener noreferrer">查宜蘭新舊地號 ↗</a></span>';
+            }).join('');
+
+            const summaryParts = ['共 ' + lots.length + ' 筆地號'];
+            if (mappedCount > 0) summaryParts.push('含 ' + mappedCount + ' 筆重測新號');
+            if (unresolvedCount > 0) summaryParts.push(unresolvedCount + ' 筆舊段待確認');
+
+            const toggleBtn = lots.length > LIMIT
+                ? '<div class="mt-2"><button type="button" onclick="if(activeModalProject) renderModalNlscLots(activeModalProject, ' + (!expanded) + ')" class="text-xs font-bold text-[#7A5338] bg-[#F7EFE8] border border-[#DECDBE] px-2.5 py-1 rounded-lg">' +
+                    (expanded ? '收合地號清單 ▴' : ('展開全部 ' + lots.length + ' 筆地號 ▾')) + '</button></div>'
+                : '';
+
+            box.innerHTML =
+                '<div class="flex flex-wrap items-center justify-between gap-1.5 mb-2">' +
+                    '<span class="text-xs font-bold text-[#1F4B38] flex items-center gap-1">🗺️ 地籍圖精準定位（國土測繪雲）</span>' +
+                    '<span class="text-[11px] text-[#6E675B]">' + summaryParts.join('・') + '</span>' +
+                '</div>' +
+                '<div class="flex flex-wrap gap-1.5' + (expanded && lots.length > 24 ? ' max-h-56 overflow-y-auto pr-1' : '') + '">' + pillsHtml + '</div>' +
+                toggleBtn;
         }
 
         function closeModal() {

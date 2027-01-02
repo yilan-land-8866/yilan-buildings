@@ -86,6 +86,16 @@ async function main() {
 
     console.log('\n-----------------------------------------------------');
 
+    // Step 3.6: 解析 600+ 建案基地地號為 NLSC 12 碼現行有效段地號並預熱主地號 6 節點快取
+    try {
+        const { resolveAllProjects } = require('./resolve_nlsc_lots');
+        await resolveAllProjects({ refreshSections: true, warmupMainLots: true });
+    } catch (e) {
+        console.error('⚠️ NLSC 地籍定位解析失敗（不影響其他流程）：', e.message);
+    }
+
+    console.log('\n-----------------------------------------------------');
+
     try { require('./gap_report').buildGapReport(); } catch (e) { console.error('⚠️ 資料缺漏清單產生失敗：', e.message); }
 
     // Step 4: Generate HTML files

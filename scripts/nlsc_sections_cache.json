@@ -1,0 +1,3871 @@
+{
+  "county": "G",
+  "fetchedAt": "2027-01-02T06:46:05.023Z",
+  "count": 644,
+  "sections": [
+    {
+      "townCode": "G01",
+      "townName": "宜蘭市",
+      "sectCode": "0304",
+      "sectStr": "金六結段五結小段"
+    },
+    {
+      "townCode": "G01",
+      "townName": "宜蘭市",
+      "sectCode": "0318",
+      "sectStr": "北津段"
+    },
+    {
+      "townCode": "G01",
+      "townName": "宜蘭市",
+      "sectCode": "0319",
+      "sectStr": "梅洲段"
+    },
+    {
+      "townCode": "G01",
+      "townName": "宜蘭市",
+      "sectCode": "0320",
+      "sectStr": "珍珠段"
+    },
+    {
+      "townCode": "G01",
+      "townName": "宜蘭市",
+      "sectCode": "0495",
+      "sectStr": "宜興段"
+    },
+    {
+      "townCode": "G01",
+      "townName": "宜蘭市",
+      "sectCode": "0496",
+      "sectStr": "宜商段"
+    },
+    {
+      "townCode": "G01",
+      "townName": "宜蘭市",
+      "sectCode": "0497",
+      "sectStr": "黎明段"
+    },
+    {
+      "townCode": "G01",
+      "townName": "宜蘭市",
+      "sectCode": "0498",
+      "sectStr": "東村段"
+    },
+    {
+      "townCode": "G01",
+      "townName": "宜蘭市",
+      "sectCode": "0499",
+      "sectStr": "新生段"
+    },
+    {
+      "townCode": "G01",
+      "townName": "宜蘭市",
+      "sectCode": "0500",
+      "sectStr": "新店段"
+    },
+    {
+      "townCode": "G01",
+      "townName": "宜蘭市",
+      "sectCode": "0502",
+      "sectStr": "南橋段"
+    },
+    {
+      "townCode": "G01",
+      "townName": "宜蘭市",
+      "sectCode": "0515",
+      "sectStr": "南門段"
+    },
+    {
+      "townCode": "G01",
+      "townName": "宜蘭市",
+      "sectCode": "0516",
+      "sectStr": "建業段"
+    },
+    {
+      "townCode": "G01",
+      "townName": "宜蘭市",
+      "sectCode": "0517",
+      "sectStr": "和平段"
+    },
+    {
+      "townCode": "G01",
+      "townName": "宜蘭市",
+      "sectCode": "0544",
+      "sectStr": "宜福段"
+    },
+    {
+      "townCode": "G01",
+      "townName": "宜蘭市",
+      "sectCode": "0560",
+      "sectStr": "茭白段"
+    },
+    {
+      "townCode": "G01",
+      "townName": "宜蘭市",
+      "sectCode": "0561",
+      "sectStr": "梅洲新段"
+    },
+    {
+      "townCode": "G01",
+      "townName": "宜蘭市",
+      "sectCode": "0573",
+      "sectStr": "雙福段"
+    },
+    {
+      "townCode": "G01",
+      "townName": "宜蘭市",
+      "sectCode": "0601",
+      "sectStr": "乾門一段"
+    },
+    {
+      "townCode": "G01",
+      "townName": "宜蘭市",
+      "sectCode": "0602",
+      "sectStr": "乾門二段"
+    },
+    {
+      "townCode": "G01",
+      "townName": "宜蘭市",
+      "sectCode": "0603",
+      "sectStr": "艮門一段"
+    },
+    {
+      "townCode": "G01",
+      "townName": "宜蘭市",
+      "sectCode": "0604",
+      "sectStr": "艮門二段"
+    },
+    {
+      "townCode": "G01",
+      "townName": "宜蘭市",
+      "sectCode": "0605",
+      "sectStr": "艮門三段"
+    },
+    {
+      "townCode": "G01",
+      "townName": "宜蘭市",
+      "sectCode": "0607",
+      "sectStr": "進士段"
+    },
+    {
+      "townCode": "G01",
+      "townName": "宜蘭市",
+      "sectCode": "0608",
+      "sectStr": "健康段"
+    },
+    {
+      "townCode": "G01",
+      "townName": "宜蘭市",
+      "sectCode": "0609",
+      "sectStr": "公園段"
+    },
+    {
+      "townCode": "G01",
+      "townName": "宜蘭市",
+      "sectCode": "0624",
+      "sectStr": "乾門三段"
+    },
+    {
+      "townCode": "G01",
+      "townName": "宜蘭市",
+      "sectCode": "0625",
+      "sectStr": "艮門五段"
+    },
+    {
+      "townCode": "G01",
+      "townName": "宜蘭市",
+      "sectCode": "0639",
+      "sectStr": "坤門一段"
+    },
+    {
+      "townCode": "G01",
+      "townName": "宜蘭市",
+      "sectCode": "0640",
+      "sectStr": "巽門一段"
+    },
+    {
+      "townCode": "G01",
+      "townName": "宜蘭市",
+      "sectCode": "0641",
+      "sectStr": "巽門二段"
+    },
+    {
+      "townCode": "G01",
+      "townName": "宜蘭市",
+      "sectCode": "0642",
+      "sectStr": "坤門二段"
+    },
+    {
+      "townCode": "G01",
+      "townName": "宜蘭市",
+      "sectCode": "0648",
+      "sectStr": "校舍段"
+    },
+    {
+      "townCode": "G01",
+      "townName": "宜蘭市",
+      "sectCode": "0649",
+      "sectStr": "坤門三段"
+    },
+    {
+      "townCode": "G01",
+      "townName": "宜蘭市",
+      "sectCode": "0650",
+      "sectStr": "金六結一段"
+    },
+    {
+      "townCode": "G01",
+      "townName": "宜蘭市",
+      "sectCode": "0658",
+      "sectStr": "坤門五段"
+    },
+    {
+      "townCode": "G01",
+      "townName": "宜蘭市",
+      "sectCode": "0662",
+      "sectStr": "磚窯段"
+    },
+    {
+      "townCode": "G01",
+      "townName": "宜蘭市",
+      "sectCode": "0663",
+      "sectStr": "宜科段"
+    },
+    {
+      "townCode": "G01",
+      "townName": "宜蘭市",
+      "sectCode": "0664",
+      "sectStr": "金六結二段"
+    },
+    {
+      "townCode": "G01",
+      "townName": "宜蘭市",
+      "sectCode": "0665",
+      "sectStr": "金六結三段"
+    },
+    {
+      "townCode": "G01",
+      "townName": "宜蘭市",
+      "sectCode": "0666",
+      "sectStr": "金五結段"
+    },
+    {
+      "townCode": "G01",
+      "townName": "宜蘭市",
+      "sectCode": "0671",
+      "sectStr": "慈安段"
+    },
+    {
+      "townCode": "G01",
+      "townName": "宜蘭市",
+      "sectCode": "0672",
+      "sectStr": "中興段"
+    },
+    {
+      "townCode": "G01",
+      "townName": "宜蘭市",
+      "sectCode": "0673",
+      "sectStr": "大東段"
+    },
+    {
+      "townCode": "G01",
+      "townName": "宜蘭市",
+      "sectCode": "0674",
+      "sectStr": "新公園段"
+    },
+    {
+      "townCode": "G01",
+      "townName": "宜蘭市",
+      "sectCode": "0675",
+      "sectStr": "和睦段"
+    },
+    {
+      "townCode": "G01",
+      "townName": "宜蘭市",
+      "sectCode": "0676",
+      "sectStr": "女中段"
+    },
+    {
+      "townCode": "G01",
+      "townName": "宜蘭市",
+      "sectCode": "0679",
+      "sectStr": "進士一段"
+    },
+    {
+      "townCode": "G01",
+      "townName": "宜蘭市",
+      "sectCode": "0680",
+      "sectStr": "南橋一段"
+    },
+    {
+      "townCode": "G01",
+      "townName": "宜蘭市",
+      "sectCode": "0684",
+      "sectStr": "凱旋一段"
+    },
+    {
+      "townCode": "G01",
+      "townName": "宜蘭市",
+      "sectCode": "0685",
+      "sectStr": "凱旋二段"
+    },
+    {
+      "townCode": "G01",
+      "townName": "宜蘭市",
+      "sectCode": "0688",
+      "sectStr": "東村一段"
+    },
+    {
+      "townCode": "G01",
+      "townName": "宜蘭市",
+      "sectCode": "0689",
+      "sectStr": "農權段"
+    },
+    {
+      "townCode": "G01",
+      "townName": "宜蘭市",
+      "sectCode": "0690",
+      "sectStr": "宜大段"
+    },
+    {
+      "townCode": "G01",
+      "townName": "宜蘭市",
+      "sectCode": "0691",
+      "sectStr": "建蘭新段"
+    },
+    {
+      "townCode": "G01",
+      "townName": "宜蘭市",
+      "sectCode": "0692",
+      "sectStr": "南津段"
+    },
+    {
+      "townCode": "G01",
+      "townName": "宜蘭市",
+      "sectCode": "0696",
+      "sectStr": "泰山段"
+    },
+    {
+      "townCode": "G01",
+      "townName": "宜蘭市",
+      "sectCode": "0697",
+      "sectStr": "金七結段"
+    },
+    {
+      "townCode": "G01",
+      "townName": "宜蘭市",
+      "sectCode": "0698",
+      "sectStr": "嵐峰段"
+    },
+    {
+      "townCode": "G01",
+      "townName": "宜蘭市",
+      "sectCode": "1000",
+      "sectStr": "進士二段"
+    },
+    {
+      "townCode": "G01",
+      "townName": "宜蘭市",
+      "sectCode": "1001",
+      "sectStr": "擺厘段"
+    },
+    {
+      "townCode": "G01",
+      "townName": "宜蘭市",
+      "sectCode": "1002",
+      "sectStr": "金六結五段"
+    },
+    {
+      "townCode": "G01",
+      "townName": "宜蘭市",
+      "sectCode": "1007",
+      "sectStr": "振興一段"
+    },
+    {
+      "townCode": "G01",
+      "townName": "宜蘭市",
+      "sectCode": "1008",
+      "sectStr": "振興二段"
+    },
+    {
+      "townCode": "G01",
+      "townName": "宜蘭市",
+      "sectCode": "1009",
+      "sectStr": "振興三段"
+    },
+    {
+      "townCode": "G01",
+      "townName": "宜蘭市",
+      "sectCode": "1013",
+      "sectStr": "成功段"
+    },
+    {
+      "townCode": "G01",
+      "townName": "宜蘭市",
+      "sectCode": "1014",
+      "sectStr": "延平郡王段"
+    },
+    {
+      "townCode": "G01",
+      "townName": "宜蘭市",
+      "sectCode": "1017",
+      "sectStr": "慈雲段"
+    },
+    {
+      "townCode": "G01",
+      "townName": "宜蘭市",
+      "sectCode": "1018",
+      "sectStr": "開興段"
+    },
+    {
+      "townCode": "G02",
+      "townName": "頭城鎮",
+      "sectCode": "0332",
+      "sectStr": "頭圍段"
+    },
+    {
+      "townCode": "G02",
+      "townName": "頭城鎮",
+      "sectCode": "0333",
+      "sectStr": "二圍段"
+    },
+    {
+      "townCode": "G02",
+      "townName": "頭城鎮",
+      "sectCode": "0334",
+      "sectStr": "拔雅林段拔雅林小段"
+    },
+    {
+      "townCode": "G02",
+      "townName": "頭城鎮",
+      "sectCode": "0337",
+      "sectStr": "大里簡段大里簡小段"
+    },
+    {
+      "townCode": "G02",
+      "townName": "頭城鎮",
+      "sectCode": "0338",
+      "sectStr": "大里簡段蕃薯寮小段"
+    },
+    {
+      "townCode": "G02",
+      "townName": "頭城鎮",
+      "sectCode": "0346",
+      "sectStr": "大溪段內大溪小段"
+    },
+    {
+      "townCode": "G02",
+      "townName": "頭城鎮",
+      "sectCode": "0347",
+      "sectStr": "大溪段外大溪小段"
+    },
+    {
+      "townCode": "G02",
+      "townName": "頭城鎮",
+      "sectCode": "0351",
+      "sectStr": "港澳段港口小段"
+    },
+    {
+      "townCode": "G02",
+      "townName": "頭城鎮",
+      "sectCode": "0352",
+      "sectStr": "港澳段外澳小段"
+    },
+    {
+      "townCode": "G02",
+      "townName": "頭城鎮",
+      "sectCode": "0354",
+      "sectStr": "金面段小金面小段"
+    },
+    {
+      "townCode": "G02",
+      "townName": "頭城鎮",
+      "sectCode": "0358",
+      "sectStr": "三抱竹段打馬煙小段"
+    },
+    {
+      "townCode": "G02",
+      "townName": "頭城鎮",
+      "sectCode": "0359",
+      "sectStr": "福成段福成小段"
+    },
+    {
+      "townCode": "G02",
+      "townName": "頭城鎮",
+      "sectCode": "0360",
+      "sectStr": "福成段福德坑小段"
+    },
+    {
+      "townCode": "G02",
+      "townName": "頭城鎮",
+      "sectCode": "0362",
+      "sectStr": "龜山段"
+    },
+    {
+      "townCode": "G02",
+      "townName": "頭城鎮",
+      "sectCode": "0482",
+      "sectStr": "新崙段"
+    },
+    {
+      "townCode": "G02",
+      "townName": "頭城鎮",
+      "sectCode": "0521",
+      "sectStr": "石城段"
+    },
+    {
+      "townCode": "G02",
+      "townName": "頭城鎮",
+      "sectCode": "0522",
+      "sectStr": "大里段"
+    },
+    {
+      "townCode": "G02",
+      "townName": "頭城鎮",
+      "sectCode": "0523",
+      "sectStr": "外大溪段"
+    },
+    {
+      "townCode": "G02",
+      "townName": "頭城鎮",
+      "sectCode": "0524",
+      "sectStr": "合興段"
+    },
+    {
+      "townCode": "G02",
+      "townName": "頭城鎮",
+      "sectCode": "0525",
+      "sectStr": "北關段"
+    },
+    {
+      "townCode": "G02",
+      "townName": "頭城鎮",
+      "sectCode": "0526",
+      "sectStr": "北勢坑段"
+    },
+    {
+      "townCode": "G02",
+      "townName": "頭城鎮",
+      "sectCode": "0527",
+      "sectStr": "更新段"
+    },
+    {
+      "townCode": "G02",
+      "townName": "頭城鎮",
+      "sectCode": "0528",
+      "sectStr": "外澳段"
+    },
+    {
+      "townCode": "G02",
+      "townName": "頭城鎮",
+      "sectCode": "0529",
+      "sectStr": "大澳段"
+    },
+    {
+      "townCode": "G02",
+      "townName": "頭城鎮",
+      "sectCode": "0530",
+      "sectStr": "港口段"
+    },
+    {
+      "townCode": "G02",
+      "townName": "頭城鎮",
+      "sectCode": "0532",
+      "sectStr": "白石湖段"
+    },
+    {
+      "townCode": "G02",
+      "townName": "頭城鎮",
+      "sectCode": "0533",
+      "sectStr": "猴洞段"
+    },
+    {
+      "townCode": "G02",
+      "townName": "頭城鎮",
+      "sectCode": "0552",
+      "sectStr": "頂埔段"
+    },
+    {
+      "townCode": "G02",
+      "townName": "頭城鎮",
+      "sectCode": "0553",
+      "sectStr": "下埔段"
+    },
+    {
+      "townCode": "G02",
+      "townName": "頭城鎮",
+      "sectCode": "0568",
+      "sectStr": "釣魚台段"
+    },
+    {
+      "townCode": "G02",
+      "townName": "頭城鎮",
+      "sectCode": "0569",
+      "sectStr": "赤尾嶼段"
+    },
+    {
+      "townCode": "G02",
+      "townName": "頭城鎮",
+      "sectCode": "0570",
+      "sectStr": "黃尾嶼段"
+    },
+    {
+      "townCode": "G02",
+      "townName": "頭城鎮",
+      "sectCode": "0571",
+      "sectStr": "北小島段"
+    },
+    {
+      "townCode": "G02",
+      "townName": "頭城鎮",
+      "sectCode": "0572",
+      "sectStr": "南小島段"
+    },
+    {
+      "townCode": "G02",
+      "townName": "頭城鎮",
+      "sectCode": "0577",
+      "sectStr": "新打馬煙段"
+    },
+    {
+      "townCode": "G02",
+      "townName": "頭城鎮",
+      "sectCode": "0578",
+      "sectStr": "新竹安段"
+    },
+    {
+      "townCode": "G02",
+      "townName": "頭城鎮",
+      "sectCode": "0581",
+      "sectStr": "草嶺段"
+    },
+    {
+      "townCode": "G02",
+      "townName": "頭城鎮",
+      "sectCode": "0582",
+      "sectStr": "內大溪段"
+    },
+    {
+      "townCode": "G02",
+      "townName": "頭城鎮",
+      "sectCode": "0583",
+      "sectStr": "橫山段"
+    },
+    {
+      "townCode": "G02",
+      "townName": "頭城鎮",
+      "sectCode": "0584",
+      "sectStr": "溪頂段"
+    },
+    {
+      "townCode": "G02",
+      "townName": "頭城鎮",
+      "sectCode": "0585",
+      "sectStr": "鷹嶺段"
+    },
+    {
+      "townCode": "G02",
+      "townName": "頭城鎮",
+      "sectCode": "0586",
+      "sectStr": "石牌段"
+    },
+    {
+      "townCode": "G02",
+      "townName": "頭城鎮",
+      "sectCode": "0587",
+      "sectStr": "新金面段"
+    },
+    {
+      "townCode": "G02",
+      "townName": "頭城鎮",
+      "sectCode": "0588",
+      "sectStr": "金盈段"
+    },
+    {
+      "townCode": "G02",
+      "townName": "頭城鎮",
+      "sectCode": "0589",
+      "sectStr": "新二圍段"
+    },
+    {
+      "townCode": "G02",
+      "townName": "頭城鎮",
+      "sectCode": "0590",
+      "sectStr": "中崙段"
+    },
+    {
+      "townCode": "G02",
+      "townName": "頭城鎮",
+      "sectCode": "0591",
+      "sectStr": "圓通段"
+    },
+    {
+      "townCode": "G02",
+      "townName": "頭城鎮",
+      "sectCode": "0606",
+      "sectStr": "下新興段"
+    },
+    {
+      "townCode": "G02",
+      "townName": "頭城鎮",
+      "sectCode": "0610",
+      "sectStr": "新福成段"
+    },
+    {
+      "townCode": "G02",
+      "townName": "頭城鎮",
+      "sectCode": "0617",
+      "sectStr": "烏石港段"
+    },
+    {
+      "townCode": "G02",
+      "townName": "頭城鎮",
+      "sectCode": "0626",
+      "sectStr": "新興一段"
+    },
+    {
+      "townCode": "G02",
+      "townName": "頭城鎮",
+      "sectCode": "0638",
+      "sectStr": "頭圍一段"
+    },
+    {
+      "townCode": "G02",
+      "townName": "頭城鎮",
+      "sectCode": "0643",
+      "sectStr": "頭圍二段"
+    },
+    {
+      "townCode": "G02",
+      "townName": "頭城鎮",
+      "sectCode": "0644",
+      "sectStr": "拔雅林一段"
+    },
+    {
+      "townCode": "G02",
+      "townName": "頭城鎮",
+      "sectCode": "0651",
+      "sectStr": "拔雅林二段"
+    },
+    {
+      "townCode": "G02",
+      "townName": "頭城鎮",
+      "sectCode": "0652",
+      "sectStr": "新興二段"
+    },
+    {
+      "townCode": "G02",
+      "townName": "頭城鎮",
+      "sectCode": "0653",
+      "sectStr": "金面一段"
+    },
+    {
+      "townCode": "G02",
+      "townName": "頭城鎮",
+      "sectCode": "0654",
+      "sectStr": "金盈一段"
+    },
+    {
+      "townCode": "G02",
+      "townName": "頭城鎮",
+      "sectCode": "0655",
+      "sectStr": "二城段"
+    },
+    {
+      "townCode": "G02",
+      "townName": "頭城鎮",
+      "sectCode": "0659",
+      "sectStr": "新梗枋段"
+    },
+    {
+      "townCode": "G02",
+      "townName": "頭城鎮",
+      "sectCode": "0660",
+      "sectStr": "福德段"
+    },
+    {
+      "townCode": "G02",
+      "townName": "頭城鎮",
+      "sectCode": "0661",
+      "sectStr": "拔雅林三段"
+    },
+    {
+      "townCode": "G02",
+      "townName": "頭城鎮",
+      "sectCode": "0667",
+      "sectStr": "拔雅林五段"
+    },
+    {
+      "townCode": "G02",
+      "townName": "頭城鎮",
+      "sectCode": "0668",
+      "sectStr": "武營段"
+    },
+    {
+      "townCode": "G02",
+      "townName": "頭城鎮",
+      "sectCode": "0669",
+      "sectStr": "港口新段"
+    },
+    {
+      "townCode": "G02",
+      "townName": "頭城鎮",
+      "sectCode": "0670",
+      "sectStr": "過港段"
+    },
+    {
+      "townCode": "G03",
+      "townName": "礁溪鄉",
+      "sectCode": "0367",
+      "sectStr": "白石腳段"
+    },
+    {
+      "townCode": "G03",
+      "townName": "礁溪鄉",
+      "sectCode": "0368",
+      "sectStr": "大坡段"
+    },
+    {
+      "townCode": "G03",
+      "townName": "礁溪鄉",
+      "sectCode": "0376",
+      "sectStr": "民生段"
+    },
+    {
+      "townCode": "G03",
+      "townName": "礁溪鄉",
+      "sectCode": "0380",
+      "sectStr": "朝陽段"
+    },
+    {
+      "townCode": "G03",
+      "townName": "礁溪鄉",
+      "sectCode": "0381",
+      "sectStr": "民權段"
+    },
+    {
+      "townCode": "G03",
+      "townName": "礁溪鄉",
+      "sectCode": "0475",
+      "sectStr": "協天段"
+    },
+    {
+      "townCode": "G03",
+      "townName": "礁溪鄉",
+      "sectCode": "0476",
+      "sectStr": "義結段"
+    },
+    {
+      "townCode": "G03",
+      "townName": "礁溪鄉",
+      "sectCode": "0477",
+      "sectStr": "忠義段"
+    },
+    {
+      "townCode": "G03",
+      "townName": "礁溪鄉",
+      "sectCode": "0478",
+      "sectStr": "白雲段"
+    },
+    {
+      "townCode": "G03",
+      "townName": "礁溪鄉",
+      "sectCode": "0479",
+      "sectStr": "玉石段"
+    },
+    {
+      "townCode": "G03",
+      "townName": "礁溪鄉",
+      "sectCode": "0480",
+      "sectStr": "德陽段"
+    },
+    {
+      "townCode": "G03",
+      "townName": "礁溪鄉",
+      "sectCode": "0481",
+      "sectStr": "五峰段"
+    },
+    {
+      "townCode": "G03",
+      "townName": "礁溪鄉",
+      "sectCode": "0483",
+      "sectStr": "白玉段"
+    },
+    {
+      "townCode": "G03",
+      "townName": "礁溪鄉",
+      "sectCode": "0484",
+      "sectStr": "玉泉段"
+    },
+    {
+      "townCode": "G03",
+      "townName": "礁溪鄉",
+      "sectCode": "0486",
+      "sectStr": "常興段"
+    },
+    {
+      "townCode": "G03",
+      "townName": "礁溪鄉",
+      "sectCode": "0487",
+      "sectStr": "新塭段"
+    },
+    {
+      "townCode": "G03",
+      "townName": "礁溪鄉",
+      "sectCode": "0514",
+      "sectStr": "龍潭段"
+    },
+    {
+      "townCode": "G03",
+      "townName": "礁溪鄉",
+      "sectCode": "0518",
+      "sectStr": "結龍段"
+    },
+    {
+      "townCode": "G03",
+      "townName": "礁溪鄉",
+      "sectCode": "0531",
+      "sectStr": "湯仔城段"
+    },
+    {
+      "townCode": "G03",
+      "townName": "礁溪鄉",
+      "sectCode": "0534",
+      "sectStr": "鵲子段"
+    },
+    {
+      "townCode": "G03",
+      "townName": "礁溪鄉",
+      "sectCode": "0535",
+      "sectStr": "石門段"
+    },
+    {
+      "townCode": "G03",
+      "townName": "礁溪鄉",
+      "sectCode": "0540",
+      "sectStr": "桶後段"
+    },
+    {
+      "townCode": "G03",
+      "townName": "礁溪鄉",
+      "sectCode": "0543",
+      "sectStr": "武暖段"
+    },
+    {
+      "townCode": "G03",
+      "townName": "礁溪鄉",
+      "sectCode": "0554",
+      "sectStr": "三民一段"
+    },
+    {
+      "townCode": "G03",
+      "townName": "礁溪鄉",
+      "sectCode": "0555",
+      "sectStr": "玉光一段"
+    },
+    {
+      "townCode": "G03",
+      "townName": "礁溪鄉",
+      "sectCode": "0556",
+      "sectStr": "開蘭一段"
+    },
+    {
+      "townCode": "G03",
+      "townName": "礁溪鄉",
+      "sectCode": "0557",
+      "sectStr": "開蘭二段"
+    },
+    {
+      "townCode": "G03",
+      "townName": "礁溪鄉",
+      "sectCode": "0558",
+      "sectStr": "開蘭三段"
+    },
+    {
+      "townCode": "G03",
+      "townName": "礁溪鄉",
+      "sectCode": "0559",
+      "sectStr": "溫泉段"
+    },
+    {
+      "townCode": "G03",
+      "townName": "礁溪鄉",
+      "sectCode": "0562",
+      "sectStr": "永興段"
+    },
+    {
+      "townCode": "G03",
+      "townName": "礁溪鄉",
+      "sectCode": "0563",
+      "sectStr": "龍泉段"
+    },
+    {
+      "townCode": "G03",
+      "townName": "礁溪鄉",
+      "sectCode": "0564",
+      "sectStr": "三皇段"
+    },
+    {
+      "townCode": "G03",
+      "townName": "礁溪鄉",
+      "sectCode": "0565",
+      "sectStr": "龍潭湖段"
+    },
+    {
+      "townCode": "G03",
+      "townName": "礁溪鄉",
+      "sectCode": "0566",
+      "sectStr": "保安段"
+    },
+    {
+      "townCode": "G03",
+      "townName": "礁溪鄉",
+      "sectCode": "0567",
+      "sectStr": "刺仔崙段"
+    },
+    {
+      "townCode": "G03",
+      "townName": "礁溪鄉",
+      "sectCode": "0592",
+      "sectStr": "鵠仔山段"
+    },
+    {
+      "townCode": "G03",
+      "townName": "礁溪鄉",
+      "sectCode": "0593",
+      "sectStr": "山豬窟段"
+    },
+    {
+      "townCode": "G03",
+      "townName": "礁溪鄉",
+      "sectCode": "0594",
+      "sectStr": "石磐段"
+    },
+    {
+      "townCode": "G03",
+      "townName": "礁溪鄉",
+      "sectCode": "0595",
+      "sectStr": "小礁溪段"
+    },
+    {
+      "townCode": "G03",
+      "townName": "礁溪鄉",
+      "sectCode": "0596",
+      "sectStr": "大礁溪段"
+    },
+    {
+      "townCode": "G03",
+      "townName": "礁溪鄉",
+      "sectCode": "0600",
+      "sectStr": "公園段"
+    },
+    {
+      "townCode": "G03",
+      "townName": "礁溪鄉",
+      "sectCode": "0618",
+      "sectStr": "得石新段"
+    },
+    {
+      "townCode": "G03",
+      "townName": "礁溪鄉",
+      "sectCode": "0619",
+      "sectStr": "十六結段"
+    },
+    {
+      "townCode": "G03",
+      "townName": "礁溪鄉",
+      "sectCode": "0620",
+      "sectStr": "開圍段"
+    },
+    {
+      "townCode": "G03",
+      "townName": "礁溪鄉",
+      "sectCode": "0621",
+      "sectStr": "大林尾段"
+    },
+    {
+      "townCode": "G03",
+      "townName": "礁溪鄉",
+      "sectCode": "0622",
+      "sectStr": "匏崙坡段"
+    },
+    {
+      "townCode": "G03",
+      "townName": "礁溪鄉",
+      "sectCode": "0623",
+      "sectStr": "二結新段"
+    },
+    {
+      "townCode": "G03",
+      "townName": "礁溪鄉",
+      "sectCode": "0657",
+      "sectStr": "十六結新段"
+    },
+    {
+      "townCode": "G03",
+      "townName": "礁溪鄉",
+      "sectCode": "0678",
+      "sectStr": "公園北段"
+    },
+    {
+      "townCode": "G03",
+      "townName": "礁溪鄉",
+      "sectCode": "0699",
+      "sectStr": "玉峰段"
+    },
+    {
+      "townCode": "G03",
+      "townName": "礁溪鄉",
+      "sectCode": "1003",
+      "sectStr": "實踐一段"
+    },
+    {
+      "townCode": "G03",
+      "townName": "礁溪鄉",
+      "sectCode": "1004",
+      "sectStr": "三城段"
+    },
+    {
+      "townCode": "G03",
+      "townName": "礁溪鄉",
+      "sectCode": "1005",
+      "sectStr": "白鵝段"
+    },
+    {
+      "townCode": "G03",
+      "townName": "礁溪鄉",
+      "sectCode": "1006",
+      "sectStr": "瑪僯段"
+    },
+    {
+      "townCode": "G03",
+      "townName": "礁溪鄉",
+      "sectCode": "1010",
+      "sectStr": "民權一段"
+    },
+    {
+      "townCode": "G03",
+      "townName": "礁溪鄉",
+      "sectCode": "1011",
+      "sectStr": "協民一段"
+    },
+    {
+      "townCode": "G03",
+      "townName": "礁溪鄉",
+      "sectCode": "1012",
+      "sectStr": "玉田一段"
+    },
+    {
+      "townCode": "G03",
+      "townName": "礁溪鄉",
+      "sectCode": "1015",
+      "sectStr": "朝陽一段"
+    },
+    {
+      "townCode": "G03",
+      "townName": "礁溪鄉",
+      "sectCode": "1016",
+      "sectStr": "協民二段"
+    },
+    {
+      "townCode": "G04",
+      "townName": "壯圍鄉",
+      "sectCode": "0402",
+      "sectStr": "古結段"
+    },
+    {
+      "townCode": "G04",
+      "townName": "壯圍鄉",
+      "sectCode": "0403",
+      "sectStr": "五權段"
+    },
+    {
+      "townCode": "G04",
+      "townName": "壯圍鄉",
+      "sectCode": "0404",
+      "sectStr": "新福段"
+    },
+    {
+      "townCode": "G04",
+      "townName": "壯圍鄉",
+      "sectCode": "0405",
+      "sectStr": "新南段"
+    },
+    {
+      "townCode": "G04",
+      "townName": "壯圍鄉",
+      "sectCode": "0406",
+      "sectStr": "新社段"
+    },
+    {
+      "townCode": "G04",
+      "townName": "壯圍鄉",
+      "sectCode": "0410",
+      "sectStr": "壯志段"
+    },
+    {
+      "townCode": "G04",
+      "townName": "壯圍鄉",
+      "sectCode": "0411",
+      "sectStr": "復興段"
+    },
+    {
+      "townCode": "G04",
+      "townName": "壯圍鄉",
+      "sectCode": "0413",
+      "sectStr": "壯東段"
+    },
+    {
+      "townCode": "G04",
+      "townName": "壯圍鄉",
+      "sectCode": "0414",
+      "sectStr": "美城段"
+    },
+    {
+      "townCode": "G04",
+      "townName": "壯圍鄉",
+      "sectCode": "0415",
+      "sectStr": "中興段"
+    },
+    {
+      "townCode": "G04",
+      "townName": "壯圍鄉",
+      "sectCode": "0416",
+      "sectStr": "中華段"
+    },
+    {
+      "townCode": "G04",
+      "townName": "壯圍鄉",
+      "sectCode": "0417",
+      "sectStr": "五美段"
+    },
+    {
+      "townCode": "G04",
+      "townName": "壯圍鄉",
+      "sectCode": "0429",
+      "sectStr": "功勞段"
+    },
+    {
+      "townCode": "G04",
+      "townName": "壯圍鄉",
+      "sectCode": "0541",
+      "sectStr": "吉祥一段"
+    },
+    {
+      "townCode": "G04",
+      "townName": "壯圍鄉",
+      "sectCode": "0542",
+      "sectStr": "吉祥二段"
+    },
+    {
+      "townCode": "G04",
+      "townName": "壯圍鄉",
+      "sectCode": "0579",
+      "sectStr": "大福一段"
+    },
+    {
+      "townCode": "G04",
+      "townName": "壯圍鄉",
+      "sectCode": "0580",
+      "sectStr": "大福二段"
+    },
+    {
+      "townCode": "G04",
+      "townName": "壯圍鄉",
+      "sectCode": "0611",
+      "sectStr": "壯濱段"
+    },
+    {
+      "townCode": "G04",
+      "townName": "壯圍鄉",
+      "sectCode": "0612",
+      "sectStr": "壯濱一段"
+    },
+    {
+      "townCode": "G04",
+      "townName": "壯圍鄉",
+      "sectCode": "0613",
+      "sectStr": "壯濱二段"
+    },
+    {
+      "townCode": "G04",
+      "townName": "壯圍鄉",
+      "sectCode": "0614",
+      "sectStr": "壯濱三段"
+    },
+    {
+      "townCode": "G04",
+      "townName": "壯圍鄉",
+      "sectCode": "0615",
+      "sectStr": "壯濱四段"
+    },
+    {
+      "townCode": "G04",
+      "townName": "壯圍鄉",
+      "sectCode": "0616",
+      "sectStr": "壯濱五段"
+    },
+    {
+      "townCode": "G05",
+      "townName": "員山鄉",
+      "sectCode": "0464",
+      "sectStr": "溪洲段"
+    },
+    {
+      "townCode": "G05",
+      "townName": "員山鄉",
+      "sectCode": "0473",
+      "sectStr": "三鬮段大三鬮小段"
+    },
+    {
+      "townCode": "G05",
+      "townName": "員山鄉",
+      "sectCode": "0488",
+      "sectStr": "溫泉段"
+    },
+    {
+      "townCode": "G05",
+      "townName": "員山鄉",
+      "sectCode": "0489",
+      "sectStr": "員山段"
+    },
+    {
+      "townCode": "G05",
+      "townName": "員山鄉",
+      "sectCode": "0490",
+      "sectStr": "外員段"
+    },
+    {
+      "townCode": "G05",
+      "townName": "員山鄉",
+      "sectCode": "0491",
+      "sectStr": "金古段"
+    },
+    {
+      "townCode": "G05",
+      "townName": "員山鄉",
+      "sectCode": "0492",
+      "sectStr": "金泰段"
+    },
+    {
+      "townCode": "G05",
+      "townName": "員山鄉",
+      "sectCode": "0503",
+      "sectStr": "尚好段"
+    },
+    {
+      "townCode": "G05",
+      "townName": "員山鄉",
+      "sectCode": "0504",
+      "sectStr": "深惠段"
+    },
+    {
+      "townCode": "G05",
+      "townName": "員山鄉",
+      "sectCode": "0505",
+      "sectStr": "深賢段"
+    },
+    {
+      "townCode": "G05",
+      "townName": "員山鄉",
+      "sectCode": "0506",
+      "sectStr": "深洲段"
+    },
+    {
+      "townCode": "G05",
+      "townName": "員山鄉",
+      "sectCode": "0507",
+      "sectStr": "深福段"
+    },
+    {
+      "townCode": "G05",
+      "townName": "員山鄉",
+      "sectCode": "0508",
+      "sectStr": "新洲子段"
+    },
+    {
+      "townCode": "G05",
+      "townName": "員山鄉",
+      "sectCode": "0509",
+      "sectStr": "水源段"
+    },
+    {
+      "townCode": "G05",
+      "townName": "員山鄉",
+      "sectCode": "0510",
+      "sectStr": "成功段"
+    },
+    {
+      "townCode": "G05",
+      "townName": "員山鄉",
+      "sectCode": "0511",
+      "sectStr": "水頭段"
+    },
+    {
+      "townCode": "G05",
+      "townName": "員山鄉",
+      "sectCode": "0512",
+      "sectStr": "大坪段"
+    },
+    {
+      "townCode": "G05",
+      "townName": "員山鄉",
+      "sectCode": "0513",
+      "sectStr": "雙溪嘴段"
+    },
+    {
+      "townCode": "G05",
+      "townName": "員山鄉",
+      "sectCode": "0519",
+      "sectStr": "枕山段"
+    },
+    {
+      "townCode": "G05",
+      "townName": "員山鄉",
+      "sectCode": "0520",
+      "sectStr": "蘭城段"
+    },
+    {
+      "townCode": "G05",
+      "townName": "員山鄉",
+      "sectCode": "0536",
+      "sectStr": "玉東段"
+    },
+    {
+      "townCode": "G05",
+      "townName": "員山鄉",
+      "sectCode": "0537",
+      "sectStr": "阿玉段"
+    },
+    {
+      "townCode": "G05",
+      "townName": "員山鄉",
+      "sectCode": "0538",
+      "sectStr": "紅柴段"
+    },
+    {
+      "townCode": "G05",
+      "townName": "員山鄉",
+      "sectCode": "0539",
+      "sectStr": "長嶺段"
+    },
+    {
+      "townCode": "G05",
+      "townName": "員山鄉",
+      "sectCode": "0545",
+      "sectStr": "湖北段"
+    },
+    {
+      "townCode": "G05",
+      "townName": "員山鄉",
+      "sectCode": "0546",
+      "sectStr": "船仔頭段"
+    },
+    {
+      "townCode": "G05",
+      "townName": "員山鄉",
+      "sectCode": "0547",
+      "sectStr": "南勢段"
+    },
+    {
+      "townCode": "G05",
+      "townName": "員山鄉",
+      "sectCode": "0548",
+      "sectStr": "油車段"
+    },
+    {
+      "townCode": "G05",
+      "townName": "員山鄉",
+      "sectCode": "0549",
+      "sectStr": "鼻仔頭段"
+    },
+    {
+      "townCode": "G05",
+      "townName": "員山鄉",
+      "sectCode": "0550",
+      "sectStr": "茄苳林段"
+    },
+    {
+      "townCode": "G05",
+      "townName": "員山鄉",
+      "sectCode": "0551",
+      "sectStr": "大鬮段"
+    },
+    {
+      "townCode": "G05",
+      "townName": "員山鄉",
+      "sectCode": "0574",
+      "sectStr": "慶安段"
+    },
+    {
+      "townCode": "G05",
+      "townName": "員山鄉",
+      "sectCode": "0575",
+      "sectStr": "同結段"
+    },
+    {
+      "townCode": "G05",
+      "townName": "員山鄉",
+      "sectCode": "0576",
+      "sectStr": "永結段"
+    },
+    {
+      "townCode": "G05",
+      "townName": "員山鄉",
+      "sectCode": "0597",
+      "sectStr": "九芎林段"
+    },
+    {
+      "townCode": "G05",
+      "townName": "員山鄉",
+      "sectCode": "0598",
+      "sectStr": "下粗坑段"
+    },
+    {
+      "townCode": "G05",
+      "townName": "員山鄉",
+      "sectCode": "0599",
+      "sectStr": "頂粗坑段"
+    },
+    {
+      "townCode": "G05",
+      "townName": "員山鄉",
+      "sectCode": "0627",
+      "sectStr": "大湖一段"
+    },
+    {
+      "townCode": "G05",
+      "townName": "員山鄉",
+      "sectCode": "0628",
+      "sectStr": "大湖二段"
+    },
+    {
+      "townCode": "G05",
+      "townName": "員山鄉",
+      "sectCode": "0629",
+      "sectStr": "內湖一段"
+    },
+    {
+      "townCode": "G05",
+      "townName": "員山鄉",
+      "sectCode": "0630",
+      "sectStr": "內湖二段"
+    },
+    {
+      "townCode": "G05",
+      "townName": "員山鄉",
+      "sectCode": "0631",
+      "sectStr": "再連段"
+    },
+    {
+      "townCode": "G05",
+      "townName": "員山鄉",
+      "sectCode": "0632",
+      "sectStr": "望龍埤段"
+    },
+    {
+      "townCode": "G05",
+      "townName": "員山鄉",
+      "sectCode": "0633",
+      "sectStr": "永和段"
+    },
+    {
+      "townCode": "G05",
+      "townName": "員山鄉",
+      "sectCode": "0634",
+      "sectStr": "隘界一段"
+    },
+    {
+      "townCode": "G05",
+      "townName": "員山鄉",
+      "sectCode": "0635",
+      "sectStr": "隘界二段"
+    },
+    {
+      "townCode": "G05",
+      "townName": "員山鄉",
+      "sectCode": "0636",
+      "sectStr": "隘界三段"
+    },
+    {
+      "townCode": "G05",
+      "townName": "員山鄉",
+      "sectCode": "0637",
+      "sectStr": "雙連埤段"
+    },
+    {
+      "townCode": "G05",
+      "townName": "員山鄉",
+      "sectCode": "0645",
+      "sectStr": "粗坑段"
+    },
+    {
+      "townCode": "G05",
+      "townName": "員山鄉",
+      "sectCode": "0646",
+      "sectStr": "冷水坑段"
+    },
+    {
+      "townCode": "G05",
+      "townName": "員山鄉",
+      "sectCode": "0656",
+      "sectStr": "東德段"
+    },
+    {
+      "townCode": "G05",
+      "townName": "員山鄉",
+      "sectCode": "0677",
+      "sectStr": "枕山一段"
+    },
+    {
+      "townCode": "G05",
+      "townName": "員山鄉",
+      "sectCode": "0681",
+      "sectStr": "新金山段"
+    },
+    {
+      "townCode": "G05",
+      "townName": "員山鄉",
+      "sectCode": "0682",
+      "sectStr": "新三泰段"
+    },
+    {
+      "townCode": "G05",
+      "townName": "員山鄉",
+      "sectCode": "0683",
+      "sectStr": "阿蘭城段"
+    },
+    {
+      "townCode": "G05",
+      "townName": "員山鄉",
+      "sectCode": "0686",
+      "sectStr": "大三鬮段"
+    },
+    {
+      "townCode": "G05",
+      "townName": "員山鄉",
+      "sectCode": "0687",
+      "sectStr": "內湖段"
+    },
+    {
+      "townCode": "G05",
+      "townName": "員山鄉",
+      "sectCode": "0693",
+      "sectStr": "新七賢段"
+    },
+    {
+      "townCode": "G05",
+      "townName": "員山鄉",
+      "sectCode": "0694",
+      "sectStr": "新永同段"
+    },
+    {
+      "townCode": "G05",
+      "townName": "員山鄉",
+      "sectCode": "0695",
+      "sectStr": "同新段"
+    },
+    {
+      "townCode": "G06",
+      "townName": "羅東鎮",
+      "sectCode": "0005",
+      "sectStr": "十六份段"
+    },
+    {
+      "townCode": "G06",
+      "townName": "羅東鎮",
+      "sectCode": "0007",
+      "sectStr": "維揚段"
+    },
+    {
+      "townCode": "G06",
+      "townName": "羅東鎮",
+      "sectCode": "0008",
+      "sectStr": "東光段"
+    },
+    {
+      "townCode": "G06",
+      "townName": "羅東鎮",
+      "sectCode": "0009",
+      "sectStr": "南昌段"
+    },
+    {
+      "townCode": "G06",
+      "townName": "羅東鎮",
+      "sectCode": "0010",
+      "sectStr": "國華段"
+    },
+    {
+      "townCode": "G06",
+      "townName": "羅東鎮",
+      "sectCode": "0022",
+      "sectStr": "興東段"
+    },
+    {
+      "townCode": "G06",
+      "townName": "羅東鎮",
+      "sectCode": "0023",
+      "sectStr": "公正段"
+    },
+    {
+      "townCode": "G06",
+      "townName": "羅東鎮",
+      "sectCode": "0189",
+      "sectStr": "北成段"
+    },
+    {
+      "townCode": "G06",
+      "townName": "羅東鎮",
+      "sectCode": "0192",
+      "sectStr": "復興段"
+    },
+    {
+      "townCode": "G06",
+      "townName": "羅東鎮",
+      "sectCode": "0193",
+      "sectStr": "中華段"
+    },
+    {
+      "townCode": "G06",
+      "townName": "羅東鎮",
+      "sectCode": "0194",
+      "sectStr": "信義段"
+    },
+    {
+      "townCode": "G06",
+      "townName": "羅東鎮",
+      "sectCode": "0195",
+      "sectStr": "東安段"
+    },
+    {
+      "townCode": "G06",
+      "townName": "羅東鎮",
+      "sectCode": "0208",
+      "sectStr": "羅莊段"
+    },
+    {
+      "townCode": "G06",
+      "townName": "羅東鎮",
+      "sectCode": "0771",
+      "sectStr": "新西安段"
+    },
+    {
+      "townCode": "G06",
+      "townName": "羅東鎮",
+      "sectCode": "0850",
+      "sectStr": "竹林一段"
+    },
+    {
+      "townCode": "G06",
+      "townName": "羅東鎮",
+      "sectCode": "0851",
+      "sectStr": "北成一段"
+    },
+    {
+      "townCode": "G06",
+      "townName": "羅東鎮",
+      "sectCode": "0853",
+      "sectStr": "仁愛一段"
+    },
+    {
+      "townCode": "G06",
+      "townName": "羅東鎮",
+      "sectCode": "0854",
+      "sectStr": "仁愛二段"
+    },
+    {
+      "townCode": "G06",
+      "townName": "羅東鎮",
+      "sectCode": "0859",
+      "sectStr": "新群一段"
+    },
+    {
+      "townCode": "G06",
+      "townName": "羅東鎮",
+      "sectCode": "0860",
+      "sectStr": "新群二段"
+    },
+    {
+      "townCode": "G06",
+      "townName": "羅東鎮",
+      "sectCode": "0861",
+      "sectStr": "十六份新段"
+    },
+    {
+      "townCode": "G06",
+      "townName": "羅東鎮",
+      "sectCode": "0869",
+      "sectStr": "東榮一段"
+    },
+    {
+      "townCode": "G06",
+      "townName": "羅東鎮",
+      "sectCode": "0870",
+      "sectStr": "東榮二段"
+    },
+    {
+      "townCode": "G06",
+      "townName": "羅東鎮",
+      "sectCode": "0884",
+      "sectStr": "信義一段"
+    },
+    {
+      "townCode": "G07",
+      "townName": "五結鄉",
+      "sectCode": "0064",
+      "sectStr": "五結段"
+    },
+    {
+      "townCode": "G07",
+      "townName": "五結鄉",
+      "sectCode": "0065",
+      "sectStr": "中福段"
+    },
+    {
+      "townCode": "G07",
+      "townName": "五結鄉",
+      "sectCode": "0236",
+      "sectStr": "中里段"
+    },
+    {
+      "townCode": "G07",
+      "townName": "五結鄉",
+      "sectCode": "0237",
+      "sectStr": "文祥段"
+    },
+    {
+      "townCode": "G07",
+      "townName": "五結鄉",
+      "sectCode": "0238",
+      "sectStr": "隆昌段"
+    },
+    {
+      "townCode": "G07",
+      "townName": "五結鄉",
+      "sectCode": "0239",
+      "sectStr": "百福段"
+    },
+    {
+      "townCode": "G07",
+      "townName": "五結鄉",
+      "sectCode": "0240",
+      "sectStr": "和平段"
+    },
+    {
+      "townCode": "G07",
+      "townName": "五結鄉",
+      "sectCode": "0241",
+      "sectStr": "三興段"
+    },
+    {
+      "townCode": "G07",
+      "townName": "五結鄉",
+      "sectCode": "0242",
+      "sectStr": "三結段"
+    },
+    {
+      "townCode": "G07",
+      "townName": "五結鄉",
+      "sectCode": "0243",
+      "sectStr": "學進段"
+    },
+    {
+      "townCode": "G07",
+      "townName": "五結鄉",
+      "sectCode": "0244",
+      "sectStr": "學新段"
+    },
+    {
+      "townCode": "G07",
+      "townName": "五結鄉",
+      "sectCode": "0245",
+      "sectStr": "鎮安段"
+    },
+    {
+      "townCode": "G07",
+      "townName": "五結鄉",
+      "sectCode": "0766",
+      "sectStr": "利工段"
+    },
+    {
+      "townCode": "G07",
+      "townName": "五結鄉",
+      "sectCode": "0767",
+      "sectStr": "利成段"
+    },
+    {
+      "townCode": "G07",
+      "townName": "五結鄉",
+      "sectCode": "0768",
+      "sectStr": "利福段"
+    },
+    {
+      "townCode": "G07",
+      "townName": "五結鄉",
+      "sectCode": "0769",
+      "sectStr": "季寶段"
+    },
+    {
+      "townCode": "G07",
+      "townName": "五結鄉",
+      "sectCode": "0791",
+      "sectStr": "加新段"
+    },
+    {
+      "townCode": "G07",
+      "townName": "五結鄉",
+      "sectCode": "0792",
+      "sectStr": "新甲段"
+    },
+    {
+      "townCode": "G07",
+      "townName": "五結鄉",
+      "sectCode": "0795",
+      "sectStr": "錦眾段"
+    },
+    {
+      "townCode": "G07",
+      "townName": "五結鄉",
+      "sectCode": "0796",
+      "sectStr": "季新段"
+    },
+    {
+      "townCode": "G07",
+      "townName": "五結鄉",
+      "sectCode": "0844",
+      "sectStr": "國民一段"
+    },
+    {
+      "townCode": "G07",
+      "townName": "五結鄉",
+      "sectCode": "0845",
+      "sectStr": "國民二段"
+    },
+    {
+      "townCode": "G07",
+      "townName": "五結鄉",
+      "sectCode": "0846",
+      "sectStr": "大吉一段"
+    },
+    {
+      "townCode": "G07",
+      "townName": "五結鄉",
+      "sectCode": "0847",
+      "sectStr": "大吉二段"
+    },
+    {
+      "townCode": "G07",
+      "townName": "五結鄉",
+      "sectCode": "0863",
+      "sectStr": "大吉三段"
+    },
+    {
+      "townCode": "G07",
+      "townName": "五結鄉",
+      "sectCode": "0864",
+      "sectStr": "協孝段"
+    },
+    {
+      "townCode": "G07",
+      "townName": "五結鄉",
+      "sectCode": "0865",
+      "sectStr": "新協和段"
+    },
+    {
+      "townCode": "G07",
+      "townName": "五結鄉",
+      "sectCode": "0866",
+      "sectStr": "福興段"
+    },
+    {
+      "townCode": "G07",
+      "townName": "五結鄉",
+      "sectCode": "0867",
+      "sectStr": "三結一段"
+    },
+    {
+      "townCode": "G07",
+      "townName": "五結鄉",
+      "sectCode": "0868",
+      "sectStr": "保昌段"
+    },
+    {
+      "townCode": "G07",
+      "townName": "五結鄉",
+      "sectCode": "0892",
+      "sectStr": "新協富段"
+    },
+    {
+      "townCode": "G07",
+      "townName": "五結鄉",
+      "sectCode": "0913",
+      "sectStr": "孝威一段"
+    },
+    {
+      "townCode": "G07",
+      "townName": "五結鄉",
+      "sectCode": "0914",
+      "sectStr": "孝威二段"
+    },
+    {
+      "townCode": "G07",
+      "townName": "五結鄉",
+      "sectCode": "0915",
+      "sectStr": "協和一段"
+    },
+    {
+      "townCode": "G07",
+      "townName": "五結鄉",
+      "sectCode": "0916",
+      "sectStr": "協孝一段"
+    },
+    {
+      "townCode": "G07",
+      "townName": "五結鄉",
+      "sectCode": "0917",
+      "sectStr": "大眾一段"
+    },
+    {
+      "townCode": "G07",
+      "townName": "五結鄉",
+      "sectCode": "0930",
+      "sectStr": "新錦草段"
+    },
+    {
+      "townCode": "G08",
+      "townName": "冬山鄉",
+      "sectCode": "0097",
+      "sectStr": "小南澳段"
+    },
+    {
+      "townCode": "G08",
+      "townName": "冬山鄉",
+      "sectCode": "0101",
+      "sectStr": "福山段"
+    },
+    {
+      "townCode": "G08",
+      "townName": "冬山鄉",
+      "sectCode": "0102",
+      "sectStr": "中山段"
+    },
+    {
+      "townCode": "G08",
+      "townName": "冬山鄉",
+      "sectCode": "0196",
+      "sectStr": "冬梅段"
+    },
+    {
+      "townCode": "G08",
+      "townName": "冬山鄉",
+      "sectCode": "0197",
+      "sectStr": "山明段"
+    },
+    {
+      "townCode": "G08",
+      "townName": "冬山鄉",
+      "sectCode": "0198",
+      "sectStr": "興平段"
+    },
+    {
+      "townCode": "G08",
+      "townName": "冬山鄉",
+      "sectCode": "0199",
+      "sectStr": "大進段"
+    },
+    {
+      "townCode": "G08",
+      "townName": "冬山鄉",
+      "sectCode": "0200",
+      "sectStr": "進利段"
+    },
+    {
+      "townCode": "G08",
+      "townName": "冬山鄉",
+      "sectCode": "0201",
+      "sectStr": "群英段"
+    },
+    {
+      "townCode": "G08",
+      "townName": "冬山鄉",
+      "sectCode": "0202",
+      "sectStr": "東和段"
+    },
+    {
+      "townCode": "G08",
+      "townName": "冬山鄉",
+      "sectCode": "0203",
+      "sectStr": "香和段"
+    },
+    {
+      "townCode": "G08",
+      "townName": "冬山鄉",
+      "sectCode": "0204",
+      "sectStr": "東城段"
+    },
+    {
+      "townCode": "G08",
+      "townName": "冬山鄉",
+      "sectCode": "0707",
+      "sectStr": "內城段"
+    },
+    {
+      "townCode": "G08",
+      "townName": "冬山鄉",
+      "sectCode": "0708",
+      "sectStr": "安平段"
+    },
+    {
+      "townCode": "G08",
+      "townName": "冬山鄉",
+      "sectCode": "0709",
+      "sectStr": "太和段"
+    },
+    {
+      "townCode": "G08",
+      "townName": "冬山鄉",
+      "sectCode": "0737",
+      "sectStr": "冬白段"
+    },
+    {
+      "townCode": "G08",
+      "townName": "冬山鄉",
+      "sectCode": "0754",
+      "sectStr": "大埤段"
+    },
+    {
+      "townCode": "G08",
+      "townName": "冬山鄉",
+      "sectCode": "0755",
+      "sectStr": "梅山段"
+    },
+    {
+      "townCode": "G08",
+      "townName": "冬山鄉",
+      "sectCode": "0756",
+      "sectStr": "仁山段"
+    },
+    {
+      "townCode": "G08",
+      "townName": "冬山鄉",
+      "sectCode": "0757",
+      "sectStr": "水源段"
+    },
+    {
+      "townCode": "G08",
+      "townName": "冬山鄉",
+      "sectCode": "0758",
+      "sectStr": "廣興段"
+    },
+    {
+      "townCode": "G08",
+      "townName": "冬山鄉",
+      "sectCode": "0770",
+      "sectStr": "新奇武荖段"
+    },
+    {
+      "townCode": "G08",
+      "townName": "冬山鄉",
+      "sectCode": "0772",
+      "sectStr": "義成一段"
+    },
+    {
+      "townCode": "G08",
+      "townName": "冬山鄉",
+      "sectCode": "0773",
+      "sectStr": "義成二段"
+    },
+    {
+      "townCode": "G08",
+      "townName": "冬山鄉",
+      "sectCode": "0774",
+      "sectStr": "義成三段"
+    },
+    {
+      "townCode": "G08",
+      "townName": "冬山鄉",
+      "sectCode": "0775",
+      "sectStr": "義成四段"
+    },
+    {
+      "townCode": "G08",
+      "townName": "冬山鄉",
+      "sectCode": "0776",
+      "sectStr": "義成五段"
+    },
+    {
+      "townCode": "G08",
+      "townName": "冬山鄉",
+      "sectCode": "0777",
+      "sectStr": "義成六段"
+    },
+    {
+      "townCode": "G08",
+      "townName": "冬山鄉",
+      "sectCode": "0778",
+      "sectStr": "打狗溪段"
+    },
+    {
+      "townCode": "G08",
+      "townName": "冬山鄉",
+      "sectCode": "0779",
+      "sectStr": "野分山段"
+    },
+    {
+      "townCode": "G08",
+      "townName": "冬山鄉",
+      "sectCode": "0780",
+      "sectStr": "十三分山段"
+    },
+    {
+      "townCode": "G08",
+      "townName": "冬山鄉",
+      "sectCode": "0781",
+      "sectStr": "大伯爺坑段"
+    },
+    {
+      "townCode": "G08",
+      "townName": "冬山鄉",
+      "sectCode": "0787",
+      "sectStr": "義成七段"
+    },
+    {
+      "townCode": "G08",
+      "townName": "冬山鄉",
+      "sectCode": "0788",
+      "sectStr": "義成八段"
+    },
+    {
+      "townCode": "G08",
+      "townName": "冬山鄉",
+      "sectCode": "0789",
+      "sectStr": "鹿安一段"
+    },
+    {
+      "townCode": "G08",
+      "townName": "冬山鄉",
+      "sectCode": "0790",
+      "sectStr": "鹿安二段"
+    },
+    {
+      "townCode": "G08",
+      "townName": "冬山鄉",
+      "sectCode": "0852",
+      "sectStr": "廣安段"
+    },
+    {
+      "townCode": "G08",
+      "townName": "冬山鄉",
+      "sectCode": "0855",
+      "sectStr": "淋漓坑段"
+    },
+    {
+      "townCode": "G08",
+      "townName": "冬山鄉",
+      "sectCode": "0856",
+      "sectStr": "草漯段"
+    },
+    {
+      "townCode": "G08",
+      "townName": "冬山鄉",
+      "sectCode": "0862",
+      "sectStr": "永吉段"
+    },
+    {
+      "townCode": "G08",
+      "townName": "冬山鄉",
+      "sectCode": "0871",
+      "sectStr": "鹿埔新段"
+    },
+    {
+      "townCode": "G08",
+      "townName": "冬山鄉",
+      "sectCode": "0872",
+      "sectStr": "丸山段"
+    },
+    {
+      "townCode": "G08",
+      "townName": "冬山鄉",
+      "sectCode": "0873",
+      "sectStr": "寶員段"
+    },
+    {
+      "townCode": "G08",
+      "townName": "冬山鄉",
+      "sectCode": "0874",
+      "sectStr": "和員段"
+    },
+    {
+      "townCode": "G08",
+      "townName": "冬山鄉",
+      "sectCode": "0875",
+      "sectStr": "柯林一段"
+    },
+    {
+      "townCode": "G08",
+      "townName": "冬山鄉",
+      "sectCode": "0876",
+      "sectStr": "柯林二段"
+    },
+    {
+      "townCode": "G08",
+      "townName": "冬山鄉",
+      "sectCode": "0877",
+      "sectStr": "柯林三段"
+    },
+    {
+      "townCode": "G08",
+      "townName": "冬山鄉",
+      "sectCode": "0887",
+      "sectStr": "武淵一段"
+    },
+    {
+      "townCode": "G08",
+      "townName": "冬山鄉",
+      "sectCode": "0888",
+      "sectStr": "武淵二段"
+    },
+    {
+      "townCode": "G08",
+      "townName": "冬山鄉",
+      "sectCode": "0889",
+      "sectStr": "珍珠一段"
+    },
+    {
+      "townCode": "G08",
+      "townName": "冬山鄉",
+      "sectCode": "0890",
+      "sectStr": "八仙段"
+    },
+    {
+      "townCode": "G08",
+      "townName": "冬山鄉",
+      "sectCode": "0891",
+      "sectStr": "太山段"
+    },
+    {
+      "townCode": "G08",
+      "townName": "冬山鄉",
+      "sectCode": "0897",
+      "sectStr": "鹿得一段"
+    },
+    {
+      "townCode": "G08",
+      "townName": "冬山鄉",
+      "sectCode": "0898",
+      "sectStr": "鹿得二段"
+    },
+    {
+      "townCode": "G08",
+      "townName": "冬山鄉",
+      "sectCode": "0899",
+      "sectStr": "廣興一段"
+    },
+    {
+      "townCode": "G08",
+      "townName": "冬山鄉",
+      "sectCode": "0907",
+      "sectStr": "武淵三段"
+    },
+    {
+      "townCode": "G08",
+      "townName": "冬山鄉",
+      "sectCode": "0908",
+      "sectStr": "補城一段"
+    },
+    {
+      "townCode": "G08",
+      "townName": "冬山鄉",
+      "sectCode": "0909",
+      "sectStr": "補城二段"
+    },
+    {
+      "townCode": "G08",
+      "townName": "冬山鄉",
+      "sectCode": "0910",
+      "sectStr": "珍珠二段"
+    },
+    {
+      "townCode": "G08",
+      "townName": "冬山鄉",
+      "sectCode": "0911",
+      "sectStr": "新香城段"
+    },
+    {
+      "townCode": "G08",
+      "townName": "冬山鄉",
+      "sectCode": "0912",
+      "sectStr": "福丸段"
+    },
+    {
+      "townCode": "G08",
+      "townName": "冬山鄉",
+      "sectCode": "0931",
+      "sectStr": "大興段"
+    },
+    {
+      "townCode": "G09",
+      "townName": "蘇澳鎮",
+      "sectCode": "0118",
+      "sectStr": "南正段"
+    },
+    {
+      "townCode": "G09",
+      "townName": "蘇澳鎮",
+      "sectCode": "0119",
+      "sectStr": "南安段"
+    },
+    {
+      "townCode": "G09",
+      "townName": "蘇澳鎮",
+      "sectCode": "0135",
+      "sectStr": "東澳段"
+    },
+    {
+      "townCode": "G09",
+      "townName": "蘇澳鎮",
+      "sectCode": "0137",
+      "sectStr": "西帽段"
+    },
+    {
+      "townCode": "G09",
+      "townName": "蘇澳鎮",
+      "sectCode": "0139",
+      "sectStr": "四方林段"
+    },
+    {
+      "townCode": "G09",
+      "townName": "蘇澳鎮",
+      "sectCode": "0210",
+      "sectStr": "聖湖段"
+    },
+    {
+      "townCode": "G09",
+      "townName": "蘇澳鎮",
+      "sectCode": "0211",
+      "sectStr": "坪林段"
+    },
+    {
+      "townCode": "G09",
+      "townName": "蘇澳鎮",
+      "sectCode": "0212",
+      "sectStr": "蘇聖段"
+    },
+    {
+      "townCode": "G09",
+      "townName": "蘇澳鎮",
+      "sectCode": "0213",
+      "sectStr": "中央段"
+    },
+    {
+      "townCode": "G09",
+      "townName": "蘇澳鎮",
+      "sectCode": "0214",
+      "sectStr": "國姓段"
+    },
+    {
+      "townCode": "G09",
+      "townName": "蘇澳鎮",
+      "sectCode": "0222",
+      "sectStr": "箕山段"
+    },
+    {
+      "townCode": "G09",
+      "townName": "蘇澳鎮",
+      "sectCode": "0223",
+      "sectStr": "中原段"
+    },
+    {
+      "townCode": "G09",
+      "townName": "蘇澳鎮",
+      "sectCode": "0224",
+      "sectStr": "蘇市段"
+    },
+    {
+      "townCode": "G09",
+      "townName": "蘇澳鎮",
+      "sectCode": "0225",
+      "sectStr": "蘇港段"
+    },
+    {
+      "townCode": "G09",
+      "townName": "蘇澳鎮",
+      "sectCode": "0226",
+      "sectStr": "長安段"
+    },
+    {
+      "townCode": "G09",
+      "townName": "蘇澳鎮",
+      "sectCode": "0227",
+      "sectStr": "永春段"
+    },
+    {
+      "townCode": "G09",
+      "townName": "蘇澳鎮",
+      "sectCode": "0246",
+      "sectStr": "存仁段"
+    },
+    {
+      "townCode": "G09",
+      "townName": "蘇澳鎮",
+      "sectCode": "0247",
+      "sectStr": "思村段"
+    },
+    {
+      "townCode": "G09",
+      "townName": "蘇澳鎮",
+      "sectCode": "0248",
+      "sectStr": "濱海段"
+    },
+    {
+      "townCode": "G09",
+      "townName": "蘇澳鎮",
+      "sectCode": "0249",
+      "sectStr": "慶安段"
+    },
+    {
+      "townCode": "G09",
+      "townName": "蘇澳鎮",
+      "sectCode": "0250",
+      "sectStr": "湖口段"
+    },
+    {
+      "townCode": "G09",
+      "townName": "蘇澳鎮",
+      "sectCode": "0251",
+      "sectStr": "九股段"
+    },
+    {
+      "townCode": "G09",
+      "townName": "蘇澳鎮",
+      "sectCode": "0252",
+      "sectStr": "永愛段"
+    },
+    {
+      "townCode": "G09",
+      "townName": "蘇澳鎮",
+      "sectCode": "0253",
+      "sectStr": "保安段"
+    },
+    {
+      "townCode": "G09",
+      "townName": "蘇澳鎮",
+      "sectCode": "0254",
+      "sectStr": "永安段"
+    },
+    {
+      "townCode": "G09",
+      "townName": "蘇澳鎮",
+      "sectCode": "0255",
+      "sectStr": "七星段"
+    },
+    {
+      "townCode": "G09",
+      "townName": "蘇澳鎮",
+      "sectCode": "0256",
+      "sectStr": "南強段"
+    },
+    {
+      "townCode": "G09",
+      "townName": "蘇澳鎮",
+      "sectCode": "0257",
+      "sectStr": "南溪段"
+    },
+    {
+      "townCode": "G09",
+      "townName": "蘇澳鎮",
+      "sectCode": "0259",
+      "sectStr": "新隘段"
+    },
+    {
+      "townCode": "G09",
+      "townName": "蘇澳鎮",
+      "sectCode": "0260",
+      "sectStr": "文化段"
+    },
+    {
+      "townCode": "G09",
+      "townName": "蘇澳鎮",
+      "sectCode": "0261",
+      "sectStr": "隘城段"
+    },
+    {
+      "townCode": "G09",
+      "townName": "蘇澳鎮",
+      "sectCode": "0262",
+      "sectStr": "蘇新段"
+    },
+    {
+      "townCode": "G09",
+      "townName": "蘇澳鎮",
+      "sectCode": "0263",
+      "sectStr": "武荖坑段"
+    },
+    {
+      "townCode": "G09",
+      "townName": "蘇澳鎮",
+      "sectCode": "0264",
+      "sectStr": "新澳段"
+    },
+    {
+      "townCode": "G09",
+      "townName": "蘇澳鎮",
+      "sectCode": "0265",
+      "sectStr": "朝陽段"
+    },
+    {
+      "townCode": "G09",
+      "townName": "蘇澳鎮",
+      "sectCode": "0273",
+      "sectStr": "蘇高"
+    },
+    {
+      "townCode": "G09",
+      "townName": "蘇澳鎮",
+      "sectCode": "0738",
+      "sectStr": "新溪東段"
+    },
+    {
+      "townCode": "G09",
+      "townName": "蘇澳鎮",
+      "sectCode": "0763",
+      "sectStr": "猴猴段"
+    },
+    {
+      "townCode": "G09",
+      "townName": "蘇澳鎮",
+      "sectCode": "0764",
+      "sectStr": "頂寮段"
+    },
+    {
+      "townCode": "G09",
+      "townName": "蘇澳鎮",
+      "sectCode": "0765",
+      "sectStr": "新隆恩段"
+    },
+    {
+      "townCode": "G09",
+      "townName": "蘇澳鎮",
+      "sectCode": "0784",
+      "sectStr": "糞箕山段"
+    },
+    {
+      "townCode": "G09",
+      "townName": "蘇澳鎮",
+      "sectCode": "0785",
+      "sectStr": "小帽山段"
+    },
+    {
+      "townCode": "G09",
+      "townName": "蘇澳鎮",
+      "sectCode": "0786",
+      "sectStr": "圳頭坑段"
+    },
+    {
+      "townCode": "G09",
+      "townName": "蘇澳鎮",
+      "sectCode": "0797",
+      "sectStr": "白米甕段"
+    },
+    {
+      "townCode": "G09",
+      "townName": "蘇澳鎮",
+      "sectCode": "0798",
+      "sectStr": "永樂段"
+    },
+    {
+      "townCode": "G09",
+      "townName": "蘇澳鎮",
+      "sectCode": "0799",
+      "sectStr": "大南澳嶺段"
+    },
+    {
+      "townCode": "G09",
+      "townName": "蘇澳鎮",
+      "sectCode": "0818",
+      "sectStr": "腦寮段"
+    },
+    {
+      "townCode": "G09",
+      "townName": "蘇澳鎮",
+      "sectCode": "0834",
+      "sectStr": "東澳一段"
+    },
+    {
+      "townCode": "G09",
+      "townName": "蘇澳鎮",
+      "sectCode": "0932",
+      "sectStr": "龍恩段"
+    },
+    {
+      "townCode": "G10",
+      "townName": "三星鄉",
+      "sectCode": "0141",
+      "sectStr": "拱照段"
+    },
+    {
+      "townCode": "G10",
+      "townName": "三星鄉",
+      "sectCode": "0142",
+      "sectStr": "阿里史段阿里史小段"
+    },
+    {
+      "townCode": "G10",
+      "townName": "三星鄉",
+      "sectCode": "0143",
+      "sectStr": "阿里史段大埔小段"
+    },
+    {
+      "townCode": "G10",
+      "townName": "三星鄉",
+      "sectCode": "0145",
+      "sectStr": "阿里史段張公圍小段"
+    },
+    {
+      "townCode": "G10",
+      "townName": "三星鄉",
+      "sectCode": "0158",
+      "sectStr": "阿里史段草湖小段"
+    },
+    {
+      "townCode": "G10",
+      "townName": "三星鄉",
+      "sectCode": "0161",
+      "sectStr": "三星段月眉小段"
+    },
+    {
+      "townCode": "G10",
+      "townName": "三星鄉",
+      "sectCode": "0205",
+      "sectStr": "星月段"
+    },
+    {
+      "townCode": "G10",
+      "townName": "三星鄉",
+      "sectCode": "0206",
+      "sectStr": "集慶段"
+    },
+    {
+      "townCode": "G10",
+      "townName": "三星鄉",
+      "sectCode": "0207",
+      "sectStr": "義德段"
+    },
+    {
+      "townCode": "G10",
+      "townName": "三星鄉",
+      "sectCode": "0230",
+      "sectStr": "大隱段"
+    },
+    {
+      "townCode": "G10",
+      "townName": "三星鄉",
+      "sectCode": "0234",
+      "sectStr": "田心段"
+    },
+    {
+      "townCode": "G10",
+      "townName": "三星鄉",
+      "sectCode": "0266",
+      "sectStr": "張公圍段"
+    },
+    {
+      "townCode": "G10",
+      "townName": "三星鄉",
+      "sectCode": "0267",
+      "sectStr": "大坑段"
+    },
+    {
+      "townCode": "G10",
+      "townName": "三星鄉",
+      "sectCode": "0268",
+      "sectStr": "大湖段"
+    },
+    {
+      "townCode": "G10",
+      "townName": "三星鄉",
+      "sectCode": "0759",
+      "sectStr": "八王城段"
+    },
+    {
+      "townCode": "G10",
+      "townName": "三星鄉",
+      "sectCode": "0760",
+      "sectStr": "頂二萬五段"
+    },
+    {
+      "townCode": "G10",
+      "townName": "三星鄉",
+      "sectCode": "0761",
+      "sectStr": "二萬五段"
+    },
+    {
+      "townCode": "G10",
+      "townName": "三星鄉",
+      "sectCode": "0762",
+      "sectStr": "叭哩沙段"
+    },
+    {
+      "townCode": "G10",
+      "townName": "三星鄉",
+      "sectCode": "0807",
+      "sectStr": "雙賢一段"
+    },
+    {
+      "townCode": "G10",
+      "townName": "三星鄉",
+      "sectCode": "0808",
+      "sectStr": "雙賢二段"
+    },
+    {
+      "townCode": "G10",
+      "townName": "三星鄉",
+      "sectCode": "0809",
+      "sectStr": "人和一段"
+    },
+    {
+      "townCode": "G10",
+      "townName": "三星鄉",
+      "sectCode": "0810",
+      "sectStr": "人和二段"
+    },
+    {
+      "townCode": "G10",
+      "townName": "三星鄉",
+      "sectCode": "0811",
+      "sectStr": "人和三段"
+    },
+    {
+      "townCode": "G10",
+      "townName": "三星鄉",
+      "sectCode": "0812",
+      "sectStr": "福和段"
+    },
+    {
+      "townCode": "G10",
+      "townName": "三星鄉",
+      "sectCode": "0813",
+      "sectStr": "柑仔坑段"
+    },
+    {
+      "townCode": "G10",
+      "townName": "三星鄉",
+      "sectCode": "0814",
+      "sectStr": "天山段"
+    },
+    {
+      "townCode": "G10",
+      "townName": "三星鄉",
+      "sectCode": "0815",
+      "sectStr": "長埤湖段"
+    },
+    {
+      "townCode": "G10",
+      "townName": "三星鄉",
+      "sectCode": "0817",
+      "sectStr": "家福段"
+    },
+    {
+      "townCode": "G10",
+      "townName": "三星鄉",
+      "sectCode": "0819",
+      "sectStr": "拳頭母段"
+    },
+    {
+      "townCode": "G10",
+      "townName": "三星鄉",
+      "sectCode": "0820",
+      "sectStr": "槍櫃城段"
+    },
+    {
+      "townCode": "G10",
+      "townName": "三星鄉",
+      "sectCode": "0848",
+      "sectStr": "牛頭段"
+    },
+    {
+      "townCode": "G10",
+      "townName": "三星鄉",
+      "sectCode": "0849",
+      "sectStr": "大隱一段"
+    },
+    {
+      "townCode": "G10",
+      "townName": "三星鄉",
+      "sectCode": "0857",
+      "sectStr": "新日興段"
+    },
+    {
+      "townCode": "G10",
+      "townName": "三星鄉",
+      "sectCode": "0878",
+      "sectStr": "尾塹一段"
+    },
+    {
+      "townCode": "G10",
+      "townName": "三星鄉",
+      "sectCode": "0879",
+      "sectStr": "大隱二段"
+    },
+    {
+      "townCode": "G10",
+      "townName": "三星鄉",
+      "sectCode": "0880",
+      "sectStr": "尾塹二段"
+    },
+    {
+      "townCode": "G10",
+      "townName": "三星鄉",
+      "sectCode": "0881",
+      "sectStr": "大洲一段"
+    },
+    {
+      "townCode": "G10",
+      "townName": "三星鄉",
+      "sectCode": "0882",
+      "sectStr": "大洲二段"
+    },
+    {
+      "townCode": "G10",
+      "townName": "三星鄉",
+      "sectCode": "0883",
+      "sectStr": "大洲三段"
+    },
+    {
+      "townCode": "G10",
+      "townName": "三星鄉",
+      "sectCode": "0896",
+      "sectStr": "大隱三段"
+    },
+    {
+      "townCode": "G10",
+      "townName": "三星鄉",
+      "sectCode": "0902",
+      "sectStr": "貴林段"
+    },
+    {
+      "townCode": "G10",
+      "townName": "三星鄉",
+      "sectCode": "0903",
+      "sectStr": "紅柴林段"
+    },
+    {
+      "townCode": "G10",
+      "townName": "三星鄉",
+      "sectCode": "0904",
+      "sectStr": "新萬貴段"
+    },
+    {
+      "townCode": "G10",
+      "townName": "三星鄉",
+      "sectCode": "0905",
+      "sectStr": "新義富段"
+    },
+    {
+      "townCode": "G10",
+      "townName": "三星鄉",
+      "sectCode": "0906",
+      "sectStr": "新健富段"
+    },
+    {
+      "townCode": "G10",
+      "townName": "三星鄉",
+      "sectCode": "0919",
+      "sectStr": "新大埔段"
+    },
+    {
+      "townCode": "G10",
+      "townName": "三星鄉",
+      "sectCode": "0920",
+      "sectStr": "新頂義段"
+    },
+    {
+      "townCode": "G10",
+      "townName": "三星鄉",
+      "sectCode": "0921",
+      "sectStr": "新行健段"
+    },
+    {
+      "townCode": "G10",
+      "townName": "三星鄉",
+      "sectCode": "0922",
+      "sectStr": "新石圍段"
+    },
+    {
+      "townCode": "G10",
+      "townName": "三星鄉",
+      "sectCode": "0926",
+      "sectStr": "尚義南段"
+    },
+    {
+      "townCode": "G10",
+      "townName": "三星鄉",
+      "sectCode": "0927",
+      "sectStr": "尚義北段"
+    },
+    {
+      "townCode": "G10",
+      "townName": "三星鄉",
+      "sectCode": "0928",
+      "sectStr": "尚武段"
+    },
+    {
+      "townCode": "G10",
+      "townName": "三星鄉",
+      "sectCode": "0937",
+      "sectStr": "湖玉段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0168",
+      "sectStr": "米羅段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0169",
+      "sectStr": "百韜段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0171",
+      "sectStr": "南山段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0173",
+      "sectStr": "啞口段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0175",
+      "sectStr": "梵梵段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0177",
+      "sectStr": "寒溪段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0178",
+      "sectStr": "碼崙段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0179",
+      "sectStr": "大元段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0181",
+      "sectStr": "四季段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0182",
+      "sectStr": "四重段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0209",
+      "sectStr": "思源段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0258",
+      "sectStr": "太平山段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0269",
+      "sectStr": "尖山段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0270",
+      "sectStr": "婆羅山段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0271",
+      "sectStr": "陵山段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0274",
+      "sectStr": "土場段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0275",
+      "sectStr": "仁澤段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0276",
+      "sectStr": "給里東段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0277",
+      "sectStr": "佐宇漠段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0278",
+      "sectStr": "多門南段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0279",
+      "sectStr": "平元段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0280",
+      "sectStr": "芳山段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0281",
+      "sectStr": "望洋南段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0710",
+      "sectStr": "棲蘭山段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0711",
+      "sectStr": "明池段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0712",
+      "sectStr": "烏山段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0713",
+      "sectStr": "四圍段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0714",
+      "sectStr": "東保段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0715",
+      "sectStr": "馬惱段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0716",
+      "sectStr": "加留坪段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0717",
+      "sectStr": "發徒西段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0718",
+      "sectStr": "加羅山段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0719",
+      "sectStr": "見晴段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0720",
+      "sectStr": "田古爾段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0721",
+      "sectStr": "馬縫段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0729",
+      "sectStr": "翠峰段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0730",
+      "sectStr": "元山段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0734",
+      "sectStr": "紫林段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0735",
+      "sectStr": "玉崙段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0736",
+      "sectStr": "松溪段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0739",
+      "sectStr": "石門段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0740",
+      "sectStr": "十六分段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0741",
+      "sectStr": "石溪段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0742",
+      "sectStr": "大溪段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0743",
+      "sectStr": "清溪段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0744",
+      "sectStr": "溫泉段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0745",
+      "sectStr": "清源段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0746",
+      "sectStr": "古魯段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0747",
+      "sectStr": "烏帽段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0782",
+      "sectStr": "刺竹澳段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0783",
+      "sectStr": "新舊寮段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0793",
+      "sectStr": "古力比老段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0794",
+      "sectStr": "夏諾段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0821",
+      "sectStr": "石門溪段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0822",
+      "sectStr": "清水山段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0823",
+      "sectStr": "赤皮寮段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0824",
+      "sectStr": "斯巴豹段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0825",
+      "sectStr": "出水溪段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0826",
+      "sectStr": "斯達吉司段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0835",
+      "sectStr": "盆盆山段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0836",
+      "sectStr": "石頭溪段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0837",
+      "sectStr": "香本山段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0838",
+      "sectStr": "佐得寒山段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0839",
+      "sectStr": "月桂溪段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0840",
+      "sectStr": "賓谷溪段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0841",
+      "sectStr": "嘉蘭段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0842",
+      "sectStr": "臭青湖段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0843",
+      "sectStr": "東壘溪段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0885",
+      "sectStr": "破鐺坑一段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0886",
+      "sectStr": "破鐺坑二段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0893",
+      "sectStr": "復興一段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0923",
+      "sectStr": "玉蘭一段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0924",
+      "sectStr": "松羅二段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0925",
+      "sectStr": "松羅三段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0929",
+      "sectStr": "留茂安段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0933",
+      "sectStr": "四季村段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0934",
+      "sectStr": "松羅新段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0935",
+      "sectStr": "崙埤新段"
+    },
+    {
+      "townCode": "G11",
+      "townName": "大同鄉",
+      "sectCode": "0936",
+      "sectStr": "牛鬥新段"
+    },
+    {
+      "townCode": "G12",
+      "townName": "南澳鄉",
+      "sectCode": "0183",
+      "sectStr": "鹿皮段"
+    },
+    {
+      "townCode": "G12",
+      "townName": "南澳鄉",
+      "sectCode": "0184",
+      "sectStr": "澳花段"
+    },
+    {
+      "townCode": "G12",
+      "townName": "南澳鄉",
+      "sectCode": "0186",
+      "sectStr": "仲岳段"
+    },
+    {
+      "townCode": "G12",
+      "townName": "南澳鄉",
+      "sectCode": "0187",
+      "sectStr": "東岳段"
+    },
+    {
+      "townCode": "G12",
+      "townName": "南澳鄉",
+      "sectCode": "0188",
+      "sectStr": "武塔段"
+    },
+    {
+      "townCode": "G12",
+      "townName": "南澳鄉",
+      "sectCode": "0272",
+      "sectStr": "東高段"
+    },
+    {
+      "townCode": "G12",
+      "townName": "南澳鄉",
+      "sectCode": "0282",
+      "sectStr": "發徒東段"
+    },
+    {
+      "townCode": "G12",
+      "townName": "南澳鄉",
+      "sectCode": "0283",
+      "sectStr": "霧覽段"
+    },
+    {
+      "townCode": "G12",
+      "townName": "南澳鄉",
+      "sectCode": "0284",
+      "sectStr": "拉巴丸段"
+    },
+    {
+      "townCode": "G12",
+      "townName": "南澳鄉",
+      "sectCode": "0285",
+      "sectStr": "次考干段"
+    },
+    {
+      "townCode": "G12",
+      "townName": "南澳鄉",
+      "sectCode": "0286",
+      "sectStr": "銘山西段"
+    },
+    {
+      "townCode": "G12",
+      "townName": "南澳鄉",
+      "sectCode": "0287",
+      "sectStr": "檜山南段"
+    },
+    {
+      "townCode": "G12",
+      "townName": "南澳鄉",
+      "sectCode": "0288",
+      "sectStr": "矢櫃段"
+    },
+    {
+      "townCode": "G12",
+      "townName": "南澳鄉",
+      "sectCode": "0289",
+      "sectStr": "雅音段"
+    },
+    {
+      "townCode": "G12",
+      "townName": "南澳鄉",
+      "sectCode": "0290",
+      "sectStr": "發徒南段"
+    },
+    {
+      "townCode": "G12",
+      "townName": "南澳鄉",
+      "sectCode": "0291",
+      "sectStr": "束穗段"
+    },
+    {
+      "townCode": "G12",
+      "townName": "南澳鄉",
+      "sectCode": "0292",
+      "sectStr": "南湖東段"
+    },
+    {
+      "townCode": "G12",
+      "townName": "南澳鄉",
+      "sectCode": "0293",
+      "sectStr": "澗澗庫南段"
+    },
+    {
+      "townCode": "G12",
+      "townName": "南澳鄉",
+      "sectCode": "0294",
+      "sectStr": "澗澗庫北段"
+    },
+    {
+      "townCode": "G12",
+      "townName": "南澳鄉",
+      "sectCode": "0295",
+      "sectStr": "巴奈良段"
+    },
+    {
+      "townCode": "G12",
+      "townName": "南澳鄉",
+      "sectCode": "0296",
+      "sectStr": "清花段"
+    },
+    {
+      "townCode": "G12",
+      "townName": "南澳鄉",
+      "sectCode": "0297",
+      "sectStr": "高律段"
+    },
+    {
+      "townCode": "G12",
+      "townName": "南澳鄉",
+      "sectCode": "0298",
+      "sectStr": "芳北段"
+    },
+    {
+      "townCode": "G12",
+      "townName": "南澳鄉",
+      "sectCode": "0299",
+      "sectStr": "馬望南段"
+    },
+    {
+      "townCode": "G12",
+      "townName": "南澳鄉",
+      "sectCode": "0700",
+      "sectStr": "麻加南段"
+    },
+    {
+      "townCode": "G12",
+      "townName": "南澳鄉",
+      "sectCode": "0701",
+      "sectStr": "馬望峰段"
+    },
+    {
+      "townCode": "G12",
+      "townName": "南澳鄉",
+      "sectCode": "0702",
+      "sectStr": "基戛央段"
+    },
+    {
+      "townCode": "G12",
+      "townName": "南澳鄉",
+      "sectCode": "0703",
+      "sectStr": "砲台段"
+    },
+    {
+      "townCode": "G12",
+      "townName": "南澳鄉",
+      "sectCode": "0704",
+      "sectStr": "飯包段"
+    },
+    {
+      "townCode": "G12",
+      "townName": "南澳鄉",
+      "sectCode": "0705",
+      "sectStr": "比亞毫段"
+    },
+    {
+      "townCode": "G12",
+      "townName": "南澳鄉",
+      "sectCode": "0706",
+      "sectStr": "金巢北段"
+    },
+    {
+      "townCode": "G12",
+      "townName": "南澳鄉",
+      "sectCode": "0722",
+      "sectStr": "東嶺段"
+    },
+    {
+      "townCode": "G12",
+      "townName": "南澳鄉",
+      "sectCode": "0723",
+      "sectStr": "大白段"
+    },
+    {
+      "townCode": "G12",
+      "townName": "南澳鄉",
+      "sectCode": "0724",
+      "sectStr": "蘭崁段"
+    },
+    {
+      "townCode": "G12",
+      "townName": "南澳鄉",
+      "sectCode": "0725",
+      "sectStr": "蕃社坑段"
+    },
+    {
+      "townCode": "G12",
+      "townName": "南澳鄉",
+      "sectCode": "0726",
+      "sectStr": "四區段"
+    },
+    {
+      "townCode": "G12",
+      "townName": "南澳鄉",
+      "sectCode": "0727",
+      "sectStr": "鹿山段"
+    },
+    {
+      "townCode": "G12",
+      "townName": "南澳鄉",
+      "sectCode": "0728",
+      "sectStr": "下銅山段"
+    },
+    {
+      "townCode": "G12",
+      "townName": "南澳鄉",
+      "sectCode": "0731",
+      "sectStr": "金岳段"
+    },
+    {
+      "townCode": "G12",
+      "townName": "南澳鄉",
+      "sectCode": "0732",
+      "sectStr": "飯山段"
+    },
+    {
+      "townCode": "G12",
+      "townName": "南澳鄉",
+      "sectCode": "0733",
+      "sectStr": "富太段"
+    },
+    {
+      "townCode": "G12",
+      "townName": "南澳鄉",
+      "sectCode": "0748",
+      "sectStr": "寮山段"
+    },
+    {
+      "townCode": "G12",
+      "townName": "南澳鄉",
+      "sectCode": "0749",
+      "sectStr": "西德段"
+    },
+    {
+      "townCode": "G12",
+      "townName": "南澳鄉",
+      "sectCode": "0750",
+      "sectStr": "帽山段"
+    },
+    {
+      "townCode": "G12",
+      "townName": "南澳鄉",
+      "sectCode": "0751",
+      "sectStr": "武坑段"
+    },
+    {
+      "townCode": "G12",
+      "townName": "南澳鄉",
+      "sectCode": "0752",
+      "sectStr": "新溪西段"
+    },
+    {
+      "townCode": "G12",
+      "townName": "南澳鄉",
+      "sectCode": "0753",
+      "sectStr": "小白山段"
+    },
+    {
+      "townCode": "G12",
+      "townName": "南澳鄉",
+      "sectCode": "0800",
+      "sectStr": "嶺東段"
+    },
+    {
+      "townCode": "G12",
+      "townName": "南澳鄉",
+      "sectCode": "0801",
+      "sectStr": "拉雅段"
+    },
+    {
+      "townCode": "G12",
+      "townName": "南澳鄉",
+      "sectCode": "0802",
+      "sectStr": "南碧段"
+    },
+    {
+      "townCode": "G12",
+      "townName": "南澳鄉",
+      "sectCode": "0803",
+      "sectStr": "坡卡地段"
+    },
+    {
+      "townCode": "G12",
+      "townName": "南澳鄉",
+      "sectCode": "0804",
+      "sectStr": "金洋段"
+    },
+    {
+      "townCode": "G12",
+      "townName": "南澳鄉",
+      "sectCode": "0805",
+      "sectStr": "埡口段"
+    },
+    {
+      "townCode": "G12",
+      "townName": "南澳鄉",
+      "sectCode": "0806",
+      "sectStr": "高峰段"
+    },
+    {
+      "townCode": "G12",
+      "townName": "南澳鄉",
+      "sectCode": "0827",
+      "sectStr": "瀑布段"
+    },
+    {
+      "townCode": "G12",
+      "townName": "南澳鄉",
+      "sectCode": "0828",
+      "sectStr": "巴波里澳段"
+    },
+    {
+      "townCode": "G12",
+      "townName": "南澳鄉",
+      "sectCode": "0829",
+      "sectStr": "熱嘎勇段"
+    },
+    {
+      "townCode": "G12",
+      "townName": "南澳鄉",
+      "sectCode": "0830",
+      "sectStr": "迴道段"
+    },
+    {
+      "townCode": "G12",
+      "townName": "南澳鄉",
+      "sectCode": "0831",
+      "sectStr": "碧候段"
+    },
+    {
+      "townCode": "G12",
+      "townName": "南澳鄉",
+      "sectCode": "0832",
+      "sectStr": "南澳一段"
+    },
+    {
+      "townCode": "G12",
+      "townName": "南澳鄉",
+      "sectCode": "0833",
+      "sectStr": "南澳二段"
+    },
+    {
+      "townCode": "G12",
+      "townName": "南澳鄉",
+      "sectCode": "0858",
+      "sectStr": "碧候一段"
+    },
+    {
+      "townCode": "G12",
+      "townName": "南澳鄉",
+      "sectCode": "0918",
+      "sectStr": "伊柚段"
+    }
+  ]
+}
