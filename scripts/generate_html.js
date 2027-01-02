@@ -3896,7 +3896,10 @@ const htmlTemplate = `<!DOCTYPE html>
                     const rep = (bInfo.representative || bInfo.rep) ? (' (' + (bInfo.representative || bInfo.rep) + ')') : '';
                     
                     const row = document.createElement('tr');
-                    row.className = 'hover:bg-[#FAF8F5] transition text-xs sm:text-sm';
+                    row.className = 'hover:bg-[#FAF8F5] transition text-xs sm:text-sm cursor-pointer';
+                    row.onclick = (event) => {
+                        if (!event.target.closest('a,button')) openDetailModal(t.projectId);
+                    };
                     row.innerHTML = 
                         '<td class="py-3 px-3 text-center whitespace-nowrap font-mono font-bold text-[#1C1B18]">' +
                             escapeHtml(t.dateRoc || '') +
@@ -5109,11 +5112,11 @@ const htmlTemplate = `<!DOCTYPE html>
                     });
                     const topHotRows = hotCandidates.slice(0, 10).map((item, idx) => ({
                         '排名': idx + 1,
-                        '鄉鎮市': item.project.town,
                         '建案名稱': item.project.caseName,
+                        '近6個月去化戶數(本榜排名依據)': item.recentCount,
+                        '鄉鎮市': item.project.town,
                         '起造建商': item.project.builder,
                         '最新成交日': item.latestDate,
-                        '近6個月去化戶數(本榜排名依據)': item.recentCount,
                         '全案累計已售(戶)': item.soldUnits,
                         '全案規劃總戶數': item.totalHouseholds,
                         '全案銷售率(%)': item.salesRate + '%',
@@ -5125,11 +5128,11 @@ const htmlTemplate = `<!DOCTYPE html>
                         const cr = computeCancelRanking();
                         const topCancelRows = cr.list.slice(0, 10).map((item, idx) => ({
                             '排名': idx + 1,
-                            '鄉鎮市': item.project.town,
                             '建案名稱': item.project.caseName,
+                            '近6個月解約戶數(本榜排名依據，依解約日期)': item.recentCount,
+                            '鄉鎮市': item.project.town,
                             '起造建商': item.project.builder,
                             '最近解約日': adToRocStr(item.latestCancel),
-                            '近6個月解約戶數(本榜排名依據，依解約日期)': item.recentCount,
                             '其中全部解約': item.recentFull,
                             '其中部分解約': item.recentPartial,
                             '全案累計解約(戶)': item.totalCancel,
@@ -5148,10 +5151,10 @@ const htmlTemplate = `<!DOCTYPE html>
                     });
                     const topPriceRows = priceCandidates.slice(0, 10).map((p, idx) => ({
                         '排名': idx + 1,
-                        '鄉鎮市': p.town,
                         '建案名稱': p.caseName,
-                        '起造建商': p.builder,
                         '單價中位數(萬/坪)': p.salesStats.medianPricePerPing || p.salesStats.avgPricePerPing || '--',
+                        '鄉鎮市': p.town,
+                        '起造建商': p.builder,
                         '單價區間(萬/坪)': (p.salesStats.minPricePerPing && p.salesStats.maxPricePerPing) ? (p.salesStats.minPricePerPing + ' ~ ' + p.salesStats.maxPricePerPing) : '--',
                         '成交均價(萬/坪)': p.salesStats.avgPricePerPing || '--',
                         '全案規劃戶數': p.household || p.salesStats.totalHouseholds,
@@ -5162,10 +5165,10 @@ const htmlTemplate = `<!DOCTYPE html>
                     const sortedByDeclare = [...allProjects].filter(p => p.declareDateRaw || p.declareDate);
                     sortedByDeclare.sort((a, b) => String(b.declareDateRaw || b.declareDate || '').localeCompare(String(a.declareDateRaw || a.declareDate || '')));
                     const top5 = sortedByDeclare.slice(0, 5).map(p => ({
-                        '鄉鎮市': p.town,
                         '建案名稱': p.caseName,
-                        '建設公司': p.builder,
                         '申報備查日': p.declareDate,
+                        '鄉鎮市': p.town,
+                        '建設公司': p.builder,
                         '建照核准日': p.permitDate,
                         '規劃戶數': p.household,
                         '基地座落': p.mainLand,
@@ -5175,9 +5178,9 @@ const htmlTemplate = `<!DOCTYPE html>
 
                     const allTx = [];
                     allProjects.forEach(p => (p.salesStats?.transactions || []).forEach(t => allTx.push({
+                        '建案名稱': p.caseName,
                         '成交日期': t.dateRoc,
                         '鄉鎮市': p.town,
-                        '建案名稱': p.caseName,
                         '起造建商': p.builder,
                         '交易戶別/樓層': t.unit,
                         '面積(坪)': t.areaPing,

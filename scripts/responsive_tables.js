@@ -126,9 +126,70 @@ main h2 svg,main h3 svg,#detailModal .rt-title svg{flex-shrink:0}
  #detailModal table.rt-table:has(> #modalLandTableBody) > thead th:last-child{padding-left:20px!important}
 }
 @media(max-width:1023px){
- main tbody[id^="update"] > tr > td:nth-child(4) > .rt-cell{width:145px}
- main tbody[id^="update"] > tr > td:nth-child(4){min-width:145px}
- main tbody[id^="update"] > tr > td:nth-child(4) > .rt-cell > span + span{display:inline-block;margin-left:0}
+ main #updateView tbody[id^="update"] > tr > td.rk-builder > .rt-cell{width:145px}
+ main #updateView tbody[id^="update"] > tr > td.rk-builder{min-width:145px}
+ main #updateView tbody[id^="update"] > tr > td.rk-builder > .rt-cell > span + span{display:inline-block;margin-left:0}
+}
+
+#updateView table.rk-table th.rk-metric,
+#updateView table.rk-table td.rk-metric{text-align:center;background-color:rgba(165,42,32,.055)}
+#updateView table.rk-table th.rk-metric{color:#A52A20;font-weight:800}
+.rk-name{display:inline}
+.rk-sub{display:none}
+#updateView .rk-number{font-weight:900;color:#A52A20!important;font-size:18px;line-height:1.2;white-space:nowrap;font-variant-numeric:tabular-nums}
+#updateView .rk-unit{font-size:11px;font-weight:700;color:#A52A20!important;margin-left:2px;white-space:nowrap}
+#updateView .rk-value{display:inline-block;white-space:nowrap;color:#A52A20;line-height:1.2}
+#updateView td.rk-metric .rk-detail{font-size:10.5px;line-height:1.35;margin-top:3px;color:#6E675B;white-space:nowrap}
+#updateView td.rk-date{font-size:14px}
+@media(max-width:639px){
+ #updateView > div{padding:12px 8px}
+ #updateView table.rk-table .rk-secondary{display:none!important}
+ #updateView table.rk-table > thead th.rk-rank,
+ #updateView table.rk-table > tbody > tr > td.rk-rank{padding-left:3px!important;padding-right:3px!important;width:32px}
+ #updateView table.rk-table > thead th.rk-case,
+ #updateView table.rk-table > tbody > tr > td.rk-case,
+ #updateView table.rk-table > thead th.rk-metric,
+ #updateView table.rk-table > tbody > tr > td.rk-metric{padding-left:6px!important;padding-right:6px!important}
+ #updateView .rk-case-inner{width:calc(100vw - 190px);min-width:105px}
+ #updateView table.rk-date-table .rk-case-inner{width:calc(100vw - 182px)}
+ #updateView table.rk-date-only .rk-case-inner{width:calc(100vw - 150px)}
+ #updateView table.rk-table > tbody > tr > td.rk-case{white-space:normal!important;min-width:0!important;max-width:none;font-size:13px;line-height:1.4}
+ #updateView .rk-name{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;white-space:normal;overflow-wrap:break-word;line-height:1.4}
+ #updateView .rk-name > a{display:inline!important}
+ #updateView .rk-sub{display:block;margin-top:3px;font-family:'Noto Sans TC',sans-serif;font-size:10.5px;font-weight:500;line-height:1.4;letter-spacing:0;color:#756b5d;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+ #updateView table.rk-table > thead th.rk-metric{font-size:11.5px}
+ #updateView td.rk-metric .rk-metric-inner{width:78px;text-align:center}
+ #updateView table.rk-date-table td.rk-metric .rk-metric-inner{width:70px}
+ #updateView .rk-value{display:block}
+ #updateView .rk-number{display:block;font-size:18px}
+ #updateView .rk-unit{display:block;margin:1px 0 0;font-size:10.5px}
+ #updateView td.rk-date .rk-value{font-size:12.5px;font-weight:800;line-height:1.3}
+ #updateView td.rk-metric .rk-detail{white-space:normal;font-size:10px}
+ #updateView table.rk-table > thead th.rk-rank{font-size:11px}
+}
+@media(max-width:374px){
+ #updateView .rk-case-inner{width:calc(100vw - 184px)}
+ #updateView table.rk-date-table .rk-case-inner{width:calc(100vw - 178px)}
+ #updateView table.rk-date-only .rk-case-inner{width:calc(100vw - 146px)}
+}
+
+@media(max-width:639px){
+ #updateView table.rk-table{table-layout:fixed!important;width:100%;}
+ #updateView table.rk-table > thead > tr > th{width:var(--rk-w,115px);box-sizing:border-box;}
+ #updateView table.rk-table > thead > tr > th.rk-rank{width:34px!important}
+ #updateView table.rk-table > thead > tr > th.rk-metric{width:94px!important}
+ #updateView table.rk-table > thead > tr > th.rk-case{width:calc(100vw - 168px)!important}
+ #updateView table.rk-date-table > thead > tr > th.rk-metric,
+ #updateView table.rk-date-only > thead > tr > th.rk-metric{width:88px!important}
+ #updateView table.rk-date-table > thead > tr > th.rk-case{width:calc(100vw - 162px)!important}
+ #updateView table.rk-date-only > thead > tr > th.rk-case{width:calc(100vw - 128px)!important}
+ #updateView .rk-case-inner,
+ #updateView table.rk-date-table .rk-case-inner,
+ #updateView table.rk-date-only .rk-case-inner{width:auto;min-width:0;max-width:100%}
+ #updateView td.rk-metric .rk-metric-inner,
+ #updateView table.rk-date-table td.rk-metric .rk-metric-inner{width:auto}
+ #updateView table.rk-table > tbody > tr > td{min-width:0!important;box-sizing:border-box}
+ #updateView table.rk-table td .rt-cell{width:auto!important}
 }
 `;
 const js = `
@@ -190,9 +251,12 @@ const js = `
   });
  }
  var entries=[];
+ var rankBoards={};
+ var prepareRankRow=function(){};
  function processBody(entry,row){
   var rows=row?[row]:Array.from(entry.body.rows);
   rows.forEach(function(tr){
+   prepareRankRow(entry,tr);
    var cells=Array.from(tr.cells);
    cells.forEach(function(td){
     if(td.hasAttribute('colspan')){
@@ -207,7 +271,7 @@ const js = `
     if(width&&!(entry.id==='tableBody'&&td.cellIndex===2)){
       td.classList.add('rt-text');td.style.setProperty('--rt-col',width+'px');
       bindUnits(td);
-      if(entry.id==='buildersTableBody'||(entry.id.indexOf('update')===0&&td.cellIndex===3)){
+      if(entry.id==='buildersTableBody'||(entry.id.indexOf('update')===0&&td.cellIndex===(rankBoards[entry.id]&&rankBoards[entry.id].builder!==undefined?rankBoards[entry.id].builder:3))){
        if(!td.querySelector(':scope > .rt-cell')){
         var box=document.createElement('div');box.className='rt-cell';
         while(td.firstChild)box.appendChild(td.firstChild);
@@ -218,7 +282,43 @@ const js = `
    });
   });
  }
+ function layoutRank(entry){
+  if(!rankBoards[entry.id])return;
+  var table=entry.table,wrap=entry.wrap;
+  var heads=Array.from(table.tHead.rows[0].cells);
+  if(!window.matchMedia('(max-width:639px)').matches){
+   if(table.hasAttribute('data-rk-sized')){
+    table.removeAttribute('data-rk-sized');
+    table.style.removeProperty('width');table.style.removeProperty('min-width');
+    heads.forEach(function(h){h.style.removeProperty('width');});
+   }
+   return;
+  }
+  var cw=wrap.clientWidth;if(!cw)return;
+  var cfg=rankBoards[entry.id];
+  var rank=cfg.rank>=0?34:0;
+  var metric=cfg.date?88:92;
+  var caseWidth=Math.max(110,cw-rank-metric);
+  var total=0;
+  heads.forEach(function(h){
+   if(h.classList.contains('rk-secondary'))return;
+   var width;
+   if(h.classList.contains('rk-rank'))width=rank;
+   else if(h.classList.contains('rk-case'))width=caseWidth;
+   else if(h.classList.contains('rk-metric'))width=metric;
+   else width=parseFloat(h.style.getPropertyValue('--rk-w'))||115;
+   var v=width+'px';
+   if(h.style.width!==v)h.style.setProperty('width',v,'important');
+   total+=width;
+  });
+  table.setAttribute('data-rk-sized','1');
+  var tv=total+'px';
+  if(table.style.width!==tv)table.style.setProperty('width',tv,'important');
+  if(table.style.minWidth!==tv)table.style.setProperty('min-width',tv,'important');
+ }
+
  function update(entry){
+  layoutRank(entry);
   var w=entry.wrap;
   if(entry.modal){
    var empty=entry.body.rows.length===1&&entry.body.rows[0].cells.length===1&&entry.body.rows[0].cells[0].hasAttribute('colspan');
@@ -233,6 +333,85 @@ const js = `
   }
  }
  function init(){
+ rankBoards={
+  updateTopHotProjectsTableBody:{rank:0,metric:5,top:'新增實登',sub:'近6個月'},
+  updateTopCancelProjectsTableBody:{rank:0,metric:5,top:'解約戶數',sub:'近6個月'},
+  updateTopPriceProjectsTableBody:{rank:0,metric:5,top:'單價中位數',sub:'排名依據'},
+  updateNewProjectsTableBody:{rank:0,metric:4,top:'申報備查日',sub:'最新在前',date:true},
+  updateNewTxTableBody:{rank:-1,metric:0,top:'成交日期',sub:'最新在前',date:true}
+ };
+ Object.keys(rankBoards).forEach(function(id){
+  var cfg=rankBoards[id],body=document.getElementById(id);if(!body)return;
+  var table=body.closest('table'),hr=table.tHead.rows[0],heads=Array.from(hr.cells);
+  var first=[cfg.rank,2,cfg.metric].filter(function(i){return i>=0;});
+  cfg.order=first.concat(heads.map(function(_,i){return i;}).filter(function(i){return first.indexOf(i)<0;}));
+  cfg.count=heads.length;
+  cfg.order.forEach(function(i){hr.appendChild(heads[i]);});
+  if(cfg.rank>=0)heads[cfg.rank].classList.add('rk-rank');
+  heads[2].classList.add('rk-case');
+  heads[1].classList.add('rk-secondary');
+  heads[3].classList.add('rk-secondary','rk-builder-head');
+  var mh=heads[cfg.metric];mh.classList.add('rk-metric');
+  cfg.originalHeader=mh.textContent.trim();
+  var old=specs[id][1],mapped={};
+  cfg.order.forEach(function(orig,idx){if(old[orig+1])mapped[idx+1]=old[orig+1];});
+  specs[id][1]=mapped;
+  cfg.builder=cfg.order.indexOf(3);
+  table.classList.add('rk-table');
+  if(cfg.date)table.classList.add(cfg.rank<0?'rk-date-only':'rk-date-table');
+ });
+
+ prepareRankRow=function(entry,tr){
+  var cfg=rankBoards[entry.id];
+  if(!cfg||tr.hasAttribute('data-rk-ready'))return;
+  if(tr.cells.length!==cfg.count)return;
+  tr.setAttribute('data-rk-ready','1');
+  var cells=Array.from(tr.cells);
+  var town=cells[1].textContent.trim();
+  var builderEl=cells[3].querySelector('span');
+  var builder=(builderEl?builderEl.textContent:cells[3].textContent).trim();
+
+  var caseCell=cells[2];caseCell.classList.add('rk-case');
+  var fullName=caseCell.textContent.trim();caseCell.title=fullName;
+  var inner=document.createElement('div');inner.className='rk-case-inner';
+  var name=document.createElement('span');name.className='rk-name';
+  while(caseCell.firstChild)name.appendChild(caseCell.firstChild);
+  var sub=document.createElement('span');sub.className='rk-sub';
+  sub.textContent=town+' · '+builder;
+  var allBuilder=cells[3].textContent.trim().replace(/\\s+/g,' ');
+  sub.title=town+' · '+allBuilder;
+  inner.appendChild(name);inner.appendChild(sub);caseCell.appendChild(inner);
+
+  if(cfg.rank>=0)cells[cfg.rank].classList.add('rk-rank');
+  cells[1].classList.add('rk-secondary');
+  cells[3].classList.add('rk-secondary','rk-builder');
+
+  var metric=cells[cfg.metric];metric.classList.add('rk-metric');
+  var mi=document.createElement('div');mi.className='rk-metric-inner';
+  var value=document.createElement('span');value.className='rk-value';
+  var first=metric.firstElementChild;
+  var text=(cfg.date||!first?metric.textContent:first.textContent).trim();
+  var rest=[];
+  if(!cfg.date&&first){
+   Array.from(metric.childNodes).forEach(function(n){if(n!==first&&n.textContent.trim())rest.push(n.textContent.trim());});
+  }
+  var match=!cfg.date&&text.match(/^([+-]?[\\d,.]+)\\s*(.*)$/);
+  if(match){
+   var num=document.createElement('span');num.className='rk-number';num.textContent=match[1];
+   var unit=document.createElement('span');unit.className='rk-unit';unit.textContent=match[2];
+   value.appendChild(num);value.appendChild(unit);
+  }else{
+   value.textContent=text;
+   if(cfg.date)metric.classList.add('rk-date');
+  }
+  mi.appendChild(value);
+  rest.forEach(function(t){
+   var detail=document.createElement('span');detail.className='rk-detail';detail.style.display='block';detail.textContent=t;mi.appendChild(detail);
+  });
+  metric.textContent='';metric.appendChild(mi);
+  cfg.order.forEach(function(i){tr.appendChild(cells[i]);});
+ };
+
   Object.keys(specs).forEach(function(id){
    var body=document.getElementById(id);if(!body)return;
    var table=body.closest('table'),wrap=table.parentElement;
@@ -254,6 +433,32 @@ const js = `
        }else{th.appendChild(a);th.appendChild(b);}
      }
    });
+   if(rankBoards[id]){
+     var rcfg=rankBoards[id],rh=table.querySelector('thead th.rk-metric');
+     rh.textContent='';
+     var ro=document.createElement('span');ro.className='rt-original';ro.textContent=rcfg.originalHeader;
+     var rm=document.createElement('span');rm.className='rt-mobile-head';
+     var rt=document.createElement('span');rt.textContent=rcfg.top;
+     var rs=document.createElement('span');rs.className='rt-unit';rs.textContent=rcfg.sub;
+     // 單價中位數 needs to split on mobile to save width.
+     if(id==='updateTopPriceProjectsTableBody'){rt.textContent='單價';rs.textContent='中位數';}
+     rm.appendChild(rt);rm.appendChild(rs);
+     rh.appendChild(ro);rh.appendChild(rm);
+     if(id==='updateNewProjectsTableBody'||id==='updateNewTxTableBody'){
+       rm.textContent=rcfg.top;
+     }
+   }
+   if(rankBoards[id]){
+     table.querySelectorAll('thead th').forEach(function(th,idx){
+       var label=th.textContent;
+       var width=115;
+       if(th.classList.contains('rk-builder-head'))width=180;
+       else if(entry.cols[idx+1])width=Math.max(140,entry.cols[idx+1]+16);
+       else if(/區間|累計|進度|建造執照/.test(label))width=140;
+       else if(idx===table.tHead.rows[0].cells.length-1)width=76;
+       th.style.setProperty('--rk-w',width+'px');
+     });
+   }
    var hint=document.createElement('div');hint.className='rt-hint';hint.setAttribute('aria-hidden','true');
    wrap.insertAdjacentElement('afterend',hint);entry.hint=hint;
    entries.push(entry);processBody(entry);
